@@ -39,7 +39,7 @@ def git_sha() -> str:
             text=True,
         )
         dirty = subprocess.run(
-            ["git", "status", "--porcelain"],
+            ["git", "status", "--porcelain", "--", ".", ":!runs"],  # code only
             check=False,
             capture_output=True,
             text=True,

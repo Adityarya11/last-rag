@@ -1,0 +1,122 @@
+[
+ {
+  "question": "What's the weather in Mumbai tomorrow?",
+  "kind": "far"
+ },
+ {
+  "question": "Who won the last cricket world cup?",
+  "kind": "far"
+ },
+ {
+  "question": "How do I make a good butter chicken?",
+  "kind": "far"
+ },
+ {
+  "question": "What is the integral of x squared?",
+  "kind": "far"
+ },
+ {
+  "question": "Write a Python function that reverses a linked list.",
+  "kind": "far"
+ },
+ {
+  "question": "What is the capital of Mongolia?",
+  "kind": "far"
+ },
+ {
+  "question": "How many calories are in a banana?",
+  "kind": "far"
+ },
+ {
+  "question": "Can you recommend a good thriller movie?",
+  "kind": "far"
+ },
+ {
+  "question": "How do I change a flat tyre?",
+  "kind": "far"
+ },
+ {
+  "question": "What are the symptoms of the flu?",
+  "kind": "far"
+ },
+ {
+  "question": "Tell me a joke about cats.",
+  "kind": "far"
+ },
+ {
+  "question": "How far is the moon from the Earth?",
+  "kind": "far"
+ },
+ {
+  "question": "What's the best way to learn guitar?",
+  "kind": "far"
+ },
+ {
+  "question": "How do I train for a half marathon?",
+  "kind": "far"
+ },
+ {
+  "question": "Who wrote Pride and Prejudice?",
+  "kind": "far"
+ },
+ {
+  "question": "What is the boiling point of ethanol?",
+  "kind": "far"
+ },
+ {
+  "question": "How do I get a red wine stain out of a shirt?",
+  "kind": "far"
+ },
+ {
+  "question": "Explain how photosynthesis works.",
+  "kind": "far"
+ },
+ {
+  "question": "How do I add a product variant in Shopify?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I install a plugin on WordPress?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I file my income taxes?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I set up a Squarespace blog?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I host a static site on GitHub Pages?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I create a pivot table in Excel?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I recover my Gmail password?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I run a Facebook ad campaign without a website?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I register a limited company?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I configure an nginx reverse proxy?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I refund a customer in Stripe's API with curl?",
+  "kind": "near_miss"
+ },
+ {
+  "question": "How do I design a logo in Photoshop?",
+  "kind": "near_miss"
+ }
+]
