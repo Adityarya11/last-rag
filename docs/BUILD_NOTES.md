@@ -119,5 +119,13 @@ didn't, and why. Numbers name the run file they come from.
   `npm --prefix frontend run build`.
 - **Watch out:** Python counts characters, JavaScript counts UTF-16 units. One emoji in an article
   would shift every highlight after it, so the UI cuts the text by character.
-- **Checked** in headless Chrome: welcome, streaming, cited answer, highlight, all-from-cache,
+- **Checked** in headless Chrome against a scripted stand-in for the pipeline: welcome, streaming, cited answer, highlight, all-from-cache,
   refusal, mid-stream error and settings, at 1440 and 1180 pixels wide.
+
+## Task 11: cache benchmark (2026-12-28)
+
+- **Added:** `lastrag/bench_cache.py`, results in `runs/cache/bench.json`.
+- **Search, 400 questions (p50):** embedding 100 ms cold, 0.03 ms cached. Search 50 ms cold,
+  0.04 ms cached.
+- **Whole answer, only 7 questions:** 172 s cold, 0.17 ms cached. The cold time is Google's queue
+  that night, not this app. The cached time leaves out the replayed token stream.

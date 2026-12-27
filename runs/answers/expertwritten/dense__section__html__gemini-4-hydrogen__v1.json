@@ -7,7 +7,7 @@
  "model": "gemini-4-hydrogen",
  "prompt_version": "v1",
  "qa_set": "expertwritten",
- "git": "04d0eb7",
+ "git": "4f1dd61",
  "prices": {
   "gemini-4-hydrogen": [
    1.5,
@@ -23,7 +23,7 @@
   ]
  },
  "prices_checked": "2026-12-27",
- "updated": "2026-12-27T19:02:49+00:00",
+ "updated": "2026-12-27T19:07:49+00:00",
  "summary": {
   "n": 7,
   "n_answered": 4,
