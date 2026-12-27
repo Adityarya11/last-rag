@@ -1,5 +1,27 @@
 # AGENTS.md — last-rag
 
+## Current phase (from 2026-12-27): finish v1 as a local RAG app
+
+**Read `docs/spec.md`, then execute `docs/plans/2026-12-27-rag-app.md` task by task.** Where an
+older section below conflicts with this one, this section wins.
+
+- **Work autonomously.** The owner wants minimal involvement. Do the RAG and backend first,
+  then the frontend in `frontend/`, adjusting the backend when the frontend needs it. Stop only
+  for the stop conditions listed in the plan's Global constraints.
+- **Git:** work on branch `feat/rag-app`. Commit there in small steps; commits on this branch
+  are approved. Never commit to, merge into or push `main`; the owner merges. No tags or
+  releases.
+- **LLM provider is now Gemini (free tier)**, via `google-genai` with `GEMINI_API_KEY`.
+  Make no new Anthropic calls; the existing contextual-retrieval cache stays as it is.
+  Models are in the spec.
+- **Web stack is now FastAPI (JSON + SSE) plus a Vite/React/TypeScript/Tailwind app in
+  `frontend/`**, built to `frontend/dist` and served by FastAPI. The HTMX plan below is dropped.
+- **Code style:** load the `my-code-style` skill before writing code.
+- **Dropped for v1:** router/Jev, the adversarial set, hand-labelled judge agreement, query
+  transforms, CRAG, the reranker fine-tune. List them as "next" in the README.
+- **Notes for the owner:** after each plan task, add a short entry to `docs/BUILD_NOTES.md`
+  (what was added, what worked, what didn't, why, numbers with their run file).
+
 ## What this project is
 
 **last-rag** is an educational, measured RAG system. Every pipeline technique is a
@@ -28,12 +50,13 @@ transfer blindly to messy enterprise data. The toggles are there to explore that
   shows it helps, with a confidence interval that excludes zero, for its latency and cost.
 - **Never fabricate numbers.** Every number in the README or UI comes from a stored run
   in `runs/`.
-- Don't commit, push or publish unless the user asks.
+- Don't push or publish unless the user asks. Commits on `feat/rag-app` are approved (see
+  Current phase); never commit to `main`.
 
 ## Machine notes (Windows 11, user's laptop)
 
 - **Disk space is tight.** C: has about 22 GB free, E: about 9 GB, D: about 29 GB. Never
-  put large artifacts on C:.
+  put large artifacts on C:, or anything on C or E, you are allowed to work on this folder and its outside where the caches are stored.
 - The project lives at `D:\coding\last-rag`. Caches go on D: too:
   `UV_CACHE_DIR=D:\coding\.uv-cache`, `HF_HOME=D:\coding\.hf-cache`, so cache and
   `.venv` share a drive and uv hardlinks instead of copying. A shell started before that
