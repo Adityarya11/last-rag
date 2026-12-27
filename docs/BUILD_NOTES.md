@@ -22,3 +22,15 @@ didn't, and why. Numbers name the run file they come from.
 - **Why SQLite:** it is in the standard library, survives restarts and copes with FastAPI's
   threads through one lock.
 - Vectors are stored as base64 float32, which is exact (a test checks it bit for bit).
+
+## Task 3: Gemini client (2026-12-27)
+
+- **Added:** `lastrag/llm.py`: cached `complete` and `stream`, a yes/no `decide`, a per-model rate
+  limit, retries, and the paid-equivalent price table (checked 2026-12-27).
+- **Didn't match the plan:** the plan expected 429s. The live API gave something else:
+  `gemini-4-hydrogen` returned 503 "high demand" or hung until the connection dropped. Those now
+  raise `ModelUnavailable` and are retried and handled the same way as a rate limit.
+- **Changed:** the rate limit counts calls in the last 60 seconds. Fixed spacing at 10 calls a
+  minute would add up to 6 seconds to a chat turn without saving any quota.
+- A stream is retried only before its first token. After that, a retry would show the reader a
+  second, different answer.
