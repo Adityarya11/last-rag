@@ -11,7 +11,7 @@ import numpy as np
 
 from .answer import Unit, plain_text, sentence_spans
 from .cache import Cache, make_key
-from .llm import DECISION, FLASH_LITE, LLM, LLM_ERRORS
+from .llm import DECISION, FLASH_LITE, LLM, LLM_ERRORS, to_trace
 from .schema import Source, StageTrace
 
 Status = Literal["supported", "unsupported", "unverified"]
@@ -73,16 +73,7 @@ def verify(
         trace = StageTrace("verify", ms, False, model=DECISION)
     else:
         answers = _read_answers(result.text)
-        trace = StageTrace(
-            "verify",
-            result.ms,
-            result.cache_hit,
-            model=result.model,
-            input_tokens=result.input_tokens,
-            output_tokens=result.output_tokens,
-            cached_tokens=result.cached_tokens,
-            paid_equiv_usd=result.paid_equiv_usd,
-        )
+        trace = to_trace("verify", result)
 
     verdicts = []
     for i, unit in cited.items():

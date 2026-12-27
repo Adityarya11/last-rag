@@ -88,3 +88,14 @@ didn't, and why. Numbers name the run file they come from.
 - **Limit:** the threshold rests on 200 questions, so its 2nd percentile is set by about 4 of them.
 - **Faster than planned:** scoring all questions with one matrix product takes under a minute. The
   plan expected 15 minutes. The scores match the live retriever to within 0.006.
+
+## Task 8: pipeline (2026-12-28)
+
+- **Added:** `lastrag/pipeline.py`. `Pipeline.run()` yields events (stage, sources, token, answer,
+  verify, done). The UI and the eval both use this one function.
+- **Cached answers replay as a stream**, with every stage marked as a cache hit. The entry keeps its
+  own sources, so the citations always point at the passages the answer was written from.
+- **Never cached:** errors, half-finished streams, and answers whose claims could not be checked.
+- **When Gemini is busy** (live app only): the question goes to flash-lite and the trace names the
+  model used. The busy model is skipped for a minute, so each question doesn't wait for a timeout.
+- **NOT_COVERED** never flashes on screen: tokens are held back while they could still turn into it.

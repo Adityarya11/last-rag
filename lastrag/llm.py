@@ -33,6 +33,7 @@ from google import genai
 from google.genai import errors, types
 
 from .cache import Cache, make_key
+from .schema import StageTrace
 
 HYDROGEN = "gemini-4-hydrogen"
 FLASH_LITE = "gemini-3.5-flash-lite"
@@ -91,6 +92,22 @@ def paid_equiv(model: str, input_tokens: int, output_tokens: int) -> float:
     """What the call would cost on the paid tier."""
     input_price, output_price = PRICES[model]
     return (input_tokens * input_price + output_tokens * output_price) / 1e6
+
+
+def to_trace(stage: str, result: LLMResult) -> StageTrace:
+    """The trace row of a model call. A cached one used no tokens and cost nothing."""
+    if result.cache_hit:
+        return StageTrace(stage, result.ms, True, model=result.model)
+    return StageTrace(
+        stage,
+        result.ms,
+        False,
+        model=result.model,
+        input_tokens=result.input_tokens,
+        output_tokens=result.output_tokens,
+        cached_tokens=result.cached_tokens,
+        paid_equiv_usd=result.paid_equiv_usd,
+    )
 
 
 class Throttle:

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 
 from .schema import Source
@@ -58,6 +59,22 @@ def _escape(text: str) -> str:
 
 def is_not_covered(answer: str) -> bool:
     return answer.strip() == NOT_COVERED
+
+
+def visible_tokens(tokens: Iterable[str]) -> Iterator[str]:
+    """Passes tokens on, holding back a reply that may turn out to be NOT_COVERED."""
+    held = ""
+    started = False
+    for token in tokens:
+        if started:
+            yield token
+            continue
+        held += token
+        if not NOT_COVERED.startswith(held.strip()):
+            started = True
+            yield held
+    if not started and not is_not_covered(held):
+        yield held
 
 
 def parse_units(answer: str, source_ids: set[str]) -> list[Unit]:
