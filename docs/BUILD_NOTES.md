@@ -129,3 +129,29 @@ didn't, and why. Numbers name the run file they come from.
   0.04 ms cached.
 - **Whole answer, only 7 questions:** 172 s cold, 0.17 ms cached. The cold time is Google's queue
   that night, not this app. The cached time leaves out the replayed token stream.
+
+## Task 10: answer evaluation (2026-12-28, not finished)
+
+- **Added:** `lastrag/eval_answers.py`. It works on four questions at once, saves each answer as it
+  finishes, and continues from the saved file when rerun.
+- **What stopped it:** the free tier allows 20 `gemini-4-hydrogen` calls a day. 7 of 200 questions are
+  done (`runs/answers/expertwritten/`). At that rate the rest takes about 10 days.
+- **What I noticed:** 3 of the 7 were declined although a correct article was among the sources. The
+  model gets only the best section of each article. A one-off check, not a stored run: for 166
+  questions with a correct article in the sources, the section sent has a median 47% of the words in
+  the expert's answer, and the whole article has 81%. So the missing text is often in the same article.
+- **Next:** try sending neighbouring sections before spending 10 days of quota on this version.
+
+## Task 13: results and how-it-works pages (2026-12-28)
+
+- **Added:** both pages. All numbers come from `/api/results`, which reads `runs/`.
+- **Fixed on the way:** 4 answers gave "claims supported 1.000 [1.00, 1.00]", which looks certain and
+  isn't. The page now says when a run is partial.
+- **Real backend check:** new question, highlight, follow-up, cached repeat (0.4 ms), off-topic
+  refusal with no model call, and all five search settings.
+
+## Task 14: report and README (2026-12-28)
+
+- **Added:** `reports/rag_app.md` and a new README. The result tables were filled in from `runs/` by a
+  script, not typed.
+- **Open:** the answer evaluation.

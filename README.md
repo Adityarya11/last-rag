@@ -1,31 +1,115 @@
 # last-rag
 
-so the whole idea is, as we move to the next level of the rag, we try each of the ways, the known cheap ways and the best possible ways, one can
-implement in the RAG architecture and then we check everything setting a benchmark for the new people and yeah like said, no method is better,
-its all about the use-case and stuff..
+A RAG chat app over a real company's help center that runs on one laptop and shows its work: every
+sentence links to its source, every claim is checked, and every stage shows its time, tokens and
+cost. Behind it is a measured comparison of common RAG techniques, where the simple setup won.
 
-## Disclaimer
+In 2025 I built an FAQ bot during an internship. I tuned its search by hand, with fixed weights, and
+the gains were small. This is that idea again, done properly: each technique is a switch, and a
+switch is on by default only if the numbers say it helps.
 
-This benchmarking is not a substitute for your own judgement. The results are not always indicative of the best approach for a given use case.
-there are few points to note:
+![A question answered with citations, sources and the stage trace](docs/chat.png)
 
-1. The dataset is WixQ QnAs. This may or may not be representative of your use case.
-2. The results are not always indicative of the best approach for a given use case. You should always use your own judgement when selecting a RAG component, and better to look at your use-cases as well.
-3. No LangChain, LangGraph or any third-party libraries were used in this benchmarking. This is solely a model based approach. The things i have used in making and using are referenced [here](<>).
-4. I aint no Linus torvalds, dont expect me to write the best code, I am learning and improving. This is only a benchmarking experiment.
-5. Any improvements or suggestions are welcome.
+## What it does
 
-## WHAT? - I just want to :)
+- Answers questions from 6,221 public Wix help articles
+  ([WixQA](https://huggingface.co/datasets/Wix/WixQA), MIT license, Wix.com AI Research).
+- Refuses when nothing in the articles is close to the question, without calling a model.
+- Cites a source for each sentence, checks each cited sentence against that source with a second
+  model, and highlights the passage behind it.
+- Rewrites follow-ups ("and how do I undo that?") into full questions before searching.
+- Remembers finished work on disk, so a repeated question costs nothing.
 
-last-rag is an educational, mesaured RAG system. It uses open source WixQ QnAs as a knowledge base. As the name suggests, it benchmarks every single possible RAG component against the queries it receives. The final product may look like a toggle metrics, where users can switch between different RAG components and see how they perform. This gave them the idea of whether or not how each of the RAG components performed against the queries they received.
+Search and embedding run on an RTX 3050 laptop GPU with 4 GB of memory. Gemini writes and checks the
+answers on its free tier. There are no orchestration frameworks (no LangChain, LangGraph or
+LlamaIndex): each stage is a plain Python function.
 
-> The point to make this is to show that using all the RAG components together is not always the best. It is often better to use a simpler, more focused approach that focuses on a single RAG component. Based on the results of this benchmarking, it is clear that using all the RAG components together is not always the best approach. Also, it is important to note that the results of this benchmarking are not always indicative of the best approach for a given use case. You should always use your own judgement when selecting a RAG component, and better to look at your use-cases as well.
+## Results
 
-## WHY? - A reference to the Past
+### Finding the right article
 
-The idea of this experiment came from my previous internship where i was working on the RAG pipeline and specifically the retrieval pipeline. I tried several nuanced apprach and naive approaches but the results were not commendable. I ultimately used a weighted approach to improve the results. But this was a hard and static way to improve the results. I wanted to see if i could do better, eventually i got to know about the re-ranking and cross-encoders for the top-k retrieval. I researched a lot and came up with again a dumb approach (i was learning) though it only improved the results marginally. I changed the models, like instead of using dense retrieval models, i used sparse retrieval models. I also tried swapping the embedding models, but again nothing much, eventually, i continued with the project and it got handled by a senior dev. I was then working on the api-designing, integrations and vectorDB optimisations.
-After an year, I thought i should give it a try to make it better. Actually, i watched a video on RAG improvements and i was inspired to try out the re-ranking and cross-encoders. But thought what were the odds of adding other components, and just to check whether it would improve the results. With a lot of things in the market now, like people are using decision models to bifurcate the ambigous, meta queries, with the one that are genuine to the knowledge base and they are getting good results. Hence, I decided to just add all the things and make it interactive using toggle buttons to let users see how the results change with different configurations.
+Share of questions with a correct article in the top five, with 95% intervals, on 200 questions per
+set. Times are for ExpertWritten.
 
-## HOW? - the benchmarkmaxxing
+| Search | ExpertWritten | Simulated | Median time |
+|---|---|---|---|
+| Dense (default) | 0.830 [0.78, 0.88] | 0.700 [0.64, 0.76] | 110 ms |
+| BM25 | 0.595 [0.53, 0.66] | 0.540 [0.47, 0.61] | 11 ms |
+| Hybrid (RRF) | 0.780 [0.72, 0.83] | 0.690 [0.62, 0.76] | 138 ms |
+| Dense + MiniLM reranker | 0.780 [0.72, 0.83] | 0.680 [0.61, 0.74] | 384 ms |
+| Dense + BGE reranker | 0.840 [0.79, 0.89] | 0.680 [0.61, 0.74] | 896 ms |
 
-So i had a chat with my companion (claude) and came with this idea of toggle and let users see how the results change with different configurations. I have been desiging the structure, but first, i am sourcing the tools and ofcourse the data for the benchmarking process. I am writing standalone scripts with the tools and collecting the results as an in-house testing.
+Neither keyword search nor a reranker gave a gain that holds up on both sets, so plain dense search
+is the default.
+
+### Knowing when not to answer
+
+The gate refuses 27 of 30 off-topic questions and wrongly refuses 1 of 200 real
+ones it was not tuned on.
+
+### Caching (median times)
+
+| Step | First time | Repeated | Questions |
+|---|---|---|---|
+| Embed the question | 100 ms | 0.03 ms | 400 |
+| Search | 50 ms | 0.04 ms | 400 |
+| Whole answer | 172 s | 0.17 ms | 7 |
+
+The first-time answer is slow because Gemini's free tier was heavily queued during that run.
+
+### Answer quality: not measured yet
+
+The free tier allows 20 calls a day to the answering model, so only 7 of 200 questions are done.
+That is too few to report. The partial run is in `runs/answers/`.
+
+## Run it
+
+You need [uv](https://docs.astral.sh/uv/), Node 22, an NVIDIA GPU with about 4 GB of memory, and a
+free [Gemini API key](https://aistudio.google.com/apikey).
+
+```bash
+uv sync
+echo "GEMINI_API_KEY=your-key" > .env
+
+# download the articles and build the search index (needs the GPU, one time)
+uv run --no-sync python -c "from lastrag.index import open_table; open_table('html', 'section')"
+
+npm --prefix frontend install
+npm --prefix frontend run build
+uv run --no-sync python -m lastrag.server   # then open http://127.0.0.1:8000
+```
+
+To repeat the measurements:
+
+```bash
+uv run --no-sync python -m lastrag.evaluate --chunker section --source html   # retrieval
+uv run --no-sync python -m lastrag.gate calibrate                             # the refusal gate
+uv run --no-sync python -m lastrag.gate check
+uv run --no-sync python -m lastrag.eval_answers --set expertwritten           # answers
+uv run --no-sync python -m lastrag.bench_cache                                # cold vs cached
+```
+
+## Before you copy these results
+
+This is the smallest honest version of a RAG system. The articles are clean and well structured and
+needed little preparation, so the results will not carry over blindly to messy company data. "Off by
+default" here means "did not help on this data". The switches are there so you can find out what
+helps on yours.
+
+## Next
+
+- Finish the answer evaluation.
+- Send the model more of each article. It now gets only the best-matching section, which can leave out
+  the steps, and then it declines a question the article does answer.
+- A second round on reranking: blending scores, or training a small reranker on this kind of data.
+- Sorting questions by type before searching.
+- Checking the claim verifier against human labels.
+- Query rewriting tricks (HyDE, multi-query) and a retry when the evidence is weak.
+- A cache that recognises questions with the same meaning, not just the same words.
+
+## More
+
+- [`reports/rag_app.md`](reports/rag_app.md): how the app was measured, and its limits
+- [`reports/retrieval_baselines.md`](reports/retrieval_baselines.md): the retrieval experiments
+- [`docs/BUILD_NOTES.md`](docs/BUILD_NOTES.md): what worked and what didn't, step by step
+- [`docs/WALKTHROUGH.md`](docs/WALKTHROUGH.md): a plain-language tour of the retrieval code
