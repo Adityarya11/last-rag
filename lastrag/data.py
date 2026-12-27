@@ -52,6 +52,13 @@ def load_corpus() -> dict[str, Article]:
     }
 
 
+@lru_cache(maxsize=1)
+def load_urls() -> dict[str, str]:
+    """Article id -> help-center URL, without parsing the articles."""
+    rows = load_dataset(REPO, "wix_kb_corpus", split="train")
+    return dict(zip(rows["id"], rows["url"]))
+
+
 @cache
 def load_qa(name: str) -> tuple[QA, ...]:
     """One QA set: 'expertwritten' (200), 'simulated' (200) or 'synthetic' (6,221)."""

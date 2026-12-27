@@ -34,3 +34,12 @@ didn't, and why. Numbers name the run file they come from.
   minute would add up to 6 seconds to a chat turn without saving any quota.
 - A stream is retried only before its first token. After that, a retry would show the reader a
   second, different answer.
+
+## Task 4: labelled sources (2026-12-27)
+
+- **Added:** `Retriever.sources()` returns S1..S5 (best chunk of each of the top 5 articles), the
+  best dense similarity for the gate, and timings for the `embed` and `retrieve` stages.
+- **Checked:** on 6 real questions, the article order matches the measured `search()` for all five
+  configs (dense, bm25, rrf, +minilm, +bge), so what the app shows is what was evaluated.
+- **Choice:** BM25 and RRF hits also show cosine similarity as their score, looked up for just the
+  final chunks. One score with one meaning is easier to read than a BM25 number beside a cosine.

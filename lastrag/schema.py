@@ -1,0 +1,28 @@
+"""The two records passed between pipeline stages."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Source:
+    id: str  # "S1".."S5", the label the model cites
+    chunk_id: str
+    article_id: str
+    title: str
+    url: str
+    text: str
+    score: float  # cosine similarity to the question
+
+
+@dataclass
+class StageTrace:
+    stage: str
+    ms: float
+    cache_hit: bool
+    model: str | None = None
+    input_tokens: int = 0
+    output_tokens: int = 0
+    cached_tokens: int = 0
+    paid_equiv_usd: float = 0.0

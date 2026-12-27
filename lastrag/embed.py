@@ -8,6 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
+from .cache import Cache, make_key
+
 MODEL = "google/embeddinggemma-2"
 MAX_TOKENS = 2048  # the model allows 8k; this is what fits in 4 GB of VRAM
 CACHE = Path(__file__).resolve().parent.parent / "indexes" / "embeddings"
@@ -48,6 +50,19 @@ def embed_queries(
         )
         .astype(np.float32)
     )
+
+
+def embed_query(query: str, cache: Cache | None) -> tuple[np.ndarray, bool]:
+    """The query's vector, and whether it came from the cache."""
+    if cache is None:
+        return embed_queries([query])[0], False
+    key = make_key(MODEL, "SearchQuery", query)
+    vector = cache.get_vector("query_embedding", key)
+    if vector is not None:
+        return vector, True
+    vector = embed_queries([query])[0]
+    cache.put_vector("query_embedding", key, vector)
+    return vector, False
 
 
 def embed_docs(texts: list[str], dim: int = 768, batch_size: int = 8) -> np.ndarray:

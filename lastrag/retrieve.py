@@ -2,16 +2,21 @@
 
 from __future__ import annotations
 
+import time
 from collections import defaultdict
 from dataclasses import asdict, dataclass
 from functools import cached_property
 from typing import Literal
 
+import numpy as np
+
+from .cache import Cache, make_key
 from .chunking import Chunker
-from .data import TextSource
-from .embed import embed_queries
+from .data import TextSource, load_urls
+from .embed import embed_queries, embed_query
 from .index import open_table
 from .rerank import rerank
+from .schema import Source, StageTrace
 
 Method = Literal["bm25", "dense", "rrf"]
 METHODS: tuple[Method, ...] = ("bm25", "dense", "rrf")
@@ -20,6 +25,8 @@ FETCH_CHUNKS = (
     200  # enough chunks to fill the top 20 articles even when several share one
 )
 RERANK_CANDIDATES = 30  # chunks the cross-encoder reads ("fetch 20-25, keep 5-10")
+SOURCES = 5  # articles given to the LLM; matches the measured recall@5
+CHUNK_COLUMNS = ["chunk_id", "article_id", "title", "text"]
 
 
 @dataclass(frozen=True)
@@ -82,6 +89,79 @@ class Retriever:
             return rrf([self._bm25(query), self._dense(query)])
         raise ValueError(f"unknown method: {self.config.method}")
 
+    @cached_property
+    def urls(self) -> dict[str, str]:
+        return load_urls()
+
+    def sources(
+        self, query: str, cache: Cache | None
+    ) -> tuple[list[Source], float, list[StageTrace]]:
+        """The labelled sources, the best dense similarity, and the stage timings."""
+        start = time.perf_counter()
+        vector, embed_hit = embed_query(query, cache)
+        embed_ms = (time.perf_counter() - start) * 1000
+
+        start = time.perf_counter()
+        key = make_key(self.config.name, query)
+        found = cache.get("retrieval", key) if cache else None
+        retrieve_hit = found is not None
+        if found is None:
+            sources, best = self._find_sources(query, vector)
+            found = {"sources": [asdict(s) for s in sources], "best": best}
+            if cache:
+                cache.put("retrieval", key, found)
+        retrieve_ms = (time.perf_counter() - start) * 1000
+
+        traces = [
+            StageTrace("embed", embed_ms, embed_hit),
+            StageTrace("retrieve", retrieve_ms, retrieve_hit),
+        ]
+        return [Source(**s) for s in found["sources"]], found["best"], traces
+
+    def _find_sources(
+        self, query: str, vector: np.ndarray
+    ) -> tuple[list[Source], float]:
+        dense = self._dense_rows(query, FETCH_CHUNKS, vector)
+        best = 1 - dense[0]["_distance"]
+        rows = _best_chunks(self._rank_rows(query, dense))[:SOURCES]
+
+        # keyword hits come without a cosine distance
+        missing = [r["chunk_id"] for r in rows if "_distance" not in r]
+        if missing:
+            distances = self._distances(missing, vector)
+            for r in rows:
+                r.setdefault("_distance", distances.get(r["chunk_id"]))
+        return top_sources(rows, self.urls), best
+
+    def _rank_rows(self, query: str, dense: list[dict]) -> list[dict]:
+        """Chunk rows in the same article order that search() gives."""
+        if self.config.reranker != "off":
+            top = rerank(self.config.reranker, query, dense[:RERANK_CANDIDATES])
+            return top + dense
+        if self.config.method == "dense":
+            return dense
+        keyword = self._bm25_rows(query)
+        if self.config.method == "bm25":
+            return keyword
+        order = rrf([_articles(keyword), _articles(dense)])
+        by_article = {}
+        for r in _best_chunks(dense + keyword):
+            by_article[r["article_id"]] = r
+        return [by_article[article_id] for article_id in order]
+
+    def _distances(self, chunk_ids: list[str], vector: np.ndarray) -> dict[str, float]:
+        """Cosine distance from the query vector to each of these chunks."""
+        ids = ", ".join(f"'{chunk_id}'" for chunk_id in chunk_ids)
+        rows = (
+            self.table.search(vector, vector_column_name="vector")
+            .distance_type("cosine")
+            .where(f"chunk_id IN ({ids})", prefilter=True)
+            .limit(len(chunk_ids))
+            .select(["chunk_id", "_distance"])
+            .to_list()
+        )
+        return {r["chunk_id"]: r["_distance"] for r in rows}
+
     def _filter(self, search):
         """Apply the article_type filter before ranking, so top-k is not wasted."""
         if self.config.no_requests:
@@ -91,31 +171,63 @@ class Retriever:
     def _dense(self, query: str) -> list[str]:
         return _articles(self._dense_rows(query, FETCH_CHUNKS))
 
-    def _dense_rows(self, query: str, limit: int) -> list[dict]:
-        q = embed_queries([query])[0]
+    def _dense_rows(
+        self, query: str, limit: int, vector: np.ndarray | None = None
+    ) -> list[dict]:
+        q = embed_queries([query])[0] if vector is None else vector
         return (
             self._filter(self.table.search(q, vector_column_name="vector"))
             .distance_type("cosine")
             .limit(limit)
-            .select(["article_id", "title", "text"])
+            .select([*CHUNK_COLUMNS, "_distance"])
             .to_list()
         )
 
     def _bm25(self, query: str) -> list[str]:
-        rows = (
+        return _articles(self._bm25_rows(query))
+
+    def _bm25_rows(self, query: str) -> list[dict]:
+        return (
             self._filter(
                 self.table.search(query, query_type="fts", fts_columns="search_text")
             )
             .limit(FETCH_CHUNKS)
-            .select(["article_id"])
+            .select([*CHUNK_COLUMNS, "_score"])
             .to_list()
         )
-        return _articles(rows)
 
 
 def _articles(rows: list[dict]) -> list[str]:
     """Ranked chunks -> ranked article ids (an article keeps its best chunk's rank)."""
     return list(dict.fromkeys(r["article_id"] for r in rows))
+
+
+def _best_chunks(rows: list[dict]) -> list[dict]:
+    """The first (best ranked) row of each article, order kept."""
+    best = {}
+    for r in rows:
+        best.setdefault(r["article_id"], r)
+    return list(best.values())
+
+
+def top_sources(
+    rows: list[dict], urls: dict[str, str], n: int = SOURCES
+) -> list[Source]:
+    """The best chunk of each of the first n articles, labelled S1, S2, ..."""
+    sources = []
+    for i, r in enumerate(_best_chunks(rows)[:n], start=1):
+        sources.append(
+            Source(
+                id=f"S{i}",
+                chunk_id=r["chunk_id"],
+                article_id=r["article_id"],
+                title=r["title"],
+                url=urls[r["article_id"]],
+                text=r["text"],
+                score=1 - r["_distance"],
+            )
+        )
+    return sources
 
 
 def rrf(rankings: list[list[str]], k: int = 60) -> list[str]:
