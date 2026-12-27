@@ -65,6 +65,19 @@ def embed_query(query: str, cache: Cache | None) -> tuple[np.ndarray, bool]:
     return vector, False
 
 
+def embed_passages(texts: list[str]) -> np.ndarray:
+    """Document vectors for a few short texts, without embed_docs' file cache."""
+    return (
+        model()
+        .encode(
+            [doc_text("", text) for text in texts],
+            normalize_embeddings=True,
+            convert_to_numpy=True,
+        )
+        .astype(np.float32)
+    )
+
+
 def embed_docs(texts: list[str], dim: int = 768, batch_size: int = 8) -> np.ndarray:
     """Embeds documents, reusing a cached .npy when the exact same texts were seen before."""
     key = hashlib.sha256(

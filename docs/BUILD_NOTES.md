@@ -52,3 +52,12 @@ didn't, and why. Numbers name the run file they come from.
   don't exist (removed and counted), `1.` list markers, and "e.g." not ending a sentence.
 - **Choice:** a sentence that tried to cite in the wrong format (`[1]`, `(S2)`) counts as uncited
   even when it is short, so format mistakes show up in the numbers.
+
+## Task 7: verify and highlight (2026-12-27)
+
+- **Added:** `lastrag/verify.py`. One flash-lite call judges every cited sentence of an answer.
+  If that call fails, `gemini-decision-1` answers yes/no per sentence. If both fail, the sentences
+  are marked unverified and the answer still shows.
+- **Added:** `highlight` finds the closest sentence in the cited chunk with the local embedding
+  model. All sentences of an answer share two GPU batches, instead of two passes per sentence.
+- **Limit:** the verifier is an LLM and was not checked against human labels.

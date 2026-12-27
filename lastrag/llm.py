@@ -65,6 +65,16 @@ class EmptyResponse(Exception):
     """The model answered with no text."""
 
 
+# everything a model call can raise that is about the service and not about our code
+LLM_ERRORS = (
+    QuotaExhausted,
+    RateLimited,
+    ModelUnavailable,
+    EmptyResponse,
+    errors.APIError,
+)
+
+
 @dataclass(frozen=True)
 class LLMResult:
     text: str
