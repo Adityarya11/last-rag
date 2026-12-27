@@ -3,7 +3,13 @@ import json
 import numpy as np
 import pytest
 
-from lastrag.gate import best_similarities, load_threshold, percentiles, should_abstain
+from lastrag.gate import (
+    best_similarities,
+    calibration,
+    load_threshold,
+    percentiles,
+    should_abstain,
+)
 
 
 def test_only_scores_below_the_threshold_abstain():
@@ -29,3 +35,14 @@ def test_best_similarity_is_the_closest_document():
     documents = np.array([[1, 0], [0, 1]], dtype=np.float32)
     queries = np.array([[0.6, 0.8], [1, 0]], dtype=np.float32)
     assert best_similarities(queries, documents) == pytest.approx([0.8, 1.0])
+
+
+def test_threshold_comes_from_real_questions_not_synthetic_ones():
+    scores = {
+        "simulated": np.linspace(0.7, 0.9, 101),
+        "synthetic": np.linspace(0.8, 1.0, 101),
+    }
+    run = calibration(scores)
+    assert run["calibrated_on"] == "simulated"
+    assert run["threshold"] == run["percentiles"]["simulated"]["p2"]
+    assert run["percentiles"]["synthetic"]["p2"] > run["threshold"]

@@ -18,7 +18,11 @@ ROOT = Path(__file__).resolve().parent.parent
 THRESHOLD_PATH = ROOT / "runs" / "gate" / "threshold.json"
 OFFTOPIC_PATH = ROOT / "evalsets" / "offtopic.json"
 PERCENTILES = (1, 2, 5, 10, 50)
-THRESHOLD_PERCENTILE = "p2"  # refuses about 2% of in-scope questions by construction
+THRESHOLD_PERCENTILE = "p2"  # refuses about 2% of its own set by construction
+# Synthetic questions were written from the articles and sit much closer to them than
+# real ones: their p2 refuses over half of the real questions. It is saved to show that.
+CALIBRATION_SET = "simulated"
+REJECTED_SET = "synthetic"
 BATCH = 256
 
 NOT_IN_KB_TEXT = (
@@ -54,28 +58,37 @@ def _score(questions: list[str]) -> np.ndarray:
     return best_similarities(embed_queries(questions), documents)
 
 
+def calibration(scores: dict[str, np.ndarray]) -> dict:
+    """The threshold, with the percentiles of every set it could have come from."""
+    tables = {name: percentiles(values) for name, values in scores.items()}
+    return {
+        "calibrated_on": CALIBRATION_SET,
+        "n": len(scores[CALIBRATION_SET]),
+        "percentiles": tables,
+        "threshold": tables[CALIBRATION_SET][THRESHOLD_PERCENTILE],
+    }
+
+
 def calibrate() -> None:
-    """Sets the threshold from the 6,221 synthetic questions, which are all in scope."""
-    scores = _score([qa.question for qa in load_qa("synthetic")])
-    table = percentiles(scores)
+    """Sets the threshold from questions that are all in scope."""
+    scores = {}
+    for name in (CALIBRATION_SET, REJECTED_SET):
+        scores[name] = _score([qa.question for qa in load_qa(name)])
     run = {
         "config_name": RetrieverConfig().name,
-        "calibrated_on": "synthetic",
-        "n": len(scores),
-        "percentiles": table,
-        "threshold": table[THRESHOLD_PERCENTILE],
+        **calibration(scores),
         "git": git_sha(),
         "created": datetime.now(UTC).isoformat(timespec="seconds"),
     }
     THRESHOLD_PATH.parent.mkdir(parents=True, exist_ok=True)
     THRESHOLD_PATH.write_text(json.dumps(run, indent=1), encoding="utf-8")
-    print(json.dumps(run, indent=1))
 
 
 def check() -> None:
     """Measures the gate on the 400 test questions and the 30 off-topic ones."""
     run = json.loads(THRESHOLD_PATH.read_text(encoding="utf-8"))
     threshold = run["threshold"]
+    rejected = run["percentiles"][REJECTED_SET][THRESHOLD_PERCENTILE]
     run["false_refusals"] = {}
     for qa_set in EVAL_SETS:
         scores = _score([qa.question for qa in load_qa(qa_set)])
@@ -84,6 +97,8 @@ def check() -> None:
             "n": len(scores),
             "refused": refused,
             "rate": refused / len(scores),
+            "held_out": qa_set != CALIBRATION_SET,
+            "refused_at_synthetic_threshold": int((scores < rejected).sum()),
         }
 
     items = json.loads(OFFTOPIC_PATH.read_text(encoding="utf-8"))
