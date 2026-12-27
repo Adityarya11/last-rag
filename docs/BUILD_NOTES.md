@@ -71,3 +71,20 @@ didn't, and why. Numbers name the run file they come from.
 - **Didn't work first time:** a disk scan I started overlapped the ExpertWritten +bge and +minilm
   runs, so those two were repeated.
 - **Also:** `git_sha()` now ignores `runs/`. Without that, saving one run marked the next `-dirty`.
+
+## Task 5: abstain gate (2026-12-28)
+
+- **Added:** `lastrag/gate.py` and 30 off-topic questions in `evalsets/offtopic.json`. If the
+  closest passage is less similar than a threshold, the app refuses without calling a model.
+- **Didn't work:** the planned threshold, the 2nd percentile of the 6,221 Synthetic questions
+  (0.825). It refused 105 of 200 ExpertWritten and 132 of 200 Simulated questions, all answerable.
+  Synthetic questions were written by a model from the articles, so they reuse the articles' words.
+  Real users don't.
+- **Works:** the same percentile taken over the Simulated questions (0.734). On the held-out
+  ExpertWritten set it refuses 1 of 200 real questions, and it catches 27 of 30 off-topic ones.
+  Run: `runs/gate/threshold.json`.
+- **Let through:** Shopify product variants, income taxes, and Facebook ads. All three sound like
+  things Wix has articles about. The model can still answer NOT_COVERED for them.
+- **Limit:** the threshold rests on 200 questions, so its 2nd percentile is set by about 4 of them.
+- **Faster than planned:** scoring all questions with one matrix product takes under a minute. The
+  plan expected 15 minutes. The scores match the live retriever to within 0.006.

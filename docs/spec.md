@@ -104,6 +104,10 @@ title, url, text, score}`. Short ids, because models copy short tokens reliably.
 - Threshold = 2nd percentile of the best-chunk similarity over all 6,221 Synthetic questions
   (all in scope). This sets an in-domain refusal rate of about 2% on Synthetic by construction.
   Stored with its percentile table in `runs/gate/threshold.json`.
+- **Changed on 2026-12-28:** the threshold is the 2nd percentile of the 200 *Simulated* questions
+  instead. The Synthetic one (0.825) refused 105 of 200 ExpertWritten and 132 of 200 Simulated
+  questions, because Synthetic questions were written from the articles and sit much closer to
+  them. ExpertWritten is the held-out check. Both percentile tables are in the run file.
 - Below threshold, the reply is the fixed text `NOT_IN_KB_TEXT`, with no LLM call.
 - Reported: the gate's false-refusal rate on the 400 test questions (all answerable), the
   model's own `NOT_COVERED` rate, and how many of 30 off-topic questions are caught (written by

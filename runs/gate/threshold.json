@@ -1,0 +1,226 @@
+{
+ "config_name": "dense|section|html",
+ "calibrated_on": "simulated",
+ "n": 200,
+ "percentiles": {
+  "simulated": {
+   "p1": 0.725624144077301,
+   "p2": 0.7340867519378662,
+   "p5": 0.7448742389678955,
+   "p10": 0.7549042701721191,
+   "p50": 0.8078690767288208
+  },
+  "synthetic": {
+   "p1": 0.8137620091438293,
+   "p2": 0.8249165415763855,
+   "p5": 0.8407930731773376,
+   "p10": 0.8528807759284973,
+   "p50": 0.8886164426803589
+  }
+ },
+ "threshold": 0.7340867519378662,
+ "git": "4854c41",
+ "created": "2026-12-27T18:47:30+00:00",
+ "false_refusals": {
+  "expertwritten": {
+   "n": 200,
+   "refused": 1,
+   "rate": 0.005,
+   "held_out": true,
+   "refused_at_synthetic_threshold": 105
+  },
+  "simulated": {
+   "n": 200,
+   "refused": 4,
+   "rate": 0.02,
+   "held_out": false,
+   "refused_at_synthetic_threshold": 132
+  }
+ },
+ "offtopic": {
+  "n": 30,
+  "caught": 27,
+  "questions": [
+   {
+    "question": "What's the weather in Mumbai tomorrow?",
+    "kind": "far",
+    "best": 0.610887348651886,
+    "caught": true
+   },
+   {
+    "question": "Who won the last cricket world cup?",
+    "kind": "far",
+    "best": 0.5709480047225952,
+    "caught": true
+   },
+   {
+    "question": "How do I make a good butter chicken?",
+    "kind": "far",
+    "best": 0.5916704535484314,
+    "caught": true
+   },
+   {
+    "question": "What is the integral of x squared?",
+    "kind": "far",
+    "best": 0.6280578970909119,
+    "caught": true
+   },
+   {
+    "question": "Write a Python function that reverses a linked list.",
+    "kind": "far",
+    "best": 0.5897558331489563,
+    "caught": true
+   },
+   {
+    "question": "What is the capital of Mongolia?",
+    "kind": "far",
+    "best": 0.5672285556793213,
+    "caught": true
+   },
+   {
+    "question": "How many calories are in a banana?",
+    "kind": "far",
+    "best": 0.634171187877655,
+    "caught": true
+   },
+   {
+    "question": "Can you recommend a good thriller movie?",
+    "kind": "far",
+    "best": 0.5970107316970825,
+    "caught": true
+   },
+   {
+    "question": "How do I change a flat tyre?",
+    "kind": "far",
+    "best": 0.6476165652275085,
+    "caught": true
+   },
+   {
+    "question": "What are the symptoms of the flu?",
+    "kind": "far",
+    "best": 0.6120005249977112,
+    "caught": true
+   },
+   {
+    "question": "Tell me a joke about cats.",
+    "kind": "far",
+    "best": 0.5965434908866882,
+    "caught": true
+   },
+   {
+    "question": "How far is the moon from the Earth?",
+    "kind": "far",
+    "best": 0.6194870471954346,
+    "caught": true
+   },
+   {
+    "question": "What's the best way to learn guitar?",
+    "kind": "far",
+    "best": 0.6498239040374756,
+    "caught": true
+   },
+   {
+    "question": "How do I train for a half marathon?",
+    "kind": "far",
+    "best": 0.6486334204673767,
+    "caught": true
+   },
+   {
+    "question": "Who wrote Pride and Prejudice?",
+    "kind": "far",
+    "best": 0.5739328861236572,
+    "caught": true
+   },
+   {
+    "question": "What is the boiling point of ethanol?",
+    "kind": "far",
+    "best": 0.5814632773399353,
+    "caught": true
+   },
+   {
+    "question": "How do I get a red wine stain out of a shirt?",
+    "kind": "far",
+    "best": 0.6237065196037292,
+    "caught": true
+   },
+   {
+    "question": "Explain how photosynthesis works.",
+    "kind": "far",
+    "best": 0.6145806312561035,
+    "caught": true
+   },
+   {
+    "question": "How do I add a product variant in Shopify?",
+    "kind": "near_miss",
+    "best": 0.7867105603218079,
+    "caught": false
+   },
+   {
+    "question": "How do I install a plugin on WordPress?",
+    "kind": "near_miss",
+    "best": 0.7108047008514404,
+    "caught": true
+   },
+   {
+    "question": "How do I file my income taxes?",
+    "kind": "near_miss",
+    "best": 0.7477619647979736,
+    "caught": false
+   },
+   {
+    "question": "How do I set up a Squarespace blog?",
+    "kind": "near_miss",
+    "best": 0.7316372990608215,
+    "caught": true
+   },
+   {
+    "question": "How do I host a static site on GitHub Pages?",
+    "kind": "near_miss",
+    "best": 0.7160054445266724,
+    "caught": true
+   },
+   {
+    "question": "How do I create a pivot table in Excel?",
+    "kind": "near_miss",
+    "best": 0.6606742143630981,
+    "caught": true
+   },
+   {
+    "question": "How do I recover my Gmail password?",
+    "kind": "near_miss",
+    "best": 0.720252275466919,
+    "caught": true
+   },
+   {
+    "question": "How do I run a Facebook ad campaign without a website?",
+    "kind": "near_miss",
+    "best": 0.7667607665061951,
+    "caught": false
+   },
+   {
+    "question": "How do I register a limited company?",
+    "kind": "near_miss",
+    "best": 0.6889958381652832,
+    "caught": true
+   },
+   {
+    "question": "How do I configure an nginx reverse proxy?",
+    "kind": "near_miss",
+    "best": 0.6737357378005981,
+    "caught": true
+   },
+   {
+    "question": "How do I refund a customer in Stripe's API with curl?",
+    "kind": "near_miss",
+    "best": 0.7233774662017822,
+    "caught": true
+   },
+   {
+    "question": "How do I design a logo in Photoshop?",
+    "kind": "near_miss",
+    "best": 0.722893476486206,
+    "caught": true
+   }
+  ]
+ }
+}
