@@ -99,3 +99,13 @@ didn't, and why. Numbers name the run file they come from.
 - **When Gemini is busy** (live app only): the question goes to flash-lite and the trace names the
   model used. The busy model is skipped for a minute, so each question doesn't wait for a timeout.
 - **NOT_COVERED** never flashes on screen: tokens are held back while they could still turn into it.
+
+## Task 9: API server (2026-12-28)
+
+- **Added:** `lastrag/server.py` (FastAPI). `POST /api/chat` streams the pipeline's events; the other
+  routes serve options, examples, results and cache control. It binds to 127.0.0.1 only.
+- **Checked live:** a new question streams a cited answer; the same question again takes under
+  1 ms, all from cache; "butter chicken" is refused with zero model calls; a follow-up is
+  rewritten; bm25, rrf, bge and minilm each change the sources.
+- **Seen live:** hydrogen timed out on one question and flash-lite answered instead, as designed.
+- The first question with a reranker is slow, because that is when its model loads.
