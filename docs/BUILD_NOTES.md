@@ -97,7 +97,7 @@ didn't, and why. Numbers name the run file they come from.
   own sources, so the citations always point at the passages the answer was written from.
 - **Never cached:** errors, half-finished streams, and answers whose claims could not be checked.
 - **When Gemini is busy** (live app only): the question goes to flash-lite and the trace names the
-  model used. The busy model is skipped for a minute, so each question doesn't wait for a timeout.
+  model used. The busy model is skipped for 5 minutes, so each question doesn't wait for a timeout.
 - **NOT_COVERED** never flashes on screen: tokens are held back while they could still turn into it.
 
 ## Task 9: API server (2026-12-28)

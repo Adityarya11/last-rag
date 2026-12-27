@@ -27,7 +27,7 @@ from .verify import highlight, verify
 HISTORY_MESSAGES = 6  # the last 3 turns
 HISTORY_CHARS = 600  # enough of an old answer to resolve "that"
 REPLAY_CHARS = 20  # piece size when a cached answer is streamed again
-BUSY_SECONDS = 60.0  # how long to skip a model that just failed
+BUSY_SECONDS = 300.0  # how long to skip a model that just failed; congestion lasts
 
 THINKING = {HYDROGEN: "low", FLASH_LITE: "minimal"}
 
