@@ -217,17 +217,18 @@ README.
 
 ## 13. Done when
 
-- [ ] `uv run --no-sync python -m lastrag.server` serves the built UI on `http://127.0.0.1:8000`.
-- [ ] A new question streams a cited answer with sources, badges, highlights and a trace.
-- [ ] Asking the same question again is served from cache: ⚡ on every stage, total under
+- [x] `uv run --no-sync python -m lastrag.server` serves the built UI on `http://127.0.0.1:8000`.
+- [x] A new question streams a cited answer with sources, badges, highlights and a trace.
+- [x] Asking the same question again is served from cache: ⚡ on every stage, total under
       100 ms excluding streaming replay, $0.
-- [ ] A follow-up ("and how do I undo that?") shows the rewritten query.
-- [ ] An off-topic question returns `NOT_IN_KB_TEXT` with zero LLM calls in the trace.
-- [ ] Toggling BM25 / RRF / bge changes the sources.
+- [x] A follow-up ("and how do I undo that?") shows the rewritten query.
+- [x] An off-topic question returns `NOT_IN_KB_TEXT` with zero LLM calls in the trace.
+- [x] Toggling BM25 / RRF / bge changes the sources.
 - [ ] `runs/answers/expertwritten/...json`, `runs/gate/threshold.json` and
       `runs/cache/bench.json` exist from real runs. Simulated too if quota allowed.
-- [ ] `reports/rag_app.md` and the README report those numbers, with every number traceable to
+      (2026-12-28: the answer run has 7 of 200 questions; 20 free calls a day.)
+- [x] `reports/rag_app.md` and the README report those numbers, with every number traceable to
       a file in `runs/`.
-- [ ] `uv run --no-sync pytest` passes; `uv run --no-sync ruff check .` is clean;
-      `pnpm -C frontend build` succeeds.
-- [ ] Everything is committed on `feat/rag-app`; `main` is untouched.
+- [x] `uv run --no-sync pytest` passes; `uv run --no-sync ruff check .` is clean;
+      `npm --prefix frontend run build` succeeds (pnpm isn't installed here).
+- [x] Everything is committed on `feat/rag-app`; `main` is untouched.
