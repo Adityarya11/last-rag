@@ -43,3 +43,12 @@ didn't, and why. Numbers name the run file they come from.
   configs (dense, bm25, rrf, +minilm, +bge), so what the app shows is what was evaluated.
 - **Choice:** BM25 and RRF hits also show cosine similarity as their score, looked up for just the
   final chunks. One score with one meaning is easier to read than a BM25 number beside a cosine.
+
+## Task 6: prompt and citation parser (2026-12-27)
+
+- **Added:** `lastrag/answer.py`: the grounded prompt (`v1`) and `parse_units`, which splits an
+  answer into sentences and list steps, each with its citations. Pure code, no model.
+- **Handled:** markers before or after the full stop, `[S1, S3]` lists, markers for sources that
+  don't exist (removed and counted), `1.` list markers, and "e.g." not ending a sentence.
+- **Choice:** a sentence that tried to cite in the wrong format (`[1]`, `(S2)`) counts as uncited
+  even when it is short, so format mistakes show up in the numbers.
