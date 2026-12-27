@@ -35,7 +35,7 @@ def quota_error(quota_id, delay="7s"):
     details = [
         {
             "@type": "type.googleapis.com/google.rpc.QuotaFailure",
-            "violations": [{"quotaId": quota_id}],
+            "violations": [{"quotaId": quota_id, "quotaValue": "20"}],
         },
         {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": delay},
     ]
@@ -148,7 +148,7 @@ def test_per_minute_429_that_never_clears_raises_rate_limited(cache):
 
 def test_per_day_429_raises_at_once(cache):
     llm, client, sleeps = make_llm(cache, quota_error(PER_DAY))
-    with pytest.raises(QuotaExhausted):
+    with pytest.raises(QuotaExhausted, match=f"{PER_DAY}, limit 20"):
         llm.complete(FLASH_LITE, "sys", "hi")
     assert len(client.calls) == 1 and sleeps == []
 

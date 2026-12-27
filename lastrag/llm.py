@@ -361,8 +361,12 @@ def _failure(model: str, e: Exception) -> Exception:
         return e
     for detail in _error_details(e):
         for violation in detail.get("violations", []):
-            if "PerDay" in violation.get("quotaId", ""):
-                return QuotaExhausted(f"{model}: daily quota used up")
+            quota = violation.get("quotaId", "")
+            if "PerDay" in quota:
+                limit = violation.get("quotaValue", "unknown")
+                return QuotaExhausted(
+                    f"{model}: daily quota used up ({quota}, limit {limit})"
+                )
     return RateLimited(f"{model}: too many requests per minute")
 
 
