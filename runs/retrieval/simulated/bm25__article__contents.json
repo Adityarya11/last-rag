@@ -1,0 +1,5100 @@
+{
+ "config": {
+  "method": "bm25",
+  "chunker": "article",
+  "source": "contents"
+ },
+ "config_name": "bm25|article|contents",
+ "qa_set": "simulated",
+ "n_queries": 200,
+ "git": "20ad595-dirty",
+ "created": "2026-10-15T18:44:30+00:00",
+ "metrics": {
+  "recall_any@1": {
+   "mean": 0.2,
+   "lo": 0.145,
+   "hi": 0.255
+  },
+  "recall_any@5": {
+   "mean": 0.455,
+   "lo": 0.385,
+   "hi": 0.525
+  },
+  "recall_any@10": {
+   "mean": 0.585,
+   "lo": 0.515,
+   "hi": 0.655
+  },
+  "recall_any@20": {
+   "mean": 0.76,
+   "lo": 0.7,
+   "hi": 0.82
+  },
+  "recall_all@1": {
+   "mean": 0.165,
+   "lo": 0.115,
+   "hi": 0.215
+  },
+  "recall_all@5": {
+   "mean": 0.39,
+   "lo": 0.325,
+   "hi": 0.455
+  },
+  "recall_all@10": {
+   "mean": 0.51,
+   "lo": 0.44,
+   "hi": 0.58
+  },
+  "recall_all@20": {
+   "mean": 0.71,
+   "lo": 0.645,
+   "hi": 0.775
+  },
+  "mrr": {
+   "mean": 0.3245699848133265,
+   "lo": 0.2750174158378073,
+   "hi": 0.3758404087896727
+  },
+  "ndcg@10": {
+   "mean": 0.35620048436431034,
+   "lo": 0.30583803509423063,
+   "hi": 0.4078871933928994
+  }
+ },
+ "latency_ms": {
+  "p50": 6.668350000836654,
+  "p95": 7.799200000590645
+ },
+ "queries": [
+  {
+   "question": "How to make the published changes draft?",
+   "gold": [
+    "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044"
+   ],
+   "top5": [
+    "c2c2f9d696e109edb8095f7a6d0bf149f61868b69f3e251043d50d54bcff16b4",
+    "531a527e0adfd56f607207a14917a8f5d1f31a86f88113cd51bc18744ff0ee71",
+    "14ab57263128d2b6c1c8e1c8e077faa5026a8565594ee9fe3d2ff416d02961fc",
+    "cfa1bab45ea6679008a288aff567cf20b9d09709bad3d9dde51a2a9f126dcbb6",
+    "b6416e12ff0df01a1b8581c19248ae72dda8d7e9c6f5a9ac1c71141d8d56ffd6"
+   ],
+   "ms": 7.799200000590645,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.01282051282051282,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 78.0
+  },
+  {
+   "question": "how can i connect google reviews to website",
+   "gold": [
+    "b0deddf5fd90fdbbc6bb0642864cd677ad15ce670b5e11c15c2d7e1866b20941"
+   ],
+   "top5": [
+    "b0deddf5fd90fdbbc6bb0642864cd677ad15ce670b5e11c15c2d7e1866b20941",
+    "4b4382fe7f1259714b326e19178a758c2d001a2ea3564c4ea0a82c6bedaf8232",
+    "ecf928e5d6a7798f4efd40ae0662ae228f0c3caa283113bfc85b2970ad2af06c",
+    "d1a0641b06d05292c0f601de086a1ef9fe5e53cb1d1b523752c3f18bd1206e97",
+    "6bf1b8dac79da219a924aaafbc03d736f3b68a6c9cbfff37317c361dbb246282"
+   ],
+   "ms": 6.84719999844674,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to remove a gap on the mobile site version between the logo and elements below it",
+   "gold": [
+    "cfb55ec5149580885e427e55389dcc803ed2b069682e389617bd12f67b0a4779",
+    "fcb6dbe7f29b0f8e6ccf54ff1eb1331935ed5e1584e258dd8e94973effd8f77f"
+   ],
+   "top5": [
+    "fcb6dbe7f29b0f8e6ccf54ff1eb1331935ed5e1584e258dd8e94973effd8f77f",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90",
+    "15bc08366a069219b8cc1c5c71a194527fbb777e64bd3be57db4a4f086d833ee",
+    "125b3d486c8930a07799bb7630bfe735abf599eb82254e4208108a2e00e6e662",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37"
+   ],
+   "ms": 8.026100003917236,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I save a lightbox for next year?",
+   "gold": [
+    "e50de10192b5400200a660fbb369e74b41e34993d266575c850adb5f133ad8ec"
+   ],
+   "top5": [
+    "5a8a5390ae52400867f7abb9528de89bc512f6e570f83638cf224384a0b10f9a",
+    "df15a000f3833a4898eaf8d2187f7b5ca3d08477ff0072c6f146127f69e964c9",
+    "fd4a1a184443034c56b9349c673df7612a8626d6651c378c779a05a676bcbfc7",
+    "33674049e8b052fd0bd0e98cbab339cf7d924c9d4fbb8d0cb0104949da016687",
+    "95991edcaa9206d41efb49be069bbb0419a0931d4f3b5547b6d09c88575eea39"
+   ],
+   "ms": 8.008199998585042,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "WHAT is full form of cms, and benefits",
+   "gold": [
+    "72bbedcc2f035672c3f7d9857ddaf323f959d597fd2432048c8b9dc5880a22fb"
+   ],
+   "top5": [
+    "1def3fe5650a9e1e1b7c937a436a3a6daa6f96f4db80f9aca10d3a0ea4cec16a",
+    "7ed65fd0fe3a1c89a5a915255ee156d73c251d8932a760a680553bd241e7d78d",
+    "72bbedcc2f035672c3f7d9857ddaf323f959d597fd2432048c8b9dc5880a22fb",
+    "23a443a63e48dd5f13e1a7a16957d12c701cc09afe01c031d4601c54f2672a92",
+    "d8b4e92745bd4e30abc518a18ea6933eb4fd580e227e3157ef2002b8f04ba4ae"
+   ],
+   "ms": 6.6907000000355765,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Can I get a refund for the domain I purchased yesterday?",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 6.990599998971447,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "How can I access analytics as a collaborator on a Wix site?",
+   "gold": [
+    "30f41b7d451c53585db833c12f8a4568182e2aaf91d7f336c643caca0f8497b8"
+   ],
+   "top5": [
+    "4d888f08b1868a5167f85a59ae87b99ecf8110d81db34e25c2776738da98eec9",
+    "30f41b7d451c53585db833c12f8a4568182e2aaf91d7f336c643caca0f8497b8",
+    "4eef3d147ee91fcde07bab055ecdf72adeb38851b7612de6419aa71122126bf0",
+    "cda977ce9f06310fd7089fec79e3b6ca9f982dcb53b80e47677436c4742f0476",
+    "b334da53084a4ffb8dcc5abc24d35c75f4cd62512dffef997ae0e6cec7d600a3"
+   ],
+   "ms": 6.704799998260569,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I bought two domains I want to cancel one of them",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "b463158b80dc8a76ce8d7ca5365d0536e109a0d3fb29c5dd25514cdb6fcf2272",
+    "efa9d191c2c7a0203986b74789139b53ab14e75bef77e05dd6340d0570533c04",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+    "c379b910ea85758f35bd6a956808c3be1eda120e99cc49b3b227a9f1f2024172",
+    "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34"
+   ],
+   "ms": 7.966400000441354,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "can you change the text for the service descriptions",
+   "gold": [
+    "7d0da53c57e9fdef4a2e84fdbc3131664c9d589ccd3ba35b7204832ff649fe8e"
+   ],
+   "top5": [
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "9e47cb0ded9fc8331adba0bcdcc27c9b7f5f7ecce4eba8e4b1a054707accaefb",
+    "d6514ebaf80e6aa339f9e4f93ea3c5ec45dbced8085130d5e0dc2aacde538a79",
+    "bc4db0b438d531ecc83ead18c9a90169647bf5cf65ad34312697bfeaf211b02b",
+    "e22761e8be20210db10e79b85d85945a414a3ad75c4735f6bd8e47c69f63bcc8"
+   ],
+   "ms": 6.720099998346996,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "How do I show a client we have issued a refund",
+   "gold": [
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04"
+   ],
+   "top5": [
+    "f27b9da58074f973e3595b140915e4e0c8e9eb81ea1590cab6c3457b8cd9aebc",
+    "743af2bef5955bf70b65813f705714e9a6fea8b42111abdf06b37a96ab6eb55b",
+    "afdabb1bcefed973812c358f328b5a6e7fcde5bcb651609042fc567683e2417f",
+    "a5412e70f09fa591abef338c83fd97a6093e4cffc08a7517708b0e01a2ca91c0",
+    "361cc53f759415491d6fe706f7ccc058ac43491bfef051456e5abbb3e7285286"
+   ],
+   "ms": 5.784899993159343,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07142857142857142,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 14.0
+  },
+  {
+   "question": "Can I migrate a site from the Wix Editor to the Studio Editor?",
+   "gold": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514"
+   ],
+   "top5": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514",
+    "a6e89e80d19159530c645554a854aeb2dcabbbfec1171931d94e59d4566b2f74",
+    "bf71ae25a6b15ccac0ddbdba904381067035fbaeb6a521019040765d6b4e76cf",
+    "986b4c6aa0e65b40ac15c41eb3a45d9a288d669b66c1e98d862df98448719018",
+    "691512988652c45ebe956c0a3e46c80bac4d163901e64c7c39c13e327a469353"
+   ],
+   "ms": 6.0868000000482425,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "not getting notifications when store orders are placed",
+   "gold": [
+    "274d6e98ad9fb6507f3b060889c3bfb9b970ce889712802ff5253321c473b320"
+   ],
+   "top5": [
+    "5a6c89caf3a94f88d2a094d0c5995a986b1cd5b6b901adc7eb44998ef6e2d163",
+    "f372769718c1d29300d91f15232654b39238b6e8aed5ec26a1ea122521d6fb37",
+    "274d6e98ad9fb6507f3b060889c3bfb9b970ce889712802ff5253321c473b320",
+    "d99ba38c29ff571c46976cad960dce13631f65f39130031040494837ff812d35",
+    "8b02fbda2131277fa4519c79be6c771c98bb2956f8a55981308d9156b9fa4cca"
+   ],
+   "ms": 6.331099997623824,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "How can I cancel my Wix Premium Plan - Light and get a refund?",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "e41feb3418f6fd5b21ab16d3fc80ed365f2a2e736b4c646da93e85aaa1bd2dbe",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "31c3dcdedfb33a8f5b64da36814d79a44443f31593d02ce459c32c56f401762f",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "ms": 6.002100002660882,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "How can I redirect users to the website language based on their geographic location?",
+   "gold": [
+    "115cf85cc17ded8ab766cad5991bc8d5d7089bc7302a5027bec17154302483c3",
+    "0bc2a5a8a9b6e398472863b9b5d7a027402d49d1b5ac5337275dbf6d8b330174",
+    "9b3ebf37d63abb6ffc84114331b6ff32acacbd15b093ffab40810ab334215538"
+   ],
+   "top5": [
+    "58abc78ac5893985e32679b5ad0d99e50ec95d59268bfbbf5620fde7a51c76dd",
+    "e25f7323c6c7c28fef579a893e7c30577446f678432ca5c82b6e25ce8c833cca",
+    "82398cf5bec4fdf637926d0a4f5449b9bb249de2c8bfa870e1a2fc422d9c72a3",
+    "0bc2a5a8a9b6e398472863b9b5d7a027402d49d1b5ac5337275dbf6d8b330174",
+    "a846030107d2063c735ff0658e854e921fdafdd5881778139e1d0e0aae666b22"
+   ],
+   "ms": 8.203699995647185,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.3501483019834802,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "how to reorder plan options during checkout in Wix",
+   "gold": [
+    "1f3f1acae3379d74f0b08b9d75a47f2bb0a0c8d99836db0f054d8c6c974bf3e0"
+   ],
+   "top5": [
+    "426ffaef213dd95ab39875ab8d7be8aa6bcd128285935401fd6289e64f405f8c",
+    "1f3f1acae3379d74f0b08b9d75a47f2bb0a0c8d99836db0f054d8c6c974bf3e0",
+    "ec5bf4142222e9313d9d0d1931b71b5c9bf0e812e6708a09e323202c4a546ac6",
+    "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd",
+    "16ea617b047469e1b60c55a4ce6efdf424789583272ab6b6bcbaca019ef14e7d"
+   ],
+   "ms": 7.479399995645508,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "how to take my site off live",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "top5": [
+    "3a38ba2528a9aec77d909ba325a383eda26a2330a19d965f06d2daf424668995",
+    "d3642a56325a2f02f8eb896a7928901fb0010cedfe15a2ea5cf49144cfd13db2",
+    "926a14f9bf99a3115ec4e998701870dd85faf8eca37661a781a5f122f3526d03",
+    "08045b6eb109f89f6c48204ceea281022e6ea6290bac8d4e45e729865ab7749b",
+    "a0e06889f229936ccb85774b6b43fd1b60e2cb4fedd09a6b4c147a0eeb79623e"
+   ],
+   "ms": 7.285899999260437,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.03571428571428571,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 28.0
+  },
+  {
+   "question": "How can I ensure my website www.momsroots.com is published on Google and indexed by search engines?",
+   "gold": [
+    "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617",
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "7a41c2861f9b080e4c17b7dd870e5b3bdd92a9a8ba284b6f0018788f5d4abbbc"
+   ],
+   "top5": [
+    "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45",
+    "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171",
+    "44a956d5eb3038901fe9f7fb0034b7c52d223afdc7d595a172a141112bf50b6b",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "9ae87102a6c2ea9a098a570d299b606052f13466277ff599d6a64cdcc0c5210b"
+   ],
+   "ms": 6.9202000013319775,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.14126697285982898,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how can I change my Wix account email address",
+   "gold": [
+    "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f"
+   ],
+   "top5": [
+    "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f",
+    "edd573678e0dbc9f3304d36510d6c08ab38da62141f592ee77804644c0b4b371",
+    "e3718d02a6da9769ca57ed9a33f00e670116d78109556f43629fef7a8c0a998f",
+    "3cbf5efe776974b3294fca1ede2bed8ed5a487a7e7919927c0be284fe4ff82b2",
+    "2c59f7abe04758199829e5af436b892eb4d5cca043e588444f23078c05216aaa"
+   ],
+   "ms": 6.213299995579291,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to cancel both site plan and domain after already paying",
+   "gold": [
+    "5ce85d608b0f1f8b3e9341a3773f0ff23e44485a21dd9f23ae9a49553e4176cf",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "10742dec0501159c5cc9495140dcb1caa3fe6d98b13f3e92967c9a80e70937e6",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+    "d2bd45f4454bf4b5fd94477eaf442a72e46ac35a214191fef6be526cd20ec405",
+    "99499c14c12f12f30d6bde107d4ea5d26a273bfdd48c6166b2abdb03066b2061",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7"
+   ],
+   "ms": 6.98240000201622,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3235866969737877,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "I can't see how to edit my website",
+   "gold": [
+    "31b175af682a7a0437661ebdca352fb3a8bb648ca4b2c165ea92f9b6dc26b71f"
+   ],
+   "top5": [
+    "6422800c4efd015b5f08ddfe73e9e355a596cfea702802bf38a866b06e44e9c7",
+    "3db5f4b17452fd0c8b3c75a8ff8e41502fa511f33f29af7d22f0f0469b68a853",
+    "0374b527921284bc06f0451a042826497892f25986eda84284eea1a3f3939a57",
+    "ac44e11a3033cbb00ccb2d051557f2b38f35c1042d85de4af0c30972c3065c82",
+    "14d220c81cfa7bc9f5e13f185122df899023fa71867eb025a4b0f4b3a44baf2a"
+   ],
+   "ms": 6.9447999994736165,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "how can I change my plan type from a multi-year cycle to a yearly plan",
+   "gold": [
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "c2a394bae152f6f8a493a0f5b7e1466b2fe18601f47ce400ec8aee568cfe78b8",
+    "b3f3800fbc1cb116b447ce6860a7f7fc834e18ae4f1184094f94412b872a7df7",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "b548d310006dff958a440cb69eaa2f7a9c99e0fd0e9ae48df23c7362633dde1e"
+   ],
+   "ms": 7.165299997723196,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0055248618784530384,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 181.0
+  },
+  {
+   "question": "How can I cancel my premium subscriptions and request a refund for a renewal purchase?",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "06d043ae624e6ca1c58506fbaa4d354432c7730ad3623de1fae509de525105ea"
+   ],
+   "ms": 6.208899998455308,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how to add a card to Wix account",
+   "gold": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "top5": [
+    "a4b469beca47f2cd46c71abae9d57a65d254610f8b3369ffabd914fd8ba178a5",
+    "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597",
+    "7ffd2835329d2a35d8f659fe78a251e0f384a2d576ff6f4367b6e10e0789db49",
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc",
+    "ce40f54e5aafca54b9649c654ad0677c7e8b242b8d436f61ed21c42bd3fc67ba"
+   ],
+   "ms": 6.16269999591168,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "How can I preview my dynamic pages and see how they connect to the buttons?",
+   "gold": [
+    "79dc16843d8a0dfd5b12f8e260801c1f27e02c813cff37b75e04f023b01cee8c",
+    "086889ad91fb2f346a1726ab309948ff3f13c8b82401780cd57d9eeed03d9846"
+   ],
+   "top5": [
+    "c8fee1be04325395109bb487220e1821264f6f55bcff5a68fa11d29539b6c59a",
+    "09ef5ee40286f6b417406869d32518e5e17c44632aeafa4881f326c00e58dc30",
+    "71a3c5c0715dffc5a681c2503b21c773994fe3e181828bb6d51f3d19549c3f51",
+    "39efac2db7c32e67af995879b58a960266139a6f39b148b1e030b2be1d5900d6",
+    "bdd09c248261e2853757c8b29e53bb31402e7b99ab638a0ef95593c15a4cac51"
+   ],
+   "ms": 6.529300000693183,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.19342640361727081,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "I need help adding a picture to my lightbox background",
+   "gold": [
+    "57f174d79dd398a4e383da8032d17a65e0b13464a772fd1bebdea4ec42c72356"
+   ],
+   "top5": [
+    "57f174d79dd398a4e383da8032d17a65e0b13464a772fd1bebdea4ec42c72356",
+    "5a8a5390ae52400867f7abb9528de89bc512f6e570f83638cf224384a0b10f9a",
+    "5a23d108665a11c69ee3255679d72439a219c1e188b088fe8f36381701625f1e",
+    "95991edcaa9206d41efb49be069bbb0419a0931d4f3b5547b6d09c88575eea39",
+    "f52f710bf1967b2992e2a82d1833ec6afeed2eed7de606fdebfbbb81641dbdf3"
+   ],
+   "ms": 6.946800000150688,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can I get a refund on a domain purchase?",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 6.268099998123944,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how to edit the book a room",
+   "gold": [
+    "056bff264f2a5f5a0812b24253519f1442441f3de5bb499edcbb9771042166a4",
+    "94f56a17d8ed9cdcbe129b8f738abb2a8bce8fc5df564cb10fc2b1cf6af8c947"
+   ],
+   "top5": [
+    "94f56a17d8ed9cdcbe129b8f738abb2a8bce8fc5df564cb10fc2b1cf6af8c947",
+    "fd219cae112f5ce2d2fe71a682ee31a5edc2616776fe3478549b3ffa27954b5d",
+    "0ea50f58101794387210b6d78ee408810ae194bfc29148f64ea92e47f2dcde84",
+    "056bff264f2a5f5a0812b24253519f1442441f3de5bb499edcbb9771042166a4",
+    "6b29c6252e4125d31f8cc98e9cd7c63e57799c899c1a4a9e2e087f1bd14fcee5"
+   ],
+   "ms": 6.53279999824008,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8772153153380493,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can the web hosting be removed from the plan and just keep the domain name plan",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "7c2286ba8ee512b56aede8d8296387177331a899a61c2c0470cfe2a4dcca4896",
+    "4ed3a4edb26ebfe461fc0e1672cf79e73f4258d10ad6ed283c6decbdf57e445c",
+    "b73220ccbd2aa251e472d936fd12bc28f48a727fd7db32ad56fd73344bb507ec",
+    "0ffa7b8dc91c34dce3c8cdde776b0ceac1cfe6662a5a66bfd7bba1cfd617973a",
+    "5e838cb78bf05ad692386f050723007eeef87481d54903791ef1d5631f1a4074"
+   ],
+   "ms": 6.778399998438545,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.00819672131147541,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 122.0
+  },
+  {
+   "question": "how to edit texts of each language on a Wix site",
+   "gold": [
+    "9f2a29ed9ee07c2f4dd36e3b76e11d6db791d599c7c29c7fe150fb2ef7122e03"
+   ],
+   "top5": [
+    "0ea50f58101794387210b6d78ee408810ae194bfc29148f64ea92e47f2dcde84",
+    "9f2a29ed9ee07c2f4dd36e3b76e11d6db791d599c7c29c7fe150fb2ef7122e03",
+    "cb71e94fecfe8a95f86ccc2ff87c242a36bfcb1fbe200ddf6f64d0b401840998",
+    "94f56a17d8ed9cdcbe129b8f738abb2a8bce8fc5df564cb10fc2b1cf6af8c947",
+    "b5d12447e18c9ece55d3d4728c0b9b51a874b846a890b27fa2baf1ffd840b2e0"
+   ],
+   "ms": 6.004000002576504,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "how to unpublish a Wix site",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "top5": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "c350e14137ca357dc47f846e48f30866ee068922505d017625a66c44ffaf900f",
+    "6c922e656af3673a907e1b31c918d03b9344b8b98276be5572878ceaded15721",
+    "3aa0fbb8c86b76a97a3609c250d34fa7af39f48c6b4e5b90b37fd253c4020ff9",
+    "6c2d6600e1c47a3b461b45ffaeb1d721166ffe6e29a6c7e97404631167df1605"
+   ],
+   "ms": 6.470599997555837,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How to shorten or narrow a hover box and make a slanted text box horizontal in Wix Editor",
+   "gold": [
+    "7bf278c3a8f1f253d6c335499e0bc07a63cd68d243da0acc1277aed78bdabee9"
+   ],
+   "top5": [
+    "a4a4941ee7eeeaa5c55231d6d7988669fe16e3b2ce33fe87850345b137cc5a5d",
+    "3668a5ec59ae6c7f56c6eca8808e417b60c969cfca70c48a216370ca2f5ec93d",
+    "d5e84bd256a57224968057ae7473ddc6853ac787587435fa383685ecf4d3d400",
+    "9393e3911f748d2edf5a02159102a2f1a8816e775cc4c848040404c17a8ba3b2",
+    "4676e892b28fe87b43f0b4a0cf30b729e2b31caed04ab8c715dfc3c41689b2a4"
+   ],
+   "ms": 8.523199998307973,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "I want to turn off post approval for my forum",
+   "gold": [
+    "b4ebdad50c19030ab2055b012c18112697eacfbfe74d225309af98b588ca7d21"
+   ],
+   "top5": [
+    "ab4b113ffd6493854265196b0f24df95115e23223a1ae0d65262897750f68642",
+    "94f26e020f4dd36a94977745d9a836c68ac14fd83e2173eb0cb0a7120844d5e1",
+    "f8fcc7f715d222ca85ddd2ea81d1d4a947811524e37dd16fcce0739c52fe119d",
+    "7464896e9b8935f731bafb89d47b224f976e804314185e9a7e5d3e3d632ca1c9",
+    "b06d44237139bd878d9e8958dee2369cb0b0ea9f98ac0d6eaa40cba38a92088a"
+   ],
+   "ms": 7.146999996621162,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.08333333333333333,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 12.0
+  },
+  {
+   "question": "how to add animation to all images in a slider",
+   "gold": [
+    "c21ef04773d3995942ebd402263a26bebac6fb680feaf41b5e6c84fdcfbef9e3"
+   ],
+   "top5": [
+    "7153e3c71d2e2c52995e0fd43ef42ac2f783951d077816df4ff57c093ba6d6b9",
+    "963f917b4252c9c1f26b2509eca5ef09ccf5b8da387a2afc6536e2100c05cf35",
+    "4676e892b28fe87b43f0b4a0cf30b729e2b31caed04ab8c715dfc3c41689b2a4",
+    "fbe74db2c8f440ce3ac36a5570d18b7c09bb44001adee9497cf80e3f461d0a02",
+    "7cf3588d6f73f603e6279ccadcef5406d4169f160018ed03833b3fe03b4f254c"
+   ],
+   "ms": 6.227100006071851,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "Can work be saved when a participant is in an online course?",
+   "gold": [
+    "bfba00a6b50e760754cf2f0488322ad185519a8764219f3593299bd4ae4bc287"
+   ],
+   "top5": [
+    "39a9fb33ea9c3e23a2dd9321736f99f3712c4695dfaa6cbaaaca3bc9e084a118",
+    "347621cb1f5e8b5b5eceb4ad1ea39fc98fec1b5ae8a42d6d9d9121f389c3d533",
+    "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+    "67bac3baaea294b2d5b2069caca232352ef3e9ebe7cfa6f8068a2a4b52d09970",
+    "b6bcae67ce1f4de92766921f85fd3eed3dd08f185bc2673d21972edc294f0425"
+   ],
+   "ms": 6.367299996782094,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.02127659574468085,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 47.0
+  },
+  {
+   "question": "How can I connect my GoDaddy domain to Wix quickly?",
+   "gold": [
+    "260c7a284c8fc47689ef1e442a56382767881fd051c1a6cfc1c0ee8f72fa3d09"
+   ],
+   "top5": [
+    "0ba2ff2766c2c07bd5a09d2b10bf56d70d0d0c5558e372537d905217c3921a5a",
+    "260c7a284c8fc47689ef1e442a56382767881fd051c1a6cfc1c0ee8f72fa3d09",
+    "340338047de755dc525fc17325afc3c6c815f417b4b689029727bfec5450c083",
+    "8168f8d1f6f706668156c9b10c6a2275a290ffce3f383577cc17b3ce67318258",
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523"
+   ],
+   "ms": 7.111600003554486,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "i want to cancel my domain but i am unable to do it",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "ddb15eaa04af393615f79bec9a756331f880b21f3290bd751cfce34a123c798f",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7"
+   ],
+   "ms": 6.927900001755916,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "do I have to give my login to a website designer to work on my site",
+   "gold": [
+    "6c9f8ce23691b5f87e25b14e6b9f950ac6619083316594488e175318fcdc1b71"
+   ],
+   "top5": [
+    "7e965b1f1ac71d00afd9b726392c81db1ca4296bc9015516399908f55ffee3cf",
+    "caa0f14d80c30bd7db450fe2f43c79a6d758c1abf104000027bcc4412135d5a4",
+    "cfbdb4fd3a5adaf1241b4eba52f7b88648b3ef58b2719d9f327fd13c06cc1583",
+    "cefbdd8b48e3867f0fe58d70fed418670667aa5583bcc15f15e467246cf97ad2",
+    "7468a56d22ea8c9f55a51e5297bc02a6bc1f872399af501132380c07c3cc0de7"
+   ],
+   "ms": 7.028100000752602,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.019230769230769232,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 52.0
+  },
+  {
+   "question": "how to change DNS configuration in Wix for email forwarding with Squarespace",
+   "gold": [
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed"
+   ],
+   "top5": [
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "2ee926020dc1d5bdb04722f7ede630b71163cb3b3785ecd9c13cad43dc866491",
+    "f21e23a1cd13dc02dfde5a722330f7ba5fa088d6b5c5b57dd170df58f53e7ec3",
+    "a1bde009d8b696dea36bd69f687f867703f184d2f83166e4c9374e1e5efeb4d2"
+   ],
+   "ms": 6.889800002682023,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07142857142857142,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 14.0
+  },
+  {
+   "question": "How can I change the font color of the dropdown menu on my desktop site using the Wix Editor?",
+   "gold": [
+    "d4afd2e45e9e2c694bc53693d7442a2584c134d6f42115a0250735b186eae7b5"
+   ],
+   "top5": [
+    "d1b8e5438be254d404a5da456b76193a172d57ba086abf8e9216df14c1e56a98",
+    "d4afd2e45e9e2c694bc53693d7442a2584c134d6f42115a0250735b186eae7b5",
+    "89e3241511eef9fe3ca4e81fb6f85fcc8dea656c4e8276becddd933053bbab51",
+    "b4a8c1564e67ce5823e1ffcf1c7019f0cb5a7c8006f741c3f05a40f7e29de17a",
+    "2bef33d0dc03ea8fa39321b669b8a4326ad5ea96e80e66d5da359f58a02b2117"
+   ],
+   "ms": 6.6577999969013035,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Can I use last year's tax return for the verification process of my Wix Payments account until I receive the letter of determination from the IRS?",
+   "gold": [
+    "b7a22176a4173e2a1edcb286710965d8c1c2afc70533d49c7607f210bc3d9c62",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "top5": [
+    "4061f5f31bef8b51a9529a1e003ea22e7e98422e7ada6c2d85823000c68262fa",
+    "b7a22176a4173e2a1edcb286710965d8c1c2afc70533d49c7607f210bc3d9c62",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+    "423460c132eda7069b6f49cc2e6334c4ab0c55403b92bc6e30f9c83e46436229"
+   ],
+   "ms": 9.271400005673058,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6509209298071326,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "What are the refund policies for domain purchases?",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34"
+   ],
+   "ms": 6.759999996575061,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "How can I assign a premium subscription to a different site?",
+   "gold": [
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "top5": [
+    "3991395257e1c296442b754e2518baf651f0bf5bf800f5ea511d20b8134526f4",
+    "eb029529d4578ca8a96117bcadd6abe4eeeef054f4d23c887fd7849ebc74bc28",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "c35551c8fb77cb3e9c66885be458af900a8cd3a6a5cae49b23e5c90d08357c26",
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "ms": 6.052500000805594,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "How can I add an MX record to Wix for a domain connected via name servers?",
+   "gold": [
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c"
+   ],
+   "top5": [
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523",
+    "b04d70eee300e05d32a3690a44f947cdeb5bc389edf039bc8538873d2c5f5d01",
+    "8ec364c26f7fe2f167eb973bd9b09703f06c9cb1896705c18dc6fc212495d998"
+   ],
+   "ms": 6.943999993382022,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can I connect my Squarespace domain to Wix",
+   "gold": [
+    "cf6bab02097f612b9037212b4466a5e775f50962fa391e0882e1cc7dbdab1dfb"
+   ],
+   "top5": [
+    "2ee926020dc1d5bdb04722f7ede630b71163cb3b3785ecd9c13cad43dc866491",
+    "22d8ee51087f427010529f0754e2d1516def3ec7a1b7eb14d6e25100dc541386",
+    "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+    "cd0533628d75bfa3b9b5bcd5868518715a5058be83ec059e0e7466f169212ae4",
+    "1cade7578f1e16836f15a654c97d4b891faee46a90f1b99d03cfd96bba2c0013"
+   ],
+   "ms": 5.5844000016804785,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "can i temporarily unpublish my website and stop billing, then access it later",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "4ba17eb8fa331e6192a65b1b0e964072848b472a5171d67d8bc32c8895b6f01f",
+    "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+    "c350e14137ca357dc47f846e48f30866ee068922505d017625a66c44ffaf900f"
+   ],
+   "ms": 6.333499994070735,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "need to purchase another email address from Wix",
+   "gold": [
+    "54dc2d121b3355bf1cf57a7a2d23d216fa441bab3b10dcf427dc311a95fbe5fa"
+   ],
+   "top5": [
+    "ad82f0ce63c046ba5ffcfd561c98943b3555ba835f93788a8aa346608151385d",
+    "340338047de755dc525fc17325afc3c6c815f417b4b689029727bfec5450c083",
+    "956bbf707c268c79e6569bcd9b8f8cb3cbcf85eedc7a1b6e265057eda71b17fc",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+    "4f7deebafaf0a59dd1f9010a0499d2ad5c7e953afa7e0471783b3a3dd7e81cdf"
+   ],
+   "ms": 6.807700003264472,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "can I extend my current contract to be a month longer",
+   "gold": [
+    "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0",
+    "5eb416fe9b1828587d4420cc44170ffbecf7cf59da5eba0826dcc8c88977d359"
+   ],
+   "top5": [
+    "98bdb159b2fe1ee358263ed9cca6e2f75ae6c71a3409152cd0efe4559ed7730e",
+    "c2f054819e7df41d011a2d9710bc424dcc6494323b2d7a1db2c46b42d511c95f",
+    "9a32eee20bf030adc93277d72f00e4caa8f1b77eb6a7ac8e8a907919a71ccd9c",
+    "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0",
+    "e4ca27f7596f17c593c3b87e29d09b1bd68b614c03ea7d9b06c63394adb1d0c6"
+   ],
+   "ms": 7.398399997327942,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.2640681225725909,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "how to double-check that my website is pointing correctly",
+   "gold": [
+    "3bb5111e3b9e0c3242ed5a9fc25f4a5ac1d17d9afe5f6db59176a7022ba3ee0d"
+   ],
+   "top5": [
+    "3bb5111e3b9e0c3242ed5a9fc25f4a5ac1d17d9afe5f6db59176a7022ba3ee0d",
+    "501e36854daad9734507fe4018e52a61843b992b523e7725f8f0024117d856d0",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "8d5684632177be3b98042a50265db91d887a46ab7063dd17327c323cfede6a01",
+    "85ca54534c6e9beb5d1ba9baae73a4b086acef30ad35c837f240deaec56693fe"
+   ],
+   "ms": 7.212299999082461,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to rename a Wix file with an inappropriate name. The provided instructions were ghastly.",
+   "gold": [
+    "03a4b265f07434ae2902fea205586fc65e3a67157283b02fcd566e08d94c1925"
+   ],
+   "top5": [
+    "2d286660f7ca6392edcd35aeb5546116a170cb7ac5971ebd42f1bf6e7738f399",
+    "3de7c0b6debdb8074c8221245c8110e5a8f2384982d3da1370909f6b0906a9f0",
+    "addc2740c27133c9d17d109f8eae764a59b68757d362f7f070a7a9e8c18dcb79",
+    "03a4b265f07434ae2902fea205586fc65e3a67157283b02fcd566e08d94c1925",
+    "9becdfd236c83cfa2e377c70c6f3b63b84eaac4e2692faf0f33907bf7a4148c0"
+   ],
+   "ms": 6.960099999560043,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "I have problems with my business email not being directed to my Gmail. How can I fix it?",
+   "gold": [
+    "b04d70eee300e05d32a3690a44f947cdeb5bc389edf039bc8538873d2c5f5d01",
+    "e6c75e305dee6a7b7c825546d563986086aee0ccf497b6adda458d53cd0ef1ef"
+   ],
+   "top5": [
+    "2b33f462fbfa9f97c166f7ef83dc26336bf549881bc789bbb6d4a8f38c5c485b",
+    "0da8b97954c5fd727f865ac8d7816e7a79ab1413e924ba1806a690457bfb127c",
+    "8574f291112eb2ec9774f9771a62ae3c0624f2c3edb407dfca73011aca6b5216",
+    "836105d9a95840a67b41eff3ed5d41d22dfc930006186df1991d7f7eeaa89e5c",
+    "553d39c3f00bf311de5e4a47fd240c5fb0e7505211041623969c59286fbb989a"
+   ],
+   "ms": 7.02350000210572,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.01639344262295082,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 61.0
+  },
+  {
+   "question": "how to cancel premium",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "5ce85d608b0f1f8b3e9341a3773f0ff23e44485a21dd9f23ae9a49553e4176cf",
+    "a3dd1adc397297db4fa542281b389a395952b16590306a40d8eb88ed0474bfe3",
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e",
+    "b9252e3bcfd33d8b842d88e9f3f2470786f76d5181a328a0c27d20b9e53cbc08"
+   ],
+   "ms": 5.868100000952836,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "How can I disconnect my domain name from Wix?",
+   "gold": [
+    "ed189fa2ace6f9fe82232bbcc7474e5fc0c59c52262a8ce3bb795f62a74f5a75"
+   ],
+   "top5": [
+    "231322720dab0e099d1ad4da059954875dd9753313e0355c283a1ed73e43c818",
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8",
+    "ed189fa2ace6f9fe82232bbcc7474e5fc0c59c52262a8ce3bb795f62a74f5a75",
+    "6b60916bdc3ca28b922c152bd610d2102786b2a3ec7baeba8740f071174a966f",
+    "36f5cb1fae6b25af9fc7ad68339737aa142936d8cf135ef86306537ebb80c51f"
+   ],
+   "ms": 6.866000003356021,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I ordered a premium account for the wrong domain. Can I please change it to the right one?",
+   "gold": [
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "top5": [
+    "bc2b7db94ac8435de4379c35798d4f425a808bea6d7e4706292614e939c65a07",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164",
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356"
+   ],
+   "ms": 7.8970999966259114,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.01,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 100.0
+  },
+  {
+   "question": "how to remove card details from Wix account",
+   "gold": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "top5": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc",
+    "fb6c380f920ba3eb7a281a612fb6fa0b824dc0db8ef98591274afd386ef440f1",
+    "7e5556f8789732217295954ff0e3f1064bf35abd97e06364502c0a98715655c7",
+    "3c2e1d622571cc7e0214c1e86ff27f23e964a2d01e65e2b5f8609bd3f36cd82e",
+    "07722462d7a7b88ca2af2ece88722d447c8ce35b68b8fd3b8793b8f550375092"
+   ],
+   "ms": 6.568899996636901,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to edit the cart page in a Wix store",
+   "gold": [
+    "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa"
+   ],
+   "top5": [
+    "8eaae88c933b4e4b026f79f27892d258fe4bc51746bf5b41e31e299233f4f653",
+    "4ee3f5a2af12a27babef89035373da11b02b29870cb20d43a4a7cfd9e9746d7d",
+    "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa",
+    "5f8c26803a21f33cfeee3b986e6dfc63514753007df43e8c21ce5c9a50508aa2",
+    "de61d12415288249b37608e91cdf74906925606c06aa3790e62355a0b15af2b6"
+   ],
+   "ms": 6.964599997445475,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Why is the UI in the tutorial different from mine, and what is the Wix Studio Editor?",
+   "gold": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514"
+   ],
+   "top5": [
+    "f6ea6c26f92af908abf3c15f94059da04de653ad461d7571df138928bea967c2",
+    "db9b8f95520bd66408fc707325f564bda43a4f859a72cda23fc0effcbf7ef176",
+    "8339d952c639a97857b2ad380551936bfde3723c901c9c07a2fa6bf130e333e9",
+    "b5dcbb31bcd3692d8ac66616be001bd11b0a95e1a41588b1415173a6e97059c6",
+    "95f6670f2daf05651bfa5e2f2571988d996084ae6eb68b013eb63d36dca235ec"
+   ],
+   "ms": 6.892499994137324,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.007518796992481203,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 133.0
+  },
+  {
+   "question": "How can I make my booking hours live for the public on my site?",
+   "gold": [
+    "eb89aff474f99df5060003e2ed1fac7d5e1d45b13f8fdd1cba21f01c395810b5"
+   ],
+   "top5": [
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "c5f127d6a699704b9f74647150321c4dc85c5381cc4913f0582e975f42d595f9",
+    "6de345000e73240a4a6b94e59d91f34464228c5016399ed6550d0617068930de",
+    "0dacd9500177ff5b94bbfa91a503f066864b153a75d905f087b842cfd806004b",
+    "e1c57d424980feec3ff77547e7c2111b535ad55acf457243072846f18a4084ef"
+   ],
+   "ms": 6.518800000776537,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.029411764705882353,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 34.0
+  },
+  {
+   "question": "how to get the same view for mobile and desktop website",
+   "gold": [
+    "19880d4ce2e8d6a46be3168c67ae3be4fbef84ee6416b7d8f418a6b48abd774e"
+   ],
+   "top5": [
+    "937b358656e7ca61452cf3722deb8d5b50a13c02d9c23460949ca45e81c9c6d0",
+    "6b523ef7da6e12adaa23cfd922677cd5b23a6ba7145f849813e075be21cd729a",
+    "cc95c917e1410007bd40a81a622ec464b5540b6fbbd3aa3a84c44696f7bb1e54",
+    "15bfa1f451f72904d54c93ba976e158b9f343611682ed3dfb9d44171db6cb88e",
+    "4021733b2657857b41889e8669a227931231f599ca6189f7a8e30a9474eb55fc"
+   ],
+   "ms": 6.30760000058217,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.047619047619047616,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 21.0
+  },
+  {
+   "question": "how to set up offline payments for invoices on Wix",
+   "gold": [
+    "116fadba066537f8bce3108c75d3be41913f93663ba366c1cbcc41e61578543a"
+   ],
+   "top5": [
+    "140b9b7943278b39073452243f6a156ce92ed80be47df210627464d9939415b5",
+    "6ab0fa9c4da6cf46ee78fd3e3e64333960ba54c6591f5886e8a38cf61a55072d",
+    "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f",
+    "26f430a890330f28e45b56a877d2fee2be3fbe1165f32e27fc9a8dca06f44362",
+    "c8be78f1ff8e81dd4de63cb00e06f08c380c7a3303f7135f873daad3abfb6dd3"
+   ],
+   "ms": 6.280999994487502,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how to report someone infringing on copyright",
+   "gold": [
+    "433babaff419a5eb8f4382da82d0ce678a40213b164dd45d973a7c53fcb67baa"
+   ],
+   "top5": [
+    "433babaff419a5eb8f4382da82d0ce678a40213b164dd45d973a7c53fcb67baa",
+    "54d5cb0288dd3b7d5fd7eac5f4adb902c5ea09be128c4126c06679710d2a8871",
+    "0dd8ccb870dfa820bff886d284c4453d1ace31b0981a17fe403658e8fb2cab85",
+    "69df033cb78df5dd483e23dd7f1bda423e95d43cdc5c9a047ddeac198902e5c6",
+    "b98290a0a78516f3543780e4747dad2dedb47fdeb5f6137fa57f01fa1b650a62"
+   ],
+   "ms": 6.856299994979054,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can I cancel my domain renewal plan on Wix",
+   "gold": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "top5": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "d0e6d5da32a73f520316172effaeaf0ae8bceebce585922691a9c82cb2a909dd",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "ms": 5.982400005450472,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "why are some people who fill out a form listed as subscribe and unsubscribe",
+   "gold": [
+    "eed9678f310cf8bb1b8a7a1823a142f07d5a796c993f3e2507cd5205480b01f9"
+   ],
+   "top5": [
+    "85b4ca0818615bf92f648a05cf9c39f352a64bd133396415db2988a3203db358",
+    "3834f22ffea1bcfbe81e0babcb3ad64bc29b0fb3cdc6417c8b66be2350b3ea3e",
+    "773d4e9c66d6af39fe68ed82243eed869df6e7ac0e26cd09fb647b119ff53cf0",
+    "a591b77f0a070d2ba56e5ec94f24cfbbe9890bb5260b49a533de802033741aa5",
+    "cca56c428099110b4bd04cae7d5e61d6d4674f820d6c222cfb54b35f729abc49"
+   ],
+   "ms": 6.836400003521703,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.038461538461538464,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 26.0
+  },
+  {
+   "question": "how can I update the payment method for my premium plan after being charged on the wrong credit card",
+   "gold": [
+    "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "05faa31b57e5221a3f3a1483fa5f146a56cf8546024841cfeae5d7c48c821793",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "b3fe941142ac5b8b5b44a3e38da143f8bf23a1a4ea3301a9251fa163bcef2a3e",
+    "b9252e3bcfd33d8b842d88e9f3f2470786f76d5181a328a0c27d20b9e53cbc08"
+   ],
+   "ms": 6.9202000013319775,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "how to remove an automatic discount code from a product in a Wix shop",
+   "gold": [
+    "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36"
+   ],
+   "top5": [
+    "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36",
+    "6347807f934f8f9e21327a3a08c742351c475ab10e40f71593aca507fb48bbe0",
+    "e47dc2a17ee48c069b43ccb2fbfc440d6558e7f0e2abd53b121cdb59d35c68fe",
+    "3c971f1c64e350e8d165b5cef8502c3a6b8efb5b18534756fbdc35f320667068",
+    "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866"
+   ],
+   "ms": 7.3818000018945895,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to insert images in a slide",
+   "gold": [
+    "40471df3893c34657f809704ef972c7856250e5cd15f8724e1569f72ffcf4d4a"
+   ],
+   "top5": [
+    "9818f2ff7f9a4b579982fa0c4d05e56fd5112b440ea1b96a7e7df65427a3bd8c",
+    "963f917b4252c9c1f26b2509eca5ef09ccf5b8da387a2afc6536e2100c05cf35",
+    "1ff969218402a9e4e2f29c9b9c64c809c4d36bab03c4b25fc62d44e77428ba1d",
+    "4e92418b3d36d676ea52e29bb721cdd4d2cc1e8108005434f50d9f621b43cea7",
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8"
+   ],
+   "ms": 6.813600004534237,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "how to remove preset social media icons and a statement from a program section in the Wix Editor",
+   "gold": [
+    "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa"
+   ],
+   "top5": [
+    "8c13e39ce77086031ee3c0fc63f207e39c9df2240f82e98fd26fa010f1cfad87",
+    "76e41a0daaf6be26e8acd15e27143ddb4b16431c131fb695c34779fb5283a1c7",
+    "cac95951b8c6c24d11adde573ff5f3a1741b6d73ff5e4e9edb48e8d6d632d9c0",
+    "6acda818696a9cc20cb8a2d18301a8853703babad714534128ef6a930a4a0da6",
+    "0085ba918b88b02fddf7357446ba16b6e60c15355565fe22d726b0f709449832"
+   ],
+   "ms": 7.470199998351745,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "Connect my domain to external site",
+   "gold": [
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3"
+   ],
+   "top5": [
+    "1f721a5b745bd7012af0a43f6002a1c208cf1d918392d16c0d07df32bd171c4e",
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3",
+    "8c15bae2a13933c475930374dba8b633f777a69f37fe7588c6da1fa6ee45bc5d",
+    "340338047de755dc525fc17325afc3c6c815f417b4b689029727bfec5450c083",
+    "a59a4f3db63eb8f5d80796686368bccae800b77245174af49467b2a764b353d1"
+   ],
+   "ms": 6.473200002801605,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "how to change search bar from tile to description",
+   "gold": [
+    "f0f64c4ba9bdd2ebadc288ccb120418926fd81c27b5f3646d76b437bc74a7421"
+   ],
+   "top5": [
+    "92d10851432767334626612ac87accef1cea68f37d33f0143d12b7149ec62884",
+    "20c8fb593d58a45464a5dd0ac9663178b4d47cb9a47c3bd5de9b8d9062af8a10",
+    "57bae530e336cfe9e05bcb8540a696fa253f341adbfa7273c7c8048320e20874",
+    "b77670e275cdd7c5e91793273623900dde53ecfaca6e91b029dad3ecad21ccd2",
+    "49e3f38435ba657f9374b0b707e51332fddc2072fec7ca90fc582d593568fe9a"
+   ],
+   "ms": 6.790499995986465,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.008695652173913044,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 115.0
+  },
+  {
+   "question": "I want to know how to add a full PDF to my portfolio site",
+   "gold": [
+    "b54fcc3f9518e850f59e6eb131b94cab4596c2e113953f9add9eab86d6ef5495"
+   ],
+   "top5": [
+    "b54fcc3f9518e850f59e6eb131b94cab4596c2e113953f9add9eab86d6ef5495",
+    "2d6d3298f3560dcc54bdaec58d3b0033b6ddb0b495f83cecf818a9b5b9cb0420",
+    "1701a858ff63a3e827ff153e96395b94f9e55648d70d6d970200e704f2cc8e24",
+    "f8fd89bdc4873ce1a3123712392d9eb0b1e683c2dc6d30b13e8019627070c8bb",
+    "1bac7faed5bfb5e3660937432c957e60377a354d1d4f99fdfb805707b39705cc"
+   ],
+   "ms": 6.884700000227895,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can we accept payments as a college council that is not a registered business",
+   "gold": [
+    "5968b19fa7b995ef64c9412c8f4579b7480995a1f78571f104a206a6a6b072da"
+   ],
+   "top5": [
+    "a523339043576f53538adc22688f8a186f08fc11d65ed5a9815c4a45a32876b0",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "5968b19fa7b995ef64c9412c8f4579b7480995a1f78571f104a206a6a6b072da",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "12c2ab6770dfd9cceded7f579c3e86246278cc17daa7827e74cbb71c72ea9a18"
+   ],
+   "ms": 6.390900001861155,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Why is VAT not included on my Wix bill in the UAE?",
+   "gold": [
+    "a523339043576f53538adc22688f8a186f08fc11d65ed5a9815c4a45a32876b0"
+   ],
+   "top5": [
+    "a523339043576f53538adc22688f8a186f08fc11d65ed5a9815c4a45a32876b0",
+    "ba6413bc2137660cb0cda9b82e2e02cb97cc145872f4673e77817707acbc71af",
+    "5b8522f6ba684b2740335f6e1161acb1892c74ed30cf47481b7006942f11c3ca",
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf",
+    "5a40264d9002e82f4763f99a65ba14c72c3d57f825b540bbcd15c40a0fd2801e"
+   ],
+   "ms": 6.721500001731329,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "i want to transfer my google workspace account from wix to myself",
+   "gold": [
+    "956bbf707c268c79e6569bcd9b8f8cb3cbcf85eedc7a1b6e265057eda71b17fc"
+   ],
+   "top5": [
+    "956bbf707c268c79e6569bcd9b8f8cb3cbcf85eedc7a1b6e265057eda71b17fc",
+    "dc45b4d89ae38697bd98008217cdeffd7770fad5fcdcdb38769cce095a9fc973",
+    "fdae3364818e3eb427af9977833abbd9ade819d0e0653ac801b0d537ed0870e0",
+    "06f69465054302c0f00280149c7b3dc71747fdc136aac25ecc8d058f2d5ee6c8",
+    "97da8e187d7165971e6071a83559c9c45957b7f5daefde64c5281b368416c626"
+   ],
+   "ms": 6.187599996337667,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can I cancel my Premium or Studio subscription plan",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e",
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "99499c14c12f12f30d6bde107d4ea5d26a273bfdd48c6166b2abdb03066b2061",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "a3dd1adc397297db4fa542281b389a395952b16590306a40d8eb88ed0474bfe3"
+   ],
+   "ms": 5.61599999491591,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "i am unable to connect my email to my website",
+   "gold": [
+    "e6c75e305dee6a7b7c825546d563986086aee0ccf497b6adda458d53cd0ef1ef"
+   ],
+   "top5": [
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523",
+    "d3f9d3a71b910f9c6af4bb4a03b5e851d49d0e91e480a584b6d3921025c3c767",
+    "d37cf4fb98abf628ee7caddd69215b465146d09d3699748632f0195157249910",
+    "e6d00dbbc09b22d11153d4d617694adca51b6a9f4192e8995399aed0b45d0611",
+    "182466dc015e6b5f2bcb5b7239ac05ca4c751690eae95059ca6adce220b276af"
+   ],
+   "ms": 5.828499997733161,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0055248618784530384,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 181.0
+  },
+  {
+   "question": "how to transfer a business email away from Wix",
+   "gold": [
+    "fdae3364818e3eb427af9977833abbd9ade819d0e0653ac801b0d537ed0870e0"
+   ],
+   "top5": [
+    "5097c7944bbd290a11bf9dbf7624d475139d109ed0b33bc0449f53e8583be1f3",
+    "06f69465054302c0f00280149c7b3dc71747fdc136aac25ecc8d058f2d5ee6c8",
+    "266c5d8e2af963d1d8fbd43c96411be49fa56d019472e65a43240376780197b5",
+    "ac6a9486c8dc9b4fe67e0e844588dfc80eb9fc6b564678f7d182cba7739dee92",
+    "b70fe3ecb4e56b3ebc4cdd18408cc74ca82df3cfaaf2cc563fa022cbba0e5fb6"
+   ],
+   "ms": 7.615700000314973,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07142857142857142,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 14.0
+  },
+  {
+   "question": "How can I find missing DNS records after migrating to a new website?",
+   "gold": [
+    "3bb5111e3b9e0c3242ed5a9fc25f4a5ac1d17d9afe5f6db59176a7022ba3ee0d"
+   ],
+   "top5": [
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed",
+    "f5c9f44a576976e96ae75ac06e549213af0178daa4bdfd6c89e1bd4fce5fbc95",
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3",
+    "f21e23a1cd13dc02dfde5a722330f7ba5fa088d6b5c5b57dd170df58f53e7ec3",
+    "5222179ba79f5a127befff92c5bf2bd92c1ce07f0dc231255168634f8056aee5"
+   ],
+   "ms": 7.483399996999651,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.047619047619047616,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 21.0
+  },
+  {
+   "question": "how can I reduce the price of a one-time payment plan",
+   "gold": [
+    "3f18e67ea2bccc600c1e980728eaaf0ac1f6d5a479c746659b71dc335a69610d"
+   ],
+   "top5": [
+    "e35a37d8582257259e2cfdcd5eb1ac78b167e48226cebc9d0e2a3e15eacd3a6f",
+    "d912c4e5ddc678828c0cb6cdea2b818bf785fc09bee5dbbb4746acddaea1e2ef",
+    "051d64bf12928a4117b7c6c45a5fd7dde3560c6f841df1251cd057c28a6da016",
+    "a851b1e320909c6c0d9ba3725b5d775acbe8e691c21dfb0788cedbe704edc275",
+    "d674ff116deff024369324a1faf19659a32b5a91462ca9a55118fe0751ade096"
+   ],
+   "ms": 6.130299996584654,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "how do I delete a page from my Wix site when delete is not an option",
+   "gold": [
+    "689192b42afe23d3b986d4da6cec1b0021eb230bdcc798c7e73f16a98f6be216"
+   ],
+   "top5": [
+    "7a457d86a4b27623b58161a384bec7df93e201434d561c73eaaf97e91802349a",
+    "6c126813df499a6b64442a55a6a0ddb132e388968ae2ce875e8278847f276498",
+    "457610d72326fdbc6d19352ed529130fec5d659ece9e6d4d9c44f5ab49adf6c9",
+    "115225f116132803d746db54af56d5e2d58c1a0a9805529f0d1f68727c7af931",
+    "1c75794bda59dfc3e62aeb1f33c7f9325e3e5ea9d04d7a6c1e8030bc80ba3ff0"
+   ],
+   "ms": 6.235599998035468,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.06666666666666667,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 15.0
+  },
+  {
+   "question": "How do I make an image smaller on my mobile site when I can't crop it?",
+   "gold": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80"
+   ],
+   "top5": [
+    "45bdc16f0b744496da17a069d879bed4fb3f325363fb795a2df06c3646d48b52",
+    "1692e72b8007690d1695b276dffd4b22b50e5255f8bab6bb3af4d6d81533368f",
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80",
+    "a146c52dbc1b785fafdecd47fe55fb6fab0b1432a90fb2ec96fdf7f870c4e62d",
+    "66bef98d32fa5ef78a6b5695fe226d703bf458a61d3b0bd948b431232df66450"
+   ],
+   "ms": 6.822800001828,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "how to switch my domain connection to pointing from Wix to another host",
+   "gold": [
+    "6f6ae57fef0e4a673bacf3026b4536cffc110ca6b41b9eea84ce4b713da56bc9"
+   ],
+   "top5": [
+    "6f6ae57fef0e4a673bacf3026b4536cffc110ca6b41b9eea84ce4b713da56bc9",
+    "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523",
+    "4d67d4b89df26275fc54eaf3ce2549826f6ad7ced9914d2aa0ef91ba37441900",
+    "23c695d8bb96518defe44476105cfaa7a38f6b00e51c8394b526b2e7a356b7a5"
+   ],
+   "ms": 6.917999999132007,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I upgrade my Wix plan?",
+   "gold": [
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d"
+   ],
+   "top5": [
+    "95143081fad486a4b4dc5e51a5e6541ba9e034f0aa2332bdd12952b69f99c3d7",
+    "743fd84e2393a835e73034f968dc1728a0e78fbbe9b462d3898fdf20bad2e9fe",
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d",
+    "448efe25c4640b047c29c82a952c07a16aefae960ff0274063bfb98864f56d99",
+    "d0e6d5da32a73f520316172effaeaf0ae8bceebce585922691a9c82cb2a909dd"
+   ],
+   "ms": 6.484899997303728,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "What are the refund policies for Wix Premium or Studio plans?",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e41feb3418f6fd5b21ab16d3fc80ed365f2a2e736b4c646da93e85aaa1bd2dbe",
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "5a40264d9002e82f4763f99a65ba14c72c3d57f825b540bbcd15c40a0fd2801e"
+   ],
+   "ms": 6.026999995810911,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I have reduced the number of business email users and need to update my billing for the yearly email subscription.",
+   "gold": [
+    "5af9f8d065ffc9499873f23f912e41b1e3adcbb03ad072cc7f7f1ee4eb011b76"
+   ],
+   "top5": [
+    "5af9f8d065ffc9499873f23f912e41b1e3adcbb03ad072cc7f7f1ee4eb011b76",
+    "03db5358176ca06a9fcf2354b3ce13d9f084ddd595f105104190e31b8931fb4a",
+    "b7a58fd35146f64b5a2d795844c57b31d7f398118c8cafb13b9ff3f713ce3559",
+    "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+    "8310352ece655655b2d246e71df83c9454ceaf1626b99b0ab2cc33df36ad397f"
+   ],
+   "ms": 7.199100000434555,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can I migrate a site from the Studio Editor to the Wix Editor?",
+   "gold": [
+    "bf71ae25a6b15ccac0ddbdba904381067035fbaeb6a521019040765d6b4e76cf"
+   ],
+   "top5": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514",
+    "a6e89e80d19159530c645554a854aeb2dcabbbfec1171931d94e59d4566b2f74",
+    "bf71ae25a6b15ccac0ddbdba904381067035fbaeb6a521019040765d6b4e76cf",
+    "986b4c6aa0e65b40ac15c41eb3a45d9a288d669b66c1e98d862df98448719018",
+    "691512988652c45ebe956c0a3e46c80bac4d163901e64c7c39c13e327a469353"
+   ],
+   "ms": 6.213799999386538,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like a refund on my domain purchase. I do not want this domain. I want it removed from my account and a refund issued.",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "549426753f536fb81cd8302e45e965208431e578c7f7db282a36be8007b8e8fc"
+   ],
+   "ms": 6.407900000340305,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "i wish to cancel a plan",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "6b525af2756942688ba20055f6adb1c58b3599f6844659c8f0ed8a011bef4314",
+    "d2bd45f4454bf4b5fd94477eaf442a72e46ac35a214191fef6be526cd20ec405",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "ms": 6.019100001140032,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "how to handle multiple bookings for same registrant",
+   "gold": [
+    "342d28a33c5d389b3c95e85b92edf70ef645f4b4847cce4834926b25bf4fb5a0"
+   ],
+   "top5": [
+    "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4",
+    "7bf7c8ae5d48da4450a51ddde8311b24ca150b7ca91924a7e51ab023d85aefcc",
+    "3453999785f5e04ee0a944259d31a7bca91e6d1f5b6c2e743821f7829f66d592",
+    "ca55f66736b89635503e0162501439a0e41f9d6b4f5610cc34330fc70754e9af",
+    "5bde9f5318499c94ba45d65cbcb455583e4eee579e01d843f428be049332e832"
+   ],
+   "ms": 6.987900000240188,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.01098901098901099,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 91.0
+  },
+  {
+   "question": "how to remove one seat from Google Workspace and update billing",
+   "gold": [
+    "5af9f8d065ffc9499873f23f912e41b1e3adcbb03ad072cc7f7f1ee4eb011b76",
+    "03db5358176ca06a9fcf2354b3ce13d9f084ddd595f105104190e31b8931fb4a"
+   ],
+   "top5": [
+    "5af9f8d065ffc9499873f23f912e41b1e3adcbb03ad072cc7f7f1ee4eb011b76",
+    "dc45b4d89ae38697bd98008217cdeffd7770fad5fcdcdb38769cce095a9fc973",
+    "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+    "b7a58fd35146f64b5a2d795844c57b31d7f398118c8cafb13b9ff3f713ce3559",
+    "06f69465054302c0f00280149c7b3dc71747fdc136aac25ecc8d058f2d5ee6c8"
+   ],
+   "ms": 7.300100005522836,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I allow users to enter the amount they want to pay on my Wix website?",
+   "gold": [
+    "33546053092c64ba24d5a9fcc8366fb3c2424e6d92e160bef79dcca0813a6e15",
+    "34a0d0a099c177940e46f01882f4be430c8209244b45aa402985dd010acb7ea8"
+   ],
+   "top5": [
+    "16faa951544ca4d50e56a20603ab966441ae7ea70ef3f34b9d05eb9b51b4269a",
+    "14fb1c60ad32942cbf2d59897c3eb4299eeaf90e408d951370cea75a898e919f",
+    "f6915072df5847a040f9f84e12ef0148a5b2debd79918c825f073a4977f3b101",
+    "051d64bf12928a4117b7c6c45a5fd7dde3560c6f841df1251cd057c28a6da016",
+    "286dfb9cecdc287fab36ae371709801ca18bba3e672601130a7c2bc0629e1bcd"
+   ],
+   "ms": 7.11349999619415,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "how to cancel a Wix account",
+   "gold": [
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7"
+   ],
+   "top5": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "dcad8179d216ee23c28de415acec55f4e5dc42b391abe3a8e26d8d4b46489fbe",
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7"
+   ],
+   "ms": 5.592199995589908,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "How can I change the entire page to show a family setting in Wix Editor?",
+   "gold": [
+    "5d91682a3ccf89e0b666cd84cf7ce3ffa54627a528f9fd22a30fe9f3166f01ab"
+   ],
+   "top5": [
+    "0ef2f217b543e170517ab4cee150f38ced3908dd2fb276930f25df7c989075cf",
+    "b90e622132c5500a0993a952e8f7614094d046694ca72fcd3520ebf8fd8121ec",
+    "b270c7faafe05630f090512a4a72cb9d2a1c598742761a9737fb40f2b29defef",
+    "44600a8ce8c1abf7d3ba97390cb8e81fc090a1ac3da34b9ae090d489af0afe07",
+    "c18ccc48ea05c6af406d809561cfb0365e04ca4f090fc55226191a5c040f8ec7"
+   ],
+   "ms": 7.006400002865121,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "I would like to cancel my premium membership and get a refund",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "1b883161f5f578e387f19e01581b12610da8c0785651bf83dc0c33e2df69631f",
+    "f2900b397d0dd60a64d710bd9131ed0c83a686e122e4700a05a09b60194857e3",
+    "e41feb3418f6fd5b21ab16d3fc80ed365f2a2e736b4c646da93e85aaa1bd2dbe",
+    "ef40c250f7c6ace47d2d22f942b9676d05cc3d38effeded96f8a7742ab36fe49"
+   ],
+   "ms": 6.677500001387671,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "how to see my website ip address",
+   "gold": [
+    "3bb5111e3b9e0c3242ed5a9fc25f4a5ac1d17d9afe5f6db59176a7022ba3ee0d"
+   ],
+   "top5": [
+    "501e36854daad9734507fe4018e52a61843b992b523e7725f8f0024117d856d0",
+    "2843c863ae7392bb8acd252fd61fccd76e14f5029ccbee7d2a939e44864adbea",
+    "b7eb5cd9a46c89066d15302397be367a7d5f12db12cf63d7b225a1fbfa31864d",
+    "0f62233f56e2ec9872da8bf74fda8cf9af0dad4b186d40e3cd8284495d2027a3",
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3"
+   ],
+   "ms": 6.780099996831268,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.045454545454545456,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 22.0
+  },
+  {
+   "question": "how to add more static pages to a Wix website",
+   "gold": [
+    "24c9dc3527c72792a1fad6b1e797d7076ae164d3b713c883981b0d3d436b483d"
+   ],
+   "top5": [
+    "1e10eda718486367bdbbd2508fae2344e018cb8f79e2330cd263650f613fb7ba",
+    "e752ba3ab39028085c892035f946d8a6e4406728d42a959e25a9bb71c680fed1",
+    "c413e286d062d37b24f1c6db08c5aac84b08d34b43a0f9cc494436955ccebdeb",
+    "b0c4c762e75e31a948d3ef517fdee17d9cbca2a654ffa8e428bf3de302f3a523",
+    "e13f3532e52f10ebf004fbb65b3807aa5b86b9b0b5f0f6145ee2aa8d10d2dd66"
+   ],
+   "ms": 6.363599997712299,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "is it possible to have AI design my site even though I'm also working on a design? can it be done non-destructively?",
+   "gold": [
+    "557cbe7c324c9e230e9aa7c457aaacefa52aa267155f011a63c7153b8d5478d9"
+   ],
+   "top5": [
+    "1edbcc0d6ddce943c8cad7cc9ef24119369c0a63ced82d4e16e67b5d566ef9f0",
+    "72d8582fbeee37a48d49b7d275fe67cd7729e20ac045a4bcad4b6b6834b0cb99",
+    "b5dcbb31bcd3692d8ac66616be001bd11b0a95e1a41588b1415173a6e97059c6",
+    "8eec001dd7d045e7db14f1a777c4a1fb12b84cfe00ad32c01a451849f47aa4f3",
+    "99e60cdf0ec57f1ca1cc201794adebf9679f9f3e596d89a7794c4b1f0dcf5f85"
+   ],
+   "ms": 7.297200005268678,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "my customer wants to buy a gift card and other products as one purchase. how do they do that?",
+   "gold": [
+    "4a2853d7fa4660c1214cc9ead8ade3c206435e28e89aab97ec577f78768a0597"
+   ],
+   "top5": [
+    "8f4d229a39495e684ea8a09bb63c161a12eb849a8ad49c0191301ff61210c106",
+    "07b26cf193d6cb9d2ac4a81542603eba3528ebd7cd0556b6cfb243c18c52604f",
+    "a0dc692a45006ac3d689fba2a38eed7ea19cb0f447ff4c5c3826e47afbe36843",
+    "ebdc527534c63d18975965f6130420063d27910732b1754d34a350aa3be58416",
+    "fa4fc314986974e2dd42d151256c443a23ce8571ae864ff36ae4d6cb2fa80e55"
+   ],
+   "ms": 7.223799999337643,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.08333333333333333,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 12.0
+  },
+  {
+   "question": "How do I access the dashboard to my live website",
+   "gold": [
+    "b641c07ad43b492a7868f722ecc0d71960832f05f33a39d791733c6c35435299"
+   ],
+   "top5": [
+    "be0f4ef2f311025816adca8d285344c103c3073d5f7d3d010ec0b36172faa242",
+    "380d26af16f505e6cc0e195fe331e9710b10c9ff815758cde11938c199051b8b",
+    "14d220c81cfa7bc9f5e13f185122df899023fa71867eb025a4b0f4b3a44baf2a",
+    "58baca446bc3fa796b9508cd9bae2e721350a49123519691cd2acc57bcbaccb2",
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "ms": 6.437099997128826,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "how to cancel a Wix Premium plan",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "99499c14c12f12f30d6bde107d4ea5d26a273bfdd48c6166b2abdb03066b2061",
+    "5ce85d608b0f1f8b3e9341a3773f0ff23e44485a21dd9f23ae9a49553e4176cf",
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e",
+    "a3dd1adc397297db4fa542281b389a395952b16590306a40d8eb88ed0474bfe3"
+   ],
+   "ms": 6.347299997287337,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "can I get the invoice re-issued with the correct address",
+   "gold": [
+    "26f430a890330f28e45b56a877d2fee2be3fbe1165f32e27fc9a8dca06f44362"
+   ],
+   "top5": [
+    "3c110fa1cab7578ddee67bea5409a4de2b6b4549104c8b4f143b630fdade4ba7",
+    "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f",
+    "74437a3924bb6daed0c825d666211a437c5d6d834ee8f63864462eb944e7b417",
+    "8c0d87e64849c3d06f67a23ba783c3756bf1a85b00eaab0e448bc3e0ef691384",
+    "28d1f0f8c2ac1b901fed7f0be600dcdf422d8d726a3b989bc927a05a8f5f92e3"
+   ],
+   "ms": 5.967000004602596,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.05263157894736842,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 19.0
+  },
+  {
+   "question": "where and how to place a code in DNS for setting up email purchased from Wix",
+   "gold": [
+    "f5c9f44a576976e96ae75ac06e549213af0178daa4bdfd6c89e1bd4fce5fbc95"
+   ],
+   "top5": [
+    "8168f8d1f6f706668156c9b10c6a2275a290ffce3f383577cc17b3ce67318258",
+    "cae2d0c6c20e1e537e260d1be6fcd52ee5d2bad7ed7d52cda6f7d333c5f4df71",
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "f5c9f44a576976e96ae75ac06e549213af0178daa4bdfd6c89e1bd4fce5fbc95"
+   ],
+   "ms": 5.90340000053402,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "Can I get a refund for the domain I bought by mistake (c-gw-art-studio.com)?",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+    "2a3fa15586d95ca5a09f773a10bccf372aac85fdf9332a56cf6763366168bac8",
+    "f51a776be32073ee971e69ddd8e1bf8340b15b2491cc47daea68360dfec6c1c1",
+    "7ed65fd0fe3a1c89a5a915255ee156d73c251d8932a760a680553bd241e7d78d"
+   ],
+   "ms": 6.531300001370255,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.045454545454545456,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 22.0
+  },
+  {
+   "question": "What should I do if I'm having issues making a payment for a Wix service?",
+   "gold": [
+    "3c320b202ff1f99736e929fd26fcd07567debe89ee52d76ef2cca0491240133e"
+   ],
+   "top5": [
+    "c59015fa0a07a9579c2228fa1ce47ccc41a2326e5a072750dba1097ea18b7ce6",
+    "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+    "16bbaba061631aa62b33a66ef24be84538ed40b3f7714bd347b5e99f93956b9f",
+    "3c320b202ff1f99736e929fd26fcd07567debe89ee52d76ef2cca0491240133e",
+    "2fc241206d3eb582e7e2c4265e0ba355189e723fea94de7af0a44abebaa91603"
+   ],
+   "ms": 7.3855000009643845,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "how to delete a picture off the contact page and add a new one, and help with slideshow in the Wix Editor",
+   "gold": [
+    "40471df3893c34657f809704ef972c7856250e5cd15f8724e1569f72ffcf4d4a"
+   ],
+   "top5": [
+    "40471df3893c34657f809704ef972c7856250e5cd15f8724e1569f72ffcf4d4a",
+    "28fdd4315e6278e41d62f462a32c41610e9650418a817f75579296db01564190",
+    "9818f2ff7f9a4b579982fa0c4d05e56fd5112b440ea1b96a7e7df65427a3bd8c",
+    "0f0d12c640c6348dc1b2eaff0ae490bc671af87b83fc8022bf72050885dd6936",
+    "feb33e6e3211b56d07c860ef5a9b2d91b58e98b576e8fe4a40fb58c4bf0b4b32"
+   ],
+   "ms": 7.196499995188788,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how should I disable text selection and copy paste from my website",
+   "gold": [
+    "32b11f1254391b3d9f790bc190ce04afa1ad34efdbcbe24571dbad88aa59d193"
+   ],
+   "top5": [
+    "f3d95ce8435356c3da12f88e888e0aa9779213ba003c0fe77a8d164aa13fa17a",
+    "b1be2a2bd59987e9e9249c23161f6d41306aa2c80da2d8235c1f2d59de7b1960",
+    "7cafeefcdbd13ed45f448fc2f8d6a8fa9a312f3f64ca4af633c05cf39611893f",
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "c8616a2cb9a01c166f7b72200e59bf5e3901ffe55d1d98af3af64f4031e14258"
+   ],
+   "ms": 6.2059999982011504,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.011627906976744186,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 86.0
+  },
+  {
+   "question": "can I buy a premium plan but build my website on other platforms",
+   "gold": [
+    "2aafb440281975f6bfd5db9cbd330351606924c2f917cd0f331426a9149bd4bb"
+   ],
+   "top5": [
+    "1701a858ff63a3e827ff153e96395b94f9e55648d70d6d970200e704f2cc8e24",
+    "99e60cdf0ec57f1ca1cc201794adebf9679f9f3e596d89a7794c4b1f0dcf5f85",
+    "3e3cac61514556efebc460d28445c4ea70cdd6535ef534a72d7ec6e1aaafcc1e",
+    "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+    "a138c220cb83fd01c8dca4487bd03b2cfdbe552416f0565cbf9440dcdbeb25d9"
+   ],
+   "ms": 6.364700006088242,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.008264462809917356,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 121.0
+  },
+  {
+   "question": "Can I apply a promotion to my existing Core Plan?",
+   "gold": [
+    "2df3cc9ca1ef3aa264a5a49b71a62079762b49ec6893c8c14de44775b9d47eef"
+   ],
+   "top5": [
+    "38ed02f4acd537417c9a1ecf386576997224ed6a1c3bab71d9b965b0e50c036a",
+    "39cc721dc07a46fdb5e57ac46cac0af1f925a7863fa47464407a063724537f2a",
+    "2df3cc9ca1ef3aa264a5a49b71a62079762b49ec6893c8c14de44775b9d47eef",
+    "36f5cb1fae6b25af9fc7ad68339737aa142936d8cf135ef86306537ebb80c51f",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 7.542699997429736,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like to cancel my domain order and get a refund because I ordered it by mistake.",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "fadeed1d6243640f351f05b4822f45d9353832acf49cc7bd25a91a1f4ca58fad",
+    "b463158b80dc8a76ce8d7ca5365d0536e109a0d3fb29c5dd25514cdb6fcf2272",
+    "c947f24444e35f5c9b89a66389feaeb825ce559385a488051b0ac384338c1d11",
+    "afdabb1bcefed973812c358f328b5a6e7fcde5bcb651609042fc567683e2417f",
+    "340338047de755dc525fc17325afc3c6c815f417b4b689029727bfec5450c083"
+   ],
+   "ms": 7.68170000083046,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.04,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 25.0
+  },
+  {
+   "question": "Is domain privacy included in the price of purchasing the domain and the yearly charge?",
+   "gold": [
+    "3a298780639ec3835829c6f157c3abdb350758b67332ee656cfb75c86a89b509"
+   ],
+   "top5": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "5e50faafe5e320342d16e1872365bfe48a80527a157cd8ed493007a4b5f3edca",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "b81efad5dec59718aeb261b0e2da3173a3228aac8fafaf7a79efe70cc0b13062"
+   ],
+   "ms": 6.471000000601634,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.05263157894736842,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 19.0
+  },
+  {
+   "question": "Why is the video not playing sound even when sound is enabled?",
+   "gold": [
+    "0818abadd5ad83b3f396db90f9b5720cda7b873449c63b9e0518e668992f8545"
+   ],
+   "top5": [
+    "078faeb741d6d502eaff5de9321fdf699bd3d4cea71c39b2541f71b698d848a6",
+    "ad8eb1b2f5c2d26098d5375fecedb6a59e4c0e3793ccdfb9c08f33712a45cb07",
+    "5dfd12f05ad2a4ea628e5919ddb690e9df7868096db9a4114d1725a454bed8ef",
+    "060605efa98019964b12b6bf5ffc49b833e456ec638b9ec085fabd198a608361",
+    "cd16789a02ae1aaebfe66eaf0c69ecdc2ab748df491a760354afb92d04fb0079"
+   ],
+   "ms": 6.384199994499795,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.021739130434782608,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 46.0
+  },
+  {
+   "question": "how to cancel and request a refund for a renewal purchase",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "dceacf32df85997904dc68efa1d54ed0282558800457098e31e5d866d720aaea",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "ms": 5.766199996287469,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "i want to change my plan",
+   "gold": [
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6"
+   ],
+   "top5": [
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "be9d1a48ad182fa2392b91b4a2aff221e64def26b95952c3661744952e9775ee",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "3f18e67ea2bccc600c1e980728eaaf0ac1f6d5a479c746659b71dc335a69610d",
+    "1f3f1acae3379d74f0b08b9d75a47f2bb0a0c8d99836db0f054d8c6c974bf3e0"
+   ],
+   "ms": 5.934100001468323,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can we update both GST rates according to the product in Wix Stores?",
+   "gold": [
+    "b2ee19ed6bc8216453d78e92e12ac445d164ea29a5e8ec272ff2f972143c8b9d"
+   ],
+   "top5": [
+    "e7eb2bcec00f060a147ece70afa6ff14e94de9818aec77bd6e664d73a7c98fce",
+    "bf8f3de883bd246da8cb561aac6f055daf0eb319fd5dc45a66450b61fd383848",
+    "b2ee19ed6bc8216453d78e92e12ac445d164ea29a5e8ec272ff2f972143c8b9d",
+    "632d6d374e5cc409333f87ce3d95dd8463c2f6278999331ec525530436918254",
+    "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970"
+   ],
+   "ms": 6.928900002094451,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "how do I connect Wix Stores to Shippo app",
+   "gold": [
+    "dd928666c281f2c1098a788033437eb22154ccccaae34fb4dfe1427e16d2615b"
+   ],
+   "top5": [
+    "7b3dbeb551da62527be2bf58d6c2fc0ccbd7abaeed9efca645de116c88c52cd4",
+    "dd928666c281f2c1098a788033437eb22154ccccaae34fb4dfe1427e16d2615b",
+    "5bcbf62a794bc8903f627e17315b304b92de98ab8909d42c1cce43737205b870",
+    "20011e665817eb5ccfbd96e28d3c80b92397770dc20953415804e8dd88926b17",
+    "cfe8e88f4aeb9257c96b8d152f6e45558b5a7035b59204b44ef1f30d9818ba1d"
+   ],
+   "ms": 7.3495000033290125,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "can I request a refund for a Wix domain purchase",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "e963147d4ac6765262c56742201c2b11d96b049911518ebac8d0848557c0e32a"
+   ],
+   "ms": 6.809799997427035,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to use a button that people can click and it will reveal info without linking to another page",
+   "gold": [
+    "929c2196ff712329e76515643b314c0aca00e1e554d568ee32295e2532f90af6"
+   ],
+   "top5": [
+    "5d8976c92194dd163e7ee063cb16175b2d6597f5f22fda8906eadd3620633586",
+    "1362f73af7dc57e4aaf2c78e2ae6a65d53a8d425540403f7904e3bec51ab3573",
+    "19f01c0c9b9bda5557b182cb68fb705bb4295ec76353867e88f0cef3aa99f557",
+    "a0c41763e1ce989543a0227e05d98b8bc38bd164c4904345941b59988c8eeaab",
+    "f2d06963d1ac5ca08b6b540419981de028625fed1e338885445df5246a07444f"
+   ],
+   "ms": 7.613699999637902,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "how can I request a refund for Premium or Studio plans",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e41feb3418f6fd5b21ab16d3fc80ed365f2a2e736b4c646da93e85aaa1bd2dbe",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "10742dec0501159c5cc9495140dcb1caa3fe6d98b13f3e92967c9a80e70937e6"
+   ],
+   "ms": 5.686799995601177,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to resend an email marketing campaign to a specific group",
+   "gold": [
+    "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1"
+   ],
+   "top5": [
+    "de5acd69c44e5f077c423bad4556703961c09bddd3a7efab2c85d7798c69a295",
+    "85b4ca0818615bf92f648a05cf9c39f352a64bd133396415db2988a3203db358",
+    "e9e6e2421ee3a570a42cee35554d2f266831fc41a48378db8f6ab9e6dde9084e",
+    "38ce83b690e3893b6193d6b72b88e0de9d4ee4867335e6828dff0c6123f192ae",
+    "82c34ef50ccf23c5e2cd21b76792cd97e829b1dd99b22f7b86a7fc5848b77865"
+   ],
+   "ms": 7.25129999773344,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.06666666666666667,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 15.0
+  },
+  {
+   "question": "How can I get a refund for a renewal payment I did not want to renew?",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea"
+   ],
+   "top5": [
+    "5a40264d9002e82f4763f99a65ba14c72c3d57f825b540bbcd15c40a0fd2801e",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "06d043ae624e6ca1c58506fbaa4d354432c7730ad3623de1fae509de525105ea"
+   ],
+   "ms": 7.191799995780457,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I have the customer's physical address automatically appear on invoices generated from orders?",
+   "gold": [
+    "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336"
+   ],
+   "top5": [
+    "001e3689b9a79e8dd5b2cad36c5b8f195e298ebb6acbf519bbdf5f4da85e9e75",
+    "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9",
+    "3c20264fcaf65faa6819c3cac88ac2a0cf0070cd0712323b0a7a49b79619e970",
+    "1e9ba068d3d9278248515241c35c90a8c2286944a662bbb5d30c3efb236f1964",
+    "a47d8acb6d11dff61cd274aa74304ecde30418b06d61348712568b4c708739e2"
+   ],
+   "ms": 7.1889000028022565,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "How can I lower the number of email accounts on my Wix account?",
+   "gold": [
+    "03db5358176ca06a9fcf2354b3ce13d9f084ddd595f105104190e31b8931fb4a"
+   ],
+   "top5": [
+    "6c1dcfb9c268f39f2da08ed24ecc53164138a23716be6b7a720eb3989b82c566",
+    "4061f5f31bef8b51a9529a1e003ea22e7e98422e7ada6c2d85823000c68262fa",
+    "b5ec6ccc2fb39212da498afc1d4d53aad4296466dd1de6329859a047910ae32b",
+    "fdcc9e7b5f280f8daa7e1d33aac96e26456a67f687f2dcc96ff7e910a55107f7",
+    "94bbf6903c538d739f6f7a5a73d040f59876a6d639b687e141139a84366bdde9"
+   ],
+   "ms": 6.719500001054257,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.058823529411764705,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 17.0
+  },
+  {
+   "question": "when booking again can I see times that are already taken",
+   "gold": [
+    "6972e00a444818846c8a01ae4b9034c331de3e25b76e8d88d90d8056d1c69b5e"
+   ],
+   "top5": [
+    "f8acd11218953ed2d9f826e4fbcfa034189c0d7185a2ff1a05a86cc0c5e7d460",
+    "57532902462eb0cf9cd7228b619eb8825871f0db529a44261282bc2c2e7214f1",
+    "a0752072dce181a94bea835e1efa035d696d6d938b4db6938271e74ae469d9de",
+    "73cc6dbfa7eacc75d60157b4d3ddb78969c553377934006280f6d9c71a11c9a4",
+    "92c5f3e6b1080d07f2bc2ca57f36d28438d99ac7457e253f3736c6443a71bd38"
+   ],
+   "ms": 6.896999999298714,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0196078431372549,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 51.0
+  },
+  {
+   "question": "how long does it take for my website to go live/be accessible?",
+   "gold": [
+    "d3642a56325a2f02f8eb896a7928901fb0010cedfe15a2ea5cf49144cfd13db2",
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c"
+   ],
+   "top5": [
+    "f21e23a1cd13dc02dfde5a722330f7ba5fa088d6b5c5b57dd170df58f53e7ec3",
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "830b4c7efa479c9cf86326121f308190961900718c35ca0afab9fda2ef3921ce",
+    "926a14f9bf99a3115ec4e998701870dd85faf8eca37661a781a5f122f3526d03",
+    "d3642a56325a2f02f8eb896a7928901fb0010cedfe15a2ea5cf49144cfd13db2"
+   ],
+   "ms": 7.366799996816553,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.23719771276929622,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "How can I change the MX email server in my Wix account?",
+   "gold": [
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c"
+   ],
+   "top5": [
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c",
+    "b04d70eee300e05d32a3690a44f947cdeb5bc389edf039bc8538873d2c5f5d01",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "e6c75e305dee6a7b7c825546d563986086aee0ccf497b6adda458d53cd0ef1ef",
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523"
+   ],
+   "ms": 6.455800001276657,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how do i cancel my ezchamps VIP Premium plan?",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "500bc20e8b41a6c83b984005d89cd949cd33ab44c92a426ed4bdbbf187980622",
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "5ce85d608b0f1f8b3e9341a3773f0ff23e44485a21dd9f23ae9a49553e4176cf",
+    "99499c14c12f12f30d6bde107d4ea5d26a273bfdd48c6166b2abdb03066b2061",
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e"
+   ],
+   "ms": 6.731500005116686,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1,
+   "ndcg@10": 0.2890648263178879,
+   "first_gold_rank": 10.0
+  },
+  {
+   "question": "I recently moved my website to wix.com and updated the DNS records, but I get an error message when trying to connect. What should I do?",
+   "gold": [
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417"
+   ],
+   "top5": [
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed",
+    "4c51ffc230aff4c691dd9b2a0df42766a70a4e35071b688219e5f4780bec3b13",
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782",
+    "65806b123ff355cef16c8abe4301f1df982e2c3bddcd33b81ed446b92a79e336",
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c"
+   ],
+   "ms": 7.099599999492057,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "I transferred my site to the wrong email address. How do I cancel the transfer?",
+   "gold": [
+    "97282c7c34f69da255d53de75f6ab455935538a1f3b487d6e12839768aa7e123"
+   ],
+   "top5": [
+    "97282c7c34f69da255d53de75f6ab455935538a1f3b487d6e12839768aa7e123",
+    "2bc6896a0b1b74ba70ee4d71b01d4104f55f81c93fb5e3573066af86c00b38af",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+    "956bbf707c268c79e6569bcd9b8f8cb3cbcf85eedc7a1b6e265057eda71b17fc",
+    "efa9d191c2c7a0203986b74789139b53ab14e75bef77e05dd6340d0570533c04"
+   ],
+   "ms": 6.202500000654254,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to change on checkout page the telephone number that customer is putting",
+   "gold": [
+    "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336"
+   ],
+   "top5": [
+    "6c6b3d2663315045e92709461661e2dc59063f7cfe0374dcb469afa281177332",
+    "14de46ffd05738cdd3b2b2049cd8c1ea79fa8a2097f825ba3cbc0b2890f6095c",
+    "4494029b263aeea9e7a67a7f44021d89e82f4adafda59a94085cba4bb3ee9535",
+    "b252491e32a771c2e787b9f9f7ade229233db9326158c0ce88c119406191e464",
+    "92a7c988eaaf255e87371511afc95f0bca33fd3448a9e2a8839bc4f2888c4193"
+   ],
+   "ms": 6.975099997362122,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.05555555555555555,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 18.0
+  },
+  {
+   "question": "how do I link a button to the users member page without linking to a dataset",
+   "gold": [
+    "926ba4f78520f3519fcd7d16f8e657a98913593ffe974a4d0acfa2b899706cbf",
+    "fc77f819a1aa63b79ce1da3773d855ad14d1469c0ecd351abed9a7645a8ee08a"
+   ],
+   "top5": [
+    "6a704771422e261444c0ce785d5c66782839b684df574f878763c40e34d379ba",
+    "883ab0c454ab3287957abb1a624323e6095097ed5edc3e0f1cd657c2bbe9582f",
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+    "71a3c5c0715dffc5a681c2503b21c773994fe3e181828bb6d51f3d19549c3f51",
+    "3c9a5eb5a3839c9d7aeea9bd786ae6af1ec4f69776226268af0ddb59edd4a6bf"
+   ],
+   "ms": 6.664200001978315,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.012658227848101266,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 79.0
+  },
+  {
+   "question": "how can I find my domain information purchased from Wix",
+   "gold": [
+    "ca8580cca10d5bd3fb0257e79a60d30785eca79e1917a033692f47dbfffc1f5a"
+   ],
+   "top5": [
+    "ca8580cca10d5bd3fb0257e79a60d30785eca79e1917a033692f47dbfffc1f5a",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+    "2a3fa15586d95ca5a09f773a10bccf372aac85fdf9332a56cf6763366168bac8",
+    "3e773bad90815903e07d2e01a49bcf0b85ba693f977d41611362c58f506418e6",
+    "b4b4bf7ed850d1f35b2e6bc5fe5b82e98cf5a1c8d42034b2d605c51f4a479495"
+   ],
+   "ms": 6.211699997948017,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I remove my credit card information entirely from my Wix account?",
+   "gold": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "top5": [
+    "7ffd2835329d2a35d8f659fe78a251e0f384a2d576ff6f4367b6e10e0789db49",
+    "fb6c380f920ba3eb7a281a612fb6fa0b824dc0db8ef98591274afd386ef440f1",
+    "07722462d7a7b88ca2af2ece88722d447c8ce35b68b8fd3b8793b8f550375092",
+    "3c2e1d622571cc7e0214c1e86ff27f23e964a2d01e65e2b5f8609bd3f36cd82e",
+    "b9252e3bcfd33d8b842d88e9f3f2470786f76d5181a328a0c27d20b9e53cbc08"
+   ],
+   "ms": 5.923400000028778,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.038461538461538464,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 26.0
+  },
+  {
+   "question": "how to disconnect a Google Developer account from a Wix mobile app",
+   "gold": [
+    "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a"
+   ],
+   "top5": [
+    "e4905458f7a465e3c187254c9a1c6cd7c7a79e3f750730df8252797c2d053705",
+    "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+    "e794c331975103a7ef80b7c31f7a0cf21c29503579b88bb3677f6cf5c41c61eb",
+    "f2900b397d0dd60a64d710bd9131ed0c83a686e122e4700a05a09b60194857e3",
+    "1b883161f5f578e387f19e01581b12610da8c0785651bf83dc0c33e2df69631f"
+   ],
+   "ms": 6.287800002610311,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How do I know if I have paid for Wix to host my site?",
+   "gold": [
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf"
+   ],
+   "top5": [
+    "f2f8145446975b37ef19b5730ff18bc380fd1e857a3ef4f48d98d42eafd73008",
+    "07d62f951531bd56ba1e537c576910a034903f71429a07926493f96c8a75c241",
+    "0cfcbd9a24c302de257dc69c7e07c587d7422f39d05f8d17048671559d72e2a9",
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3",
+    "cf6bab02097f612b9037212b4466a5e775f50962fa391e0882e1cc7dbdab1dfb"
+   ],
+   "ms": 6.079699996917043,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.006134969325153374,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 163.0
+  },
+  {
+   "question": "how to reorder my product catalogue in Wix Stores",
+   "gold": [
+    "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809"
+   ],
+   "top5": [
+    "54b7de62c3b202abfe2d14462107f8646ede4a9b7d619cc38ab33bf1a154cd92",
+    "ea60c76723b47f6a7bb8251d0d00504ad0ef8293b6e943c48dd026eca0c41523",
+    "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809",
+    "3a31fc0e32c49491b67a540c59f6c2c54bbca2589138b884ea07c26eb6bfefc7",
+    "d65a6ded066e636f19ba97a15c6d6d4e47c153301bb42a806c48740579df7c85"
+   ],
+   "ms": 8.350000003702007,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Could I get a reimbursement for a plan renewal I have now cancelled?",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "7976ad058cde513007f8a45a06bef2f6532cde4ad8dfd4e6255881fce82b27df",
+    "8042894087a3deff2aa35f36922a9193fd5bbd2f6a52b63cf83043dd22e6550f",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543"
+   ],
+   "ms": 6.5740999998524785,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.058823529411764705,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 17.0
+  },
+  {
+   "question": "How can I request a refund for a Wix website renewal purchase?",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea"
+   ],
+   "top5": [
+    "d16a5f0ff415c50b7bb49fbbc5ab56741cbe68638a0c18727b8a08e4ae65a843",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "5a40264d9002e82f4763f99a65ba14c72c3d57f825b540bbcd15c40a0fd2801e",
+    "dceacf32df85997904dc68efa1d54ed0282558800457098e31e5d866d720aaea"
+   ],
+   "ms": 6.438999997044448,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.3065735963827292,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like to delete my webpage and leave Wix.",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "d6df2afbdd4480fd9a0a3d8e8c197497e4decbd1ac8205a97a22ab22cadd4c7d",
+    "9ae4c5d1717e01150175d3ef1e5a89b9d84e9311b91ed2bc7a22566e58b2552b",
+    "8c15bae2a13933c475930374dba8b633f777a69f37fe7588c6da1fa6ee45bc5d",
+    "7e68ce79323c3ebe0aeb8bde68781fbd482e74081002aad09e02047d82fd6eeb",
+    "8a6b18d1c16efdef74f0ccbfd505a8bae109e97172d5f20c7f00f02a253818be"
+   ],
+   "ms": 6.283800001256168,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "Can you offer me any discounts for Wix hosting?",
+   "gold": [
+    "3b1f8740cf430811f1b642145d1245e0a4500fe90c2b59a8059b02bc627007d4"
+   ],
+   "top5": [
+    "2d91084476208674d5c0b06e410647ea6f85844ed5e02e10ab890369d39daa61",
+    "14bbf9e9ac817854ce18ab12097c8e04bcffea50e1040b9590b36787f2b69d79",
+    "902674f1cedf0305bfddff59ee023bdd3ca308603878943b20a34858fdf9d1a6",
+    "247f91c44f0e2a440c34523737e0ed0bc2f5d4face7cd4ecb2845660ed7562e6",
+    "035bddf2bf898717c20a4b12660e6f8d67999efdd03bf5a4d9941ed3ce4d0cc7"
+   ],
+   "ms": 5.876600000192411,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "How can I make my image fit in the space correctly on my homepage in Wix Editor?",
+   "gold": [
+    "5ac8b5aca71fd129fee573d34097f56d7027fee87759363b598173604794f1a9",
+    "a5bc5c2e9c8a6e8e6488d016f792e13d2b075ec5b291ea09c850b266ca62bb83"
+   ],
+   "top5": [
+    "be7dc55f18f09992ba827908f0e022346f4e05c76aabd81090798aa28714ff0d",
+    "d2cb915c4e4953de45b3702a721eaebae3714677589beb48e0b94a2b2f613604",
+    "d1b8e5438be254d404a5da456b76193a172d57ba086abf8e9216df14c1e56a98",
+    "911933a5c6399d43c7d459b17417ed6abb61185a260a4a096fb94a92db54491f",
+    "4ee26384d808a376443900fa497ec59071c2026003b2bcfe0eaa4634c506dfbf"
+   ],
+   "ms": 7.034499998553656,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.05555555555555555,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 18.0
+  },
+  {
+   "question": "can I update my invoice after changing the site name",
+   "gold": [
+    "632c76ceafa75fe3671fe691c866c41009a232f2b3e92f0aa85ff2f393d69cff"
+   ],
+   "top5": [
+    "0bb4e2239263052866303f9ff9483056c8a43d6462040fccbb19d6e8dc3ad5b0",
+    "c9ccea7cf6e214f3da2fef8c57db11ba42e8543e3b8e27deeaeb78ad2580af6a",
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf",
+    "740bedd8d2a93781e2678cf93aa8b48ca6ebfcb5affb6bd0a0ea233edad29d04",
+    "ef19b1f40e1ae5d10ef2f7b9de5f92c0d6371584dd4ba8d6d8273af406d94375"
+   ],
+   "ms": 6.217199996171985,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "how can I switch from AI-generated site to custom",
+   "gold": [
+    "c8ecc53ea0624b4a821db3a01ce700772ef6415db04a456ed9f06bd55e1d1fe6"
+   ],
+   "top5": [
+    "6c5e3408de1bdb34eb06a438c9d893adebcebdc75214342186c4deac1cd73b06",
+    "5d9c5202352de42ced86b685c729d1adb070294e42909fedaf3892754c7a894a",
+    "f8464b770c8749ac268c7a4241aeb81783a8b59f568f6df489b4409b7f8e07fa",
+    "033604372233568d938eab0688f5670f7f3319bcede80c4636af89836ad353c6",
+    "557cbe7c324c9e230e9aa7c457aaacefa52aa267155f011a63c7153b8d5478d9"
+   ],
+   "ms": 6.743800004187506,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0053475935828877,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 187.0
+  },
+  {
+   "question": "i cant create a new gallery in my website. it only refers to portfolio templates",
+   "gold": [
+    "5df765f27e402dd2e156eeaeb16e25293a22d659550de4c9a71c67772e1f332b"
+   ],
+   "top5": [
+    "876812e03791ed7b1e3e36479fe5ddb739014b20c64efc9b4bdd77dd40c563b7",
+    "28e44dc61b97edd0273314e42d457d575c953fb25476ee92764f7d6c4fec37a7",
+    "f8fd89bdc4873ce1a3123712392d9eb0b1e683c2dc6d30b13e8019627070c8bb",
+    "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+    "8eec001dd7d045e7db14f1a777c4a1fb12b84cfe00ad32c01a451849f47aa4f3"
+   ],
+   "ms": 7.045199999993201,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "how to make a Google Drive document accessible without requiring a Google login",
+   "gold": [
+    "0c4ff19f8d9cda739e12a432072ac0b8a1f89d86e4a028329fd84e3323fe8dc9"
+   ],
+   "top5": [
+    "270b37aba833b31c217bb824ebd7d05f992359cbbb214c8c0812a58db7290311",
+    "bec5870553814db329b6b83e73d059f0a42c2454b5bd4c4989b3b7110e29589c",
+    "e3718d02a6da9769ca57ed9a33f00e670116d78109556f43629fef7a8c0a998f",
+    "aca44d30117e8d3ba62cc6b8c710e561899355298ea55f673d56e2785e85f549",
+    "0c4ff19f8d9cda739e12a432072ac0b8a1f89d86e4a028329fd84e3323fe8dc9"
+   ],
+   "ms": 6.268199998885393,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "how to check if domain is properly connected",
+   "gold": [
+    "3bb5111e3b9e0c3242ed5a9fc25f4a5ac1d17d9afe5f6db59176a7022ba3ee0d"
+   ],
+   "top5": [
+    "075ba6b39e65972aff8b6a7e6adbd2de72a625fea32a75b00a32b008395fcbdd",
+    "b04d70eee300e05d32a3690a44f947cdeb5bc389edf039bc8538873d2c5f5d01",
+    "2fe50441593184b805b33f538bcea229a2150bcf6b78188e30722c069de1b425",
+    "46b4e6a471db87aa6dbcd18b206043c38329ca0811d608f57610e4bcf3945301",
+    "e6c75e305dee6a7b7c825546d563986086aee0ccf497b6adda458d53cd0ef1ef"
+   ],
+   "ms": 6.592300000193063,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.05,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 20.0
+  },
+  {
+   "question": "how do you scroll sections over other sections",
+   "gold": [
+    "6df741a295688302a762c57d2684ad2c05b612e7e7b8fcec2336d4deab5b5749"
+   ],
+   "top5": [
+    "650292a7dcbb639161b157c24957958d48c2489a65a786a77198670b1f32cc8d",
+    "465c89d00c73993ad8474f65eb3cdedcd8e40c8f2efa96a74ec718598d6813e9",
+    "6df741a295688302a762c57d2684ad2c05b612e7e7b8fcec2336d4deab5b5749",
+    "090d8652c1074323f35d992d290f2bec8b0bef3190d71b7b8e916a501b0dac44",
+    "c2b6d83ddbc548a4fbb12e30b49cf368b4e3347159ebe86c86a80689f4d8dc2d"
+   ],
+   "ms": 6.570199999259785,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I need to cancel my subscription",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "57ce9b42be24221045dd221deddb64ac5fafd33e052a355ffc0c8f4946cd14a7",
+    "a5412e70f09fa591abef338c83fd97a6093e4cffc08a7517708b0e01a2ca91c0",
+    "7976ad058cde513007f8a45a06bef2f6532cde4ad8dfd4e6255881fce82b27df",
+    "06d043ae624e6ca1c58506fbaa4d354432c7730ad3623de1fae509de525105ea"
+   ],
+   "ms": 5.725399998482317,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "i want to cancel a business email",
+   "gold": [
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c"
+   ],
+   "top5": [
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "58549150b89bdfd6611e761c04ffa923aa0754a245d6da382be33b80fe922041",
+    "03db5358176ca06a9fcf2354b3ce13d9f084ddd595f105104190e31b8931fb4a",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+    "8310352ece655655b2d246e71df83c9454ceaf1626b99b0ab2cc33df36ad397f"
+   ],
+   "ms": 6.29010000557173,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How do I get notified of purchases",
+   "gold": [
+    "a55fda434b65c6594e2e7a4633b11271519f114e58c5fc06e69088c8be9149cc"
+   ],
+   "top5": [
+    "745200ff4290f40d9a2068fcecfc25d791805e02c82c3be1910fee0b7cc03a09",
+    "0b67d2739fa16c997aeaadc80f0ec83bc39463f029cb8b413503399361065ec2",
+    "1412d67682c08cea30c81092d8113b60c60267090d4acee210a6437153b5d79c",
+    "a75f8c222a75b3f439e3801e2d06310a522a589e7c15174a77db8af423434dc2",
+    "16d5921db11ab10ecbf3a0b1c3a7f81f02deb5b122ffb29ec2b0f24fdeb1a43a"
+   ],
+   "ms": 6.092899995564949,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.047619047619047616,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 21.0
+  },
+  {
+   "question": "how can I purchase additional business emails with a specific domain",
+   "gold": [
+    "54dc2d121b3355bf1cf57a7a2d23d216fa441bab3b10dcf427dc311a95fbe5fa"
+   ],
+   "top5": [
+    "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4",
+    "8c2e56296ddb7b441238ff06cfa9b38204aca9e27371386689b1fa4643cdfbff",
+    "e6c75e305dee6a7b7c825546d563986086aee0ccf497b6adda458d53cd0ef1ef",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "499f7c3e215a10388d50c55d24a9e2a635667ff0c815d8518fe1e5ed83bfd0d6"
+   ],
+   "ms": 6.895200000144541,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.03571428571428571,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 28.0
+  },
+  {
+   "question": "is there a way to add a consent form under contacts and save it for each person",
+   "gold": [
+    "ac1d41e53213609c876db96af301e2ede86f2821c76772ade31c04bb67574327"
+   ],
+   "top5": [
+    "ac1d41e53213609c876db96af301e2ede86f2821c76772ade31c04bb67574327",
+    "e4f470ab5ff53a6e861dd5f9fa95a15c38aee6ecbfddfc09cf84ef8f98be6e92",
+    "071b86830e3cf191699d171a2255f22025ff133aef803d81afbcf157a52a7c68",
+    "5f03c960e42695f57eab3edea84f38665036f4056f8809a31d0b0ec46fa0e1ba",
+    "64268f5e020b31b42146ed572ecbaa22f3050a2f999cd4ca8169850a0f0928f5"
+   ],
+   "ms": 7.160700006352272,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can Wix help contact the owner of a domain registered with them?",
+   "gold": [
+    "3a298780639ec3835829c6f157c3abdb350758b67332ee656cfb75c86a89b509",
+    "ca8580cca10d5bd3fb0257e79a60d30785eca79e1917a033692f47dbfffc1f5a"
+   ],
+   "top5": [
+    "126775a7d6e8a3397e0069753d3aa85f8fded406cb9ed36f7e9507d3a515cdfb",
+    "3a298780639ec3835829c6f157c3abdb350758b67332ee656cfb75c86a89b509",
+    "10becc37e915f2285bd2d1508822b5245778046d12bc374a7697e0c89e9e85a7",
+    "ef97bd0e414a276af9085cadd5e2615d805587893ea139080d2c3b3427b46611",
+    "4c51ffc230aff4c691dd9b2a0df42766a70a4e35071b688219e5f4780bec3b13"
+   ],
+   "ms": 7.330500004172791,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.5640920940185894,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I change my Premium plan on Wix?",
+   "gold": [
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6"
+   ],
+   "top5": [
+    "743fd84e2393a835e73034f968dc1728a0e78fbbe9b462d3898fdf20bad2e9fe",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "fe96e8d30660cddea22d10670b66becd3544c45a2f7674f4b1fd8eb9c311a757",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356"
+   ],
+   "ms": 6.163900005049072,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "how can i delete a copy site",
+   "gold": [
+    "dae8c63e84d73a8c4816fc6137396a6e384a0d10bfddd7fc43fea983f95824a0"
+   ],
+   "top5": [
+    "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2",
+    "6dcd3329c3b64cca430c58f9cfab54d4b618a6c380aac4e71a7aec9b06acb655",
+    "87236b554c174600b5d97918b4059f63efba12ecad64e452895b510def50ed38",
+    "ca302cb6643a7f7ef1c03b466c0b4b998483caafc05c1cd9cfec6251779b07a3",
+    "ab6f2b4b9348fd2d8e4fe454b4a801a50fb7d544ab0fdf7ebac8bcb5098c50cc"
+   ],
+   "ms": 5.846300002303906,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.00558659217877095,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 179.0
+  },
+  {
+   "question": "I would like to cancel domain and get the refund",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "b463158b80dc8a76ce8d7ca5365d0536e109a0d3fb29c5dd25514cdb6fcf2272",
+    "30e947f31d1aa3cce6c8a56a558ad7b26c8b832019ad1fc43a77c968948bc543",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "ms": 5.763900000602007,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "how can I delete my shop and cancel my plan",
+   "gold": [
+    "ba3d0013f5be977b6dec0864e55228406bd1d4c6870fdf342e2eaad681609671",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "7976ad058cde513007f8a45a06bef2f6532cde4ad8dfd4e6255881fce82b27df",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "72ef835a970c2dd1dce89f00eff8051c31236791d491e52ddb70930a41938eb7",
+    "8e1e359a1ea7b67d1c2aebdecc8d8e37dd0a6b68e6368cf6fa1dc99188d870d9",
+    "462410a7372b90161d27ad86cb72c100cbb907142797403bc1573a48a8a88711"
+   ],
+   "ms": 5.463599998620339,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.5640920940185894,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "how can I download all my ebooks as digital products from my Wix Store",
+   "gold": [
+    "c46a87559179be8c7da03a856a180cbe420362437f129969782ae7718a498bc5"
+   ],
+   "top5": [
+    "c46a87559179be8c7da03a856a180cbe420362437f129969782ae7718a498bc5",
+    "5a2bd6bdeabb6c0741113a9d61f9412665d671f0363a3c9c9ccf3da69416a3f4",
+    "cad5873a117cc8bb6ceaddf8e8c9508aefaf82d07b1d3b189c92bc594c01e855",
+    "7a28d8c3c45f09b422f5cf12323f337b14bbb85a47cd2f83790dea1f25ca65a6",
+    "5e48db46ebb5d245217c55a5999953a2f522d501496cbabf12f9d8add5a27a54"
+   ],
+   "ms": 6.594600003154483,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can I get my invoices for services paid for at Wix",
+   "gold": [
+    "c154e50f9638b4b0ca9e6d08713ba6b329633327144200427a0cd87d31fb9fe6"
+   ],
+   "top5": [
+    "def9b44fc65350a652075cb6dc918f82ba4ce6ec67bb387224cc87c50d723472",
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf",
+    "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f",
+    "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9",
+    "9c2794ed4d5ba02dadbb009d0c7cbe1dd98b0c56e40b6d7ec76823b0f6e90006"
+   ],
+   "ms": 6.194800000230316,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.007518796992481203,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 133.0
+  },
+  {
+   "question": "how to cancel a payment for a Wix Premium plan",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "a3dd1adc397297db4fa542281b389a395952b16590306a40d8eb88ed0474bfe3",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "b9252e3bcfd33d8b842d88e9f3f2470786f76d5181a328a0c27d20b9e53cbc08",
+    "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098",
+    "10742dec0501159c5cc9495140dcb1caa3fe6d98b13f3e92967c9a80e70937e6"
+   ],
+   "ms": 6.3559999980498105,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "How can I connect elements to my dataset in Wix?",
+   "gold": [
+    "bfea4b80bdf769ab6fab69e9af1957a5b56ba9e96edb45674982aca7ec2f6f9b"
+   ],
+   "top5": [
+    "b667555c67f569a5795e20cfaabd600f336417cb129766963559381a51ae08a8",
+    "4f2e1b8191659a264c96a0880c167ff1e3dffdfc7f66aa2bc723fd12f67fd59c",
+    "380c51641aabc2936b63a6bfeb2de9ce9820c21c139c91693b1a11bfb9cc6352",
+    "ed4bca74659c063b4a920f21b88126d257a41ecb94930d5d000bfc69dcb15c30",
+    "a78e2b6bfc72e63bfdf61038034c3dcba35947eeb65177e1f71f1f3507f09729"
+   ],
+   "ms": 5.792500000097789,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "how can I rename my existing Wix site",
+   "gold": [
+    "ef19b1f40e1ae5d10ef2f7b9de5f92c0d6371584dd4ba8d6d8273af406d94375"
+   ],
+   "top5": [
+    "7f2da32664cdb501ede8b508203e35b882bc9c315b1ca335717152dbbae2a84e",
+    "b791824162baf3c7d4ba25ac8138b3113590b6ec605379b4af21e00bfb0c487d",
+    "fb1b4e07ef81640e143e234fd500cca99465e1e2eee73e6f99e828837c18eb10",
+    "2b1603faa804617d7c1d00f9cc6e91e6dc17b13ff4d603c9e798d31612daea7b",
+    "1c327a7834b7c7cff943761b332a3ea9c8dc1817be854915a34bad595eac7101"
+   ],
+   "ms": 5.826699998578988,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.09090909090909091,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 11.0
+  },
+  {
+   "question": "how do I connect my existing business email to my website",
+   "gold": [
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "23eae82e9cf478eb99fb3209b8b0fc8e293350496808ea360600808902270228"
+   ],
+   "top5": [
+    "dc8a9e22d9eebdc60128286f47149e5ba0d6dd0360eb13831e103fe0cab1a121",
+    "3c634ff8c147b17c73163ef716d2fe05d407a9a09180351c66646acbbc5d2ddb",
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523",
+    "45efb8a1227b8e3a5f6fd3e0e789c504825a7a78dff93432053c915173451d0b",
+    "0aa8796a12152b1024403536cd9a9f6de6d4e578b0c6f03086d285b0faa78f5e"
+   ],
+   "ms": 5.957699999271426,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.20438239758848611,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "How do I remove the ribbon from one plan on the plan card list?",
+   "gold": [
+    "b93cbc4952c105873cf38ae77156a80f0c496dd6f33befae0d98988755637cce",
+    "ec5bf4142222e9313d9d0d1931b71b5c9bf0e812e6708a09e323202c4a546ac6"
+   ],
+   "top5": [
+    "ec5bf4142222e9313d9d0d1931b71b5c9bf0e812e6708a09e323202c4a546ac6",
+    "b93cbc4952c105873cf38ae77156a80f0c496dd6f33befae0d98988755637cce",
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "287091b697570e3e0d4066cf3831abeeae02b4db719063c22e53c567d872656a",
+    "1e1a9e194d35e25980dc989a7984281310e18c57b7fedba7d9840fc34eea9457"
+   ],
+   "ms": 6.349499999487307,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to remove a payment method",
+   "gold": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "top5": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc",
+    "d2574008f0c336d25755d2cec761a279b6f1eced7308cf3eabc1f4f106927d62",
+    "eaf11086c1b0760da88fdd08ba69f56ea894aacef5f7bd00b6cc6bd109452c4f",
+    "2c16d54305b3d49f4c9e889382f3d377d489eab65edbdcc7938378b5ea17c717",
+    "7757b3c1e65b09df05d0088f45a86ff8cf5681e4b6ba741b8c509ddf0e0ca7be"
+   ],
+   "ms": 6.34350000473205,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how do I move the language bar on mobile view",
+   "gold": [
+    "760311bacf4dc91b50a4168e47c62b25b277eda986ed8101f9bf791734cb12b7"
+   ],
+   "top5": [
+    "e530011e595ed4617e927ff2ee31a33765a1ef00e99108f7cc61f4511c55097f",
+    "eecbb9f727a140fd710c7e6ef9588c773396abf50e617fe69e2207f02ec9d051",
+    "77748acd703075c248abc14c25e051b7156fcaa771d98904aedda8ee7dca3832",
+    "1b3576560308047b4da6d139c7a2b7fae34e1e33a4b4f76f3d27d9f755a8bbfd",
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe"
+   ],
+   "ms": 6.145500003185589,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.030303030303030304,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 33.0
+  },
+  {
+   "question": "how to stop email notifications for bookings even after turning them off",
+   "gold": [
+    "a8a2c200fba069d4a86ee6456ae825fdf963dddd98d823d50d928f5f3fbda16c"
+   ],
+   "top5": [
+    "485548f0f0c06a5f84deb7af91a8a9c0d2eade979e73add768be3804140d5e9c",
+    "9446b732afa6767bd20137adaf33ffd661edb6400a061adfbd735900d9b73e25",
+    "0b67d2739fa16c997aeaadc80f0ec83bc39463f029cb8b413503399361065ec2",
+    "e70bceb7ec5cd035d445549557bdfaf8baa61a3fe47c16b23920a4558890c5c4",
+    "b7a58fd35146f64b5a2d795844c57b31d7f398118c8cafb13b9ff3f713ce3559"
+   ],
+   "ms": 6.147700005385559,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  },
+  {
+   "question": "I paid a premium subscription to a different website than I wanted, can I reassign it to the correct one?",
+   "gold": [
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "top5": [
+    "e074a1f15965902d02c5a7e4e0482b2ce8208af35d3603dfe401af57817284f4",
+    "edc57ef2ba749c69dabeb40fc69d61d78a606ba0ca146414383dd6d5db422ed5",
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+    "3991395257e1c296442b754e2518baf651f0bf5bf800f5ea511d20b8134526f4",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6"
+   ],
+   "ms": 7.266900000104215,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I have just been charged due to auto-renewal and want to cancel this payment for a Wix site plan",
+   "gold": [
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea"
+   ],
+   "top5": [
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "b7a58fd35146f64b5a2d795844c57b31d7f398118c8cafb13b9ff3f713ce3559",
+    "58549150b89bdfd6611e761c04ffa923aa0754a245d6da382be33b80fe922041",
+    "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098"
+   ],
+   "ms": 6.434800001443364,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how do I unsync and resync my Google Calendar with Wix Bookings",
+   "gold": [
+    "3aeb9d7b8d9a9289280fbac55cc41995f07de2ce3e71687040e443d2c802fbce"
+   ],
+   "top5": [
+    "288bd71a1684e6958dc6e28dcb57217de8d7cb3a6138957374d50c0437d5089a",
+    "d7bd5a061622536dbb5839f2cd1b3e948ec75a96bc5096f0596c4a8efbf7722f",
+    "7eee0eb7f78353667b421871662d7552893b9aef31465786bee3a34446996686",
+    "3aeb9d7b8d9a9289280fbac55cc41995f07de2ce3e71687040e443d2c802fbce",
+    "46d18756baae22763c64339c10c4414f5d906d9ba756bde4a41a1832d96f5b75"
+   ],
+   "ms": 7.29950000095414,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "how to delete an entire Wix site",
+   "gold": [
+    "dae8c63e84d73a8c4816fc6137396a6e384a0d10bfddd7fc43fea983f95824a0"
+   ],
+   "top5": [
+    "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2",
+    "cc1f3ae34c2c8148fb74942c81e57604be0c769663d630cd6f8bc9a0438a11ae",
+    "bf13403589b2ba51c739c54ffeb622f9f7250106553cd1b0b1408b83fc7750ef",
+    "07722462d7a7b88ca2af2ece88722d447c8ce35b68b8fd3b8793b8f550375092",
+    "8dfd44413e61a9e372584c06017bbaa5c7c80fff27acea05ab555d4c74e9a8f5"
+   ],
+   "ms": 6.465600003139116,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.009259259259259259,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 108.0
+  },
+  {
+   "question": "How can I forward a domain I purchased to a specific page on my existing domain?",
+   "gold": [
+    "07f6bfabc9072e3da52b359c8f83cfc485f2de700cc246955a65fc5db2ad8357"
+   ],
+   "top5": [
+    "650c85990a41487f6bfc0f82e24d418f3ab1746479135e4ddedaa02f6e3c9532",
+    "cf18d0def5791d095b0b422d562fa99eae8e40d0821d65ae59ea60fb51de48d2",
+    "cd0533628d75bfa3b9b5bcd5868518715a5058be83ec059e0e7466f169212ae4",
+    "c48c7c3f7d950dff567f0ef143ae952f825540bbafeea42fd92f3759cf2985cb",
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8"
+   ],
+   "ms": 6.289600001764484,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0196078431372549,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 51.0
+  },
+  {
+   "question": "How can I migrate from the Wix Editor to the Wix Studio Editor?",
+   "gold": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514"
+   ],
+   "top5": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514",
+    "bf71ae25a6b15ccac0ddbdba904381067035fbaeb6a521019040765d6b4e76cf",
+    "a6e89e80d19159530c645554a854aeb2dcabbbfec1171931d94e59d4566b2f74",
+    "691512988652c45ebe956c0a3e46c80bac4d163901e64c7c39c13e327a469353",
+    "986b4c6aa0e65b40ac15c41eb3a45d9a288d669b66c1e98d862df98448719018"
+   ],
+   "ms": 6.205699995916802,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how can I renew my Premium plan subscription and get a new invoice for a refund error",
+   "gold": [
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+    "5a40264d9002e82f4763f99a65ba14c72c3d57f825b540bbcd15c40a0fd2801e",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea"
+   ],
+   "ms": 6.4109000013559125,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.058823529411764705,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 17.0
+  },
+  {
+   "question": "How can I offer free shipping for a sample option of a product while the main product does not have free shipping?",
+   "gold": [
+    "ec8f72aa903614901593a38336bb9d82c594bd75c6cf3a34cfaed687c8fa0eb8"
+   ],
+   "top5": [
+    "b219e4427ccc214b75584b59eaeafbc1512c6a5ace32696f9a5dae4ebd1ae2c0",
+    "e416247ad3fc53b60c98cd1cc450dc74244eae41901f93eab7a9ab4c1dff366b",
+    "571ab41fb9e80c99d0f10cfceae8b71ed3d426c5b13c9745655925b4161e8fd4",
+    "f9469bcbd27b05a6461423a95950dcc7c4e47eaf1a40c26016fff3b4d036e59e",
+    "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866"
+   ],
+   "ms": 7.075500005157664,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "Hi I would like to install blog",
+   "gold": [
+    "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3"
+   ],
+   "top5": [
+    "e7fdc9851f8d9c6e828d50196174eb41b2f848e0f2293e72dc9d78fecfade5b8",
+    "e083cf2fc3fdb2651e7753aedf97758ed46d5bd6da803f75571bbf21120b0980",
+    "863849f40d6e917a513ac7efa6cfe5752f79c7487ad7097d876a4c5787db62f1",
+    "3728b01d4fbad14ad8290b20b640f67e6fd301da77bd209a7c4dacb8b8a6951b",
+    "d6df2afbdd4480fd9a0a3d8e8c197497e4decbd1ac8205a97a22ab22cadd4c7d"
+   ],
+   "ms": 7.845499996619765,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "What will I lose from moving from a Business plan to a Core plan?",
+   "gold": [
+    "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164"
+   ],
+   "top5": [
+    "36f5cb1fae6b25af9fc7ad68339737aa142936d8cf135ef86306537ebb80c51f",
+    "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164",
+    "339e0b12b5818c0093adc2045a6c8f4edd2c781cd5b84089504402c687c488df",
+    "988f4793eacad527ed401dea4b41e9d9846eea5c817967bf5880939b6a527b0f",
+    "3e773bad90815903e07d2e01a49bcf0b85ba693f977d41611362c58f506418e6"
+   ],
+   "ms": 6.691099995805416,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need to delete a business email address that is no longer in use and change my Wix account email back to the original one",
+   "gold": [
+    "8fd4c40c8dcc70e52c32b23e8ae0ec665e9fb64103b1f139d8f21ffd94c80f90"
+   ],
+   "top5": [
+    "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "2c59f7abe04758199829e5af436b892eb4d5cca043e588444f23078c05216aaa",
+    "63feacd4199e7305e277fb785d3ee7a86252a753036d619d4a940b4cc36d5f82",
+    "e3718d02a6da9769ca57ed9a33f00e670116d78109556f43629fef7a8c0a998f"
+   ],
+   "ms": 7.237899997562636,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.006535947712418301,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 153.0
+  },
+  {
+   "question": "i cant see a visual representation of a page on my site in the Wix Editor",
+   "gold": [
+    "aaeac809b69520cb72635db0fcec66c4382ee2f6f37d8527f67fd5517eb54728",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90"
+   ],
+   "top5": [
+    "86918b7ddbd3b61b317f9309ad86c9d386283718f3e0329020f29298d5d16920",
+    "f95c31d4087a3ae4f168698f23e98e4505224792502d4a017f36ca7a7d7c0e6d",
+    "db214ee47d4b021ce1703e27ca61f767dc566efb74bc3f18fba786f4da8328ff",
+    "469909ee81df9e0bd478a6a16035d35ea8394ca94455a37deb90af23c725c9bb",
+    "424e9ff7d806681abd3f98724e3cc8029bdbcdab35e135c8abbe50d1fbee08a1"
+   ],
+   "ms": 6.773799999791663,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "how to shut down a website",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "top5": [
+    "d99ba38c29ff571c46976cad960dce13631f65f39130031040494837ff812d35",
+    "937738820624272cc17b15057139f11c7604cabf4823790d1f392125fd6de274",
+    "3b890f1e01410ad9f955665ab365407b0991dbca6d4800967df848fb0f6fd0c1",
+    "370298032454a0d270b074a0c30dc3b0307024df7118c5b3a7ce583fc03e3768",
+    "ee05db4c71860cc36c6fc6f5c0352644106f86bb5e3c6776b7ff8d46ab30ad3d"
+   ],
+   "ms": 7.020699995337054,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "What's the difference between 'site sessions' and 'unique visitors'?",
+   "gold": [
+    "97534def842c827007f03f8d88409da2cc9612d0f87af413f40540bbc15251fc"
+   ],
+   "top5": [
+    "97534def842c827007f03f8d88409da2cc9612d0f87af413f40540bbc15251fc",
+    "6f3c841d4efe8c1f6b5484c751892cc2b0968077eaf79ae147a0941ec20ab72e",
+    "39ccce2332f88449626e11f71d87ea72272168119f5f211c57bddb573939221a",
+    "8067d6603e6da6b24008ff160954e8bcb562738f5d7ebe3fe78c74f853421692",
+    "a7b434544e9a87614dc24f3c2facd3bdf530f76bc684b558e7ad0ef761ffbc87"
+   ],
+   "ms": 6.871500001579989,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How do I move the premier plan to the site I want?",
+   "gold": [
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "top5": [
+    "f44dcdbba4c45f7bc39c23a1158327232217d43183946c2eacd7328bc912b0cc",
+    "70537ff0fbb7fbeea36d91270c27a50e517dbee9d833505dd4824dd03f3a3894",
+    "51529634e7a1a44b844c6a5cc0d19679d2cb6d7dec5288a457850a014980c9cb",
+    "5947e93bc3984231a28020c19f1233e27124425305d87a7a7a6d09dd437da42d",
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe"
+   ],
+   "ms": 6.865700001071673,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "show me how to add a make profile public option when signing up",
+   "gold": [
+    "c0340e1f21ef28e1ce5b34e4bf226ddfea24371366f8471ce93e8c406f847f83"
+   ],
+   "top5": [
+    "0bd55a6a525618b58e660277ee8d3ac40cd7c46d7d41ec80155b753e3a8f923d",
+    "fd4a1a184443034c56b9349c673df7612a8626d6651c378c779a05a676bcbfc7",
+    "fcc317711e60456fdea76bc15ef64adee7a126739de5891b378c73a92847b1f6",
+    "c0340e1f21ef28e1ce5b34e4bf226ddfea24371366f8471ce93e8c406f847f83",
+    "85cd425e30ea06fd65612dc7af9ca19c9cb86eac8144cc24562ec648d9c14b40"
+   ],
+   "ms": 6.144999999378342,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "How do I verify my DNS records now that I have transferred my domain to Wix?",
+   "gold": [
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed"
+   ],
+   "top5": [
+    "b114ada5c4b3dc235f5ef0d3ee425107fa316aaaf5ffd886575a306f9677e523",
+    "f21e23a1cd13dc02dfde5a722330f7ba5fa088d6b5c5b57dd170df58f53e7ec3",
+    "f5c9f44a576976e96ae75ac06e549213af0178daa4bdfd6c89e1bd4fce5fbc95",
+    "b73220ccbd2aa251e472d936fd12bc28f48a727fd7db32ad56fd73344bb507ec",
+    "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1"
+   ],
+   "ms": 6.514400003652554,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "is there no way to get a domain name and set up a simple website for free",
+   "gold": [
+    "99e60cdf0ec57f1ca1cc201794adebf9679f9f3e596d89a7794c4b1f0dcf5f85"
+   ],
+   "top5": [
+    "7c2286ba8ee512b56aede8d8296387177331a899a61c2c0470cfe2a4dcca4896",
+    "99e60cdf0ec57f1ca1cc201794adebf9679f9f3e596d89a7794c4b1f0dcf5f85",
+    "06d40d1599135199075f6e2ebe45f56b653b95ca322f100df77fe06bc1a1cc0e",
+    "ee2c7c9ee858cd8d9087258b9bec189ec384963f2899199cce6bc417f61a4112",
+    "4ed3a4edb26ebfe461fc0e1672cf79e73f4258d10ad6ed283c6decbdf57e445c"
+   ],
+   "ms": 6.97730000683805,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I am unable to manually add a site member to a private group on the Wix dashboard without sending an invitation. I tried making the group public temporarily and adding the member, but it did not work.",
+   "gold": [
+    "63792e00e3ab8e527ebc7a7233aaec2b6ae2ff8742547764db7b572403763dff"
+   ],
+   "top5": [
+    "63792e00e3ab8e527ebc7a7233aaec2b6ae2ff8742547764db7b572403763dff",
+    "e69d13ea5e1112b0cf5230d91852157834cfd47bca8913436c5b3ea7fc2b5613",
+    "0bd55a6a525618b58e660277ee8d3ac40cd7c46d7d41ec80155b753e3a8f923d",
+    "beb3bed3004b3034b03d113ab6170e7c87aefa66f8464eb3729223f348ced2cd",
+    "855d0fd2b7c667913bd4a766d43124b59eb4521f9d7cce5cbfe35456d43f6d18"
+   ],
+   "ms": 6.676000004517846,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to update my account payment information",
+   "gold": [
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "top5": [
+    "05faa31b57e5221a3f3a1483fa5f146a56cf8546024841cfeae5d7c48c821793",
+    "4061f5f31bef8b51a9529a1e003ea22e7e98422e7ada6c2d85823000c68262fa",
+    "33c1701d797e829d2d850b1951a338a49554ba5d5a2cd18ec0979c9abf725a28",
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc",
+    "da9ef09dcb1661001f4ea68689326f018d1b5bae0e93ddfe86671950cb1bb684"
+   ],
+   "ms": 6.216599998879246,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Can guests post or upload content on a Wix site without being members?",
+   "gold": [
+    "b06d44237139bd878d9e8958dee2369cb0b0ea9f98ac0d6eaa40cba38a92088a"
+   ],
+   "top5": [
+    "b06d44237139bd878d9e8958dee2369cb0b0ea9f98ac0d6eaa40cba38a92088a",
+    "9ae4c5d1717e01150175d3ef1e5a89b9d84e9311b91ed2bc7a22566e58b2552b",
+    "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab",
+    "9f74374c99faa46d2e4c3f9814ff03ae93111d52aa5a759c8fa31657f089c0d9",
+    "4b4b0d83fb5c036080db54c80d27c0c86e879e2a4a995846cef8eb21ca3b9898"
+   ],
+   "ms": 7.280500001797918,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "how to direct a Wix domain back to a Wix site from Squarespace",
+   "gold": [
+    "501e36854daad9734507fe4018e52a61843b992b523e7725f8f0024117d856d0"
+   ],
+   "top5": [
+    "2ee926020dc1d5bdb04722f7ede630b71163cb3b3785ecd9c13cad43dc866491",
+    "22d8ee51087f427010529f0754e2d1516def3ec7a1b7eb14d6e25100dc541386",
+    "67a1ead59779fb94271c1d295e7fd159b79c78fe8baa8c628dc980c12818567c",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "d0e6d5da32a73f520316172effaeaf0ae8bceebce585922691a9c82cb2a909dd"
+   ],
+   "ms": 6.437000003643334,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "how to reconnect a domain without affecting email after accidentally changing the CNAME record",
+   "gold": [
+    "501e36854daad9734507fe4018e52a61843b992b523e7725f8f0024117d856d0"
+   ],
+   "top5": [
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3",
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed",
+    "cae2d0c6c20e1e537e260d1be6fcd52ee5d2bad7ed7d52cda6f7d333c5f4df71",
+    "8168f8d1f6f706668156c9b10c6a2275a290ffce3f383577cc17b3ce67318258"
+   ],
+   "ms": 6.672499999694992,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how long will it take to approve my number after I resubmit my registration",
+   "gold": [
+    "2051f5ae38a64fba6031c1de9330ede2dde1a3edffa1f4cde7d5adcc3ebe8861"
+   ],
+   "top5": [
+    "61c8975753ed365a488912f05c8eec0ce133023e00f0b6422af05d816251ea66",
+    "09c3b5afb5ba6e6b2c03cb9d5bc6f3a743c5f64d4790de545d6bf8da1b393fc8",
+    "1d2dea510b45f8ac9b44a86367822aff69152f717bf8feb3ba847ec10f9faaa9",
+    "f2900b397d0dd60a64d710bd9131ed0c83a686e122e4700a05a09b60194857e3",
+    "d3ce6059e6d433636e0cc2470ca43afe81d42f829e00924eea2c6300832fdd8f"
+   ],
+   "ms": 6.46499999857042,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.0,
+   "ndcg@10": 0.0,
+   "first_gold_rank": null
+  },
+  {
+   "question": "how to update my last name in Wix bills and domain contact information",
+   "gold": [
+    "ffaaf313a97814dd8efb425857a3f05bfa5a7dd5a7ec6ae5eccb9d6bb32d79ea"
+   ],
+   "top5": [
+    "b73220ccbd2aa251e472d936fd12bc28f48a727fd7db32ad56fd73344bb507ec",
+    "ef97bd0e414a276af9085cadd5e2615d805587893ea139080d2c3b3427b46611",
+    "ff0e9d1ac18cde21414e9c0dea38bf3e5fd0373d4a577b76ca1552aaf6e16413",
+    "ffaaf313a97814dd8efb425857a3f05bfa5a7dd5a7ec6ae5eccb9d6bb32d79ea",
+    "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1"
+   ],
+   "ms": 7.002400001510978,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "how to apply an upgraded plan to the correct domain",
+   "gold": [
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d",
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8"
+   ],
+   "top5": [
+    "aedc1815538fd5371700cdccefa21a3a6234393e5acb43a3fc106d3ee2800306",
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d",
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20"
+   ],
+   "ms": 6.653399999777321,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.3065735963827292,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "can I get a refund on the domain",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 5.986899996059947,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need help getting an extension on my payment date for my Wix premium subscription",
+   "gold": [
+    "e4ca27f7596f17c593c3b87e29d09b1bd68b614c03ea7d9b06c63394adb1d0c6"
+   ],
+   "top5": [
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "e4ca27f7596f17c593c3b87e29d09b1bd68b614c03ea7d9b06c63394adb1d0c6",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "b81efad5dec59718aeb261b0e2da3173a3228aac8fafaf7a79efe70cc0b13062",
+    "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b"
+   ],
+   "ms": 7.045300000754651,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "where can I find the directory of Wix partners by country location language",
+   "gold": [
+    "c260289b0947792bce0e1eac376a70ecf0d3482c1cde01fa22d8f44e6f7c0ee0"
+   ],
+   "top5": [
+    "70aa333f30f8fc81365728e46b14e23f384dc8907d89a1f2cc1684d70a808d7e",
+    "59249c7be7e14b869ec94206f8f3eaa2679e799005e3ae7c68f6b96d4b6b2ac8",
+    "86815152b497832af902651be326d7e4464358fd79a8fa359ced0bb748a650fc",
+    "998656662b2418f8c3c1671d1692ef6ab50d54bee12bbbb8c532eb564e26f3cf",
+    "3f75ca9551291253874d5b648c04867da0b05b25f47c5080cb89615a4263c81b"
+   ],
+   "ms": 6.523399999423418,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.015151515151515152,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 66.0
+  },
+  {
+   "question": "If I cancel my subscription will I get a refund, like Wordpress does?",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "a5412e70f09fa591abef338c83fd97a6093e4cffc08a7517708b0e01a2ca91c0",
+    "1c968ce7b7afa3aeae44f9557564b6b27f0b4cd726365356369b75b2639266e7",
+    "72ef835a970c2dd1dce89f00eff8051c31236791d491e52ddb70930a41938eb7",
+    "f2900b397d0dd60a64d710bd9131ed0c83a686e122e4700a05a09b60194857e3"
+   ],
+   "ms": 6.687099994451273,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "how can I downgrade my email plan and pay for one email instead of two",
+   "gold": [
+    "bef3f28eee94edd10f02f6fec491e4fe6795234a49ba975db9870dd0ac8b942a",
+    "5af9f8d065ffc9499873f23f912e41b1e3adcbb03ad072cc7f7f1ee4eb011b76"
+   ],
+   "top5": [
+    "bef3f28eee94edd10f02f6fec491e4fe6795234a49ba975db9870dd0ac8b942a",
+    "0e9fddfa5eeb461316946b336f6abf2c85534df70b64dc76d9e4f47b163c66fb",
+    "9c8755f9e63f3e09d010356fe7dd860347c6e4677c116a2daaecb839586becb5",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+    "964f4190b53b1be8c7430bd644c09828f1d3388a565971c233bcba06e041bb2c"
+   ],
+   "ms": 8.118999998259824,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can I get a refund for a domain purchased through Wix?",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 6.27379999787081,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like to do a refund on the website",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "6dd47d082e8c9bedab098989974378d35a725ebcb7956022ac0f7098db0b8af0",
+    "d16a5f0ff415c50b7bb49fbbc5ab56741cbe68638a0c18727b8a08e4ae65a843",
+    "8c15bae2a13933c475930374dba8b633f777a69f37fe7588c6da1fa6ee45bc5d",
+    "77903f83e4fa1db1440e035ec41d6f2b82da8b2916d26f9788bbfed77beaa228",
+    "5b78689255d084bd26ac4f7589600e8560fc1ed11e13b33a3982404be879a777"
+   ],
+   "ms": 6.346199996187352,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.007936507936507936,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 126.0
+  },
+  {
+   "question": "do you provide SEO services to websites not hosted on Wix",
+   "gold": [
+    "19c646352aff99a496a337e57ec2609112a136102d1246d92cfd823b6c0ef460"
+   ],
+   "top5": [
+    "a138c220cb83fd01c8dca4487bd03b2cfdbe552416f0565cbf9440dcdbeb25d9",
+    "2aafb440281975f6bfd5db9cbd330351606924c2f917cd0f331426a9149bd4bb",
+    "58a8c12fee654106b4b102a102fc1849dd84c65307d7fd5631b11e425533d6ed",
+    "a5a8f112165e20267565244613ce0c2e437bbab784eaee1e82a8884cd8c887eb",
+    "79c8a92c5e7d93102abbfd050cfaba3d2c1923adebed7651aa7a8a74a14e86d4"
+   ],
+   "ms": 6.3049000018509105,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07142857142857142,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 14.0
+  },
+  {
+   "question": "how do i transfer ownership of a website in wix",
+   "gold": [
+    "f1ea7e9d3ffa1285fcad6b15128b3a8fe222452d5c7f2f4fa140fe81fcca9cc0",
+    "2bc6896a0b1b74ba70ee4d71b01d4104f55f81c93fb5e3573066af86c00b38af"
+   ],
+   "top5": [
+    "6ea458ef4396fb012c8ef49040045ea52c5eff4d0ba9d34af79900de3d79f71c",
+    "126775a7d6e8a3397e0069753d3aa85f8fded406cb9ed36f7e9507d3a515cdfb",
+    "8c4d8178a94918f25335cb215426d1f02bff4eb1ac792d2b2fc48a773051e1f3",
+    "7e965b1f1ac71d00afd9b726392c81db1ca4296bc9015516399908f55ffee3cf",
+    "abea05f9d64aa8b895119494a711bac76657c5f43008f0cde40f139de1575678"
+   ],
+   "ms": 5.483000000822358,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.39780880120575696,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "how can I get my domain refunded",
+   "gold": [
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51"
+   ],
+   "top5": [
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "e8394263b014ae79d9b806dfd877424b9ccbf498f0771fabff9725880b9ab86a",
+    "731485d3298993f0d568996beb061fcd55926c403e5ec3f0697562cc34c14dc7",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 6.098799996834714,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  }
+ ]
+}

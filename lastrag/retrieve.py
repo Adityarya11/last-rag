@@ -32,6 +32,11 @@ class RetrieverConfig:
     contextual: bool = False  # for the LLM based context
     title: bool = True  # False: leave the title out of the embedded / BM25 text
 
+    def __post_init__(self) -> None:
+        # search() always reranks dense candidates, so any other method name would lie
+        if self.reranker != "off" and self.method != "dense":
+            raise ValueError(f"reranker needs method 'dense', got {self.method!r}")
+
     @property
     def name(self) -> str:
         name = f"{self.method}|{self.chunker}|{self.source}"

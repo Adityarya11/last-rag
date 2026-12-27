@@ -1,13 +1,14 @@
 [project]
 name = "last-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "A measured RAG system on WixQA: every component is a toggle, measured for quality, latency and cost."
 readme = "README.md"
 requires-python = ">=3.11.9"
 dependencies = [
     "anthropic>=1.14.0",
     "datasets>=5.1.0",
     "fastapi>=0.143.2",
+    "google-genai>=3.12.0",
     "httpx>=0.28.1",
     "jinja2>=3.1.6",
     "lancedb>=0.40.0",
@@ -16,16 +17,20 @@ dependencies = [
     "pillow>=12.3.0",
     "pyarrow>=26.0.0",
     "pydantic-settings>=2.16.0",
-    "pytest>=9.1.1",
     "python-dotenv>=1.2.4",
     "python-multipart>=0.0.32",
-    "ruff>=0.17.0",
     "sentence-transformers>=6.1",
     "torch>=2.14",
     "torchvision>=0.29.1",
     "tqdm>=4.70.1",
     "transformers>=5.19",
     "uvicorn[standard]>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.0",
 ]
 
 [tool.uv.sources]

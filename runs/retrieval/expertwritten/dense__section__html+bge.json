@@ -1,0 +1,5129 @@
+{
+ "config": {
+  "method": "dense",
+  "chunker": "section",
+  "source": "html",
+  "reranker": "bge"
+ },
+ "config_name": "dense|section|html+bge",
+ "qa_set": "expertwritten",
+ "n_queries": 200,
+ "git": "73e0b5f-dirty",
+ "created": "2026-10-15T20:31:53+00:00",
+ "metrics": {
+  "recall_any@1": {
+   "mean": 0.435,
+   "lo": 0.365,
+   "hi": 0.505
+  },
+  "recall_any@5": {
+   "mean": 0.84,
+   "lo": 0.785,
+   "hi": 0.89
+  },
+  "recall_any@10": {
+   "mean": 0.92,
+   "lo": 0.88,
+   "hi": 0.955
+  },
+  "recall_any@20": {
+   "mean": 0.95,
+   "lo": 0.92,
+   "hi": 0.98
+  },
+  "recall_all@1": {
+   "mean": 0.325,
+   "lo": 0.26,
+   "hi": 0.39
+  },
+  "recall_all@5": {
+   "mean": 0.69,
+   "lo": 0.625,
+   "hi": 0.755
+  },
+  "recall_all@10": {
+   "mean": 0.815,
+   "lo": 0.76,
+   "hi": 0.865
+  },
+  "recall_all@20": {
+   "mean": 0.855,
+   "lo": 0.805,
+   "hi": 0.9
+  },
+  "mrr": {
+   "mean": 0.6090680876192213,
+   "lo": 0.5576066191694083,
+   "hi": 0.6599046885887034
+  },
+  "ndcg@10": {
+   "mean": 0.6492388289570418,
+   "lo": 0.603880362124781,
+   "hi": 0.6932618356439162
+  }
+ },
+ "latency_ms": {
+  "p50": 814.6578500018222,
+  "p95": 922.7930999986711
+ },
+ "queries": [
+  {
+   "question": "Can I start accepting payments on my site while my Wix Payments account is still under verification?",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "ef612b4ff20a495c8bb67e39dc901280883009787741c67ce5f2aa8a878411db"
+   ],
+   "ms": 841.5189999941504,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?",
+   "gold": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43"
+   ],
+   "top5": [
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164",
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "e963147d4ac6765262c56742201c2b11d96b049911518ebac8d0848557c0e32a",
+    "c2a394bae152f6f8a493a0f5b7e1466b2fe18601f47ce400ec8aee568cfe78b8"
+   ],
+   "ms": 887.8467000031378,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I'm want to know how much it would cost to upgrade my email plan.",
+   "gold": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8"
+   ],
+   "top5": [
+    "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4",
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8",
+    "339e0b12b5818c0093adc2045a6c8f4edd2c781cd5b84089504402c687c488df",
+    "e7a4a0d9f1cbd76a257ffb4226fbd5aeab995dbdfac1d619f7e9d10fd432c244",
+    "352943a1ba104aa2e2985607b96f3aa09a7eb187c4a7b07b7325025c23a4aab8"
+   ],
+   "ms": 908.5810999968089,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+   "gold": [
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+    "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9"
+   ],
+   "top5": [
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "7a28d8c3c45f09b422f5cf12323f337b14bbb85a47cd2f83790dea1f25ca65a6",
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+    "5bd2cb738f2f50c0432e20fdc105925525cb42f9ee3bd2b3120d3dc2a688397d",
+    "2194a593a8a38553940e6162690d7e881593b2c8fbe1f79ff76927a10fa57592"
+   ],
+   "ms": 780.0607999961358,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.3065735963827292,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "How can I add discounts to my service prices when customers pay for a plan?",
+   "gold": [
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418"
+   ],
+   "top5": [
+    "035bddf2bf898717c20a4b12660e6f8d67999efdd03bf5a4d9941ed3ce4d0cc7",
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418",
+    "b0aee6bc345dbc77655c197e9f76ff71376890fce5993df413dbb60e9942df77",
+    "2540da808196487f32dc0b404e22230fa3fcda15d762e66e7135d80a7595f9bd",
+    "d674ff116deff024369324a1faf19659a32b5a91462ca9a55118fe0751ade096"
+   ],
+   "ms": 797.835599994869,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.",
+   "gold": [
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb",
+    "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab",
+    "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8"
+   ],
+   "top5": [
+    "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab",
+    "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809",
+    "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8",
+    "530ade1e17ca60b90db9ce80a5fc002026932dcc5927fecaa7e937e705a34ab5",
+    "3a31fc0e32c49491b67a540c59f6c2c54bbca2589138b884ea07c26eb6bfefc7"
+   ],
+   "ms": 787.7548999967985,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8710785440003369,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?",
+   "gold": [
+    "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28"
+   ],
+   "top5": [
+    "741830b917b47d07623d3a3c82cfbd25e07c069f1f6fa32e1b1f67c2f29c145c",
+    "86d5e16fd47fac9d1c6025f1689de24302490f1bcb9da5901ec107a80472f36c",
+    "99d35ee73f15bf91e17551ee31a48a2ea55c7cc903cd53a0de5dc0684d074de8",
+    "6d20905decac6bda1f6cccae27feea0f0eabb33762206d846bb714079e3ce601",
+    "ae98415b4f34a32ad0fbea56b28ca9190fa0f5fd599f444517eb0134d5f4870f"
+   ],
+   "ms": 715.5991999970865,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?",
+   "gold": [
+    "65806b123ff355cef16c8abe4301f1df982e2c3bddcd33b81ed446b92a79e336",
+    "db6a6c4be5c11fae531b4fdd546601bab6d4a26b669a8a7ea6063c62a045e9d4"
+   ],
+   "top5": [
+    "65806b123ff355cef16c8abe4301f1df982e2c3bddcd33b81ed446b92a79e336",
+    "a02b17764fef898d3f2024cecf1c85da0819e0c5caa18795fa1a1f450048c9fb",
+    "fae51272469b91d2699bbbc54358c896a6537e6bc71615a5d2cf0bf1e156787d",
+    "db6a6c4be5c11fae531b4fdd546601bab6d4a26b669a8a7ea6063c62a045e9d4",
+    "a16d56d04948be96c51b2ae4aa674760fe97ca92f1d560d659091e0968047e6f"
+   ],
+   "ms": 918.9188000018476,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8772153153380493,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.",
+   "gold": [
+    "39158650c97235d1f9b98a71be41c5222ddb3ee3e497cfb1d10ef3bd0bc166cf",
+    "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f"
+   ],
+   "top5": [
+    "39158650c97235d1f9b98a71be41c5222ddb3ee3e497cfb1d10ef3bd0bc166cf",
+    "fdcc9e7b5f280f8daa7e1d33aac96e26456a67f687f2dcc96ff7e910a55107f7",
+    "b5ec6ccc2fb39212da498afc1d4d53aad4296466dd1de6329859a047910ae32b",
+    "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f",
+    "6c1dcfb9c268f39f2da08ed24ecc53164138a23716be6b7a720eb3989b82c566"
+   ],
+   "ms": 841.8953000000329,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8772153153380493,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I couldn\u2019t link PayPal to my site because the option to connect to PayPal was not available. I confirmed that I have a PayPal Business account and adjusted my business location in the Wix dashboard.",
+   "gold": [
+    "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af"
+   ],
+   "top5": [
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+    "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+    "a831770448965a4709a39bdbfaded6c342d9ed3b1efa521e3311b08892a8571c",
+    "f2d06963d1ac5ca08b6b540419981de028625fed1e338885445df5246a07444f",
+    "4b50f28b372d8fcc97595398fd6eebf2ae55a91ec9834183a60639e6fb10c484"
+   ],
+   "ms": 946.967299998505,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?",
+   "gold": [
+    "bec5870553814db329b6b83e73d059f0a42c2454b5bd4c4989b3b7110e29589c"
+   ],
+   "top5": [
+    "bec5870553814db329b6b83e73d059f0a42c2454b5bd4c4989b3b7110e29589c",
+    "0d4eac4648beb7429f61d8b637ad16cfbbf512edd9c03370c1653fac35866fd8",
+    "3ba6727d4fdd72d2f2b8b5cd7083890402c16e134803d54658d9b85b957d0837",
+    "2b33f462fbfa9f97c166f7ef83dc26336bf549881bc789bbb6d4a8f38c5c485b",
+    "0da8b97954c5fd727f865ac8d7816e7a79ab1413e924ba1806a690457bfb127c"
+   ],
+   "ms": 766.5825000003679,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I have created pages in the Wix editor, but they are not showing up on the live site even though I have hit publish. I have made sure the pages are not hidden and they are published, but they are still not showing up on the live site.",
+   "gold": [
+    "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044",
+    "dd6385654e2bc9cc5fcaf350bc944449291fa2377a61e06052035a2f0605c5b5"
+   ],
+   "top5": [
+    "dd6385654e2bc9cc5fcaf350bc944449291fa2377a61e06052035a2f0605c5b5",
+    "ec3f3a282b0049ec542625ff87d8c88de1c6a0e679519041710329ba84f0c865",
+    "d7113791e44cd37735438840a7ffa14c24a38e862b214af542841a649b658fbc",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "c9013f286a185f6da8c03cb0e930db9399d659f5aeaac2f29b8b2faacb29905d"
+   ],
+   "ms": 836.3757000042824,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I have not received my payment in my bank account yet.",
+   "gold": [
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb"
+   ],
+   "top5": [
+    "016169a98d1575f711476487eb5984555e1158d2e6b88b4ea8883e389a3b78c0",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018"
+   ],
+   "ms": 889.0788999997312,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5437713091520254,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I need assistance with creating custom hours for a staff member in the work schedule.",
+   "gold": [
+    "2de6c16958d89aee79f3d5e8f44686b80d74cfccf56b02bd14fecf96663e3c06"
+   ],
+   "top5": [
+    "7da481b1ad349cd68739926281cf3cb8836908622f0c63c6fcc02a06650eb8d9",
+    "2de6c16958d89aee79f3d5e8f44686b80d74cfccf56b02bd14fecf96663e3c06",
+    "4cc588bc0d7ca1ee382b1aa4c7b2b51653960aa0a3b9c5cd3e76b0738ca916ad",
+    "0dacd9500177ff5b94bbfa91a503f066864b153a75d905f087b842cfd806004b",
+    "eb89aff474f99df5060003e2ed1fac7d5e1d45b13f8fdd1cba21f01c395810b5"
+   ],
+   "ms": 950.7900000025984,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Can you help me understand how to enable guest checkout for my pricing plans on Wix?",
+   "gold": [
+    "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab",
+    "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd"
+   ],
+   "top5": [
+    "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab",
+    "16ea617b047469e1b60c55a4ce6efdf424789583272ab6b6bcbaca019ef14e7d",
+    "d674ff116deff024369324a1faf19659a32b5a91462ca9a55118fe0751ade096",
+    "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd",
+    "d3f9d3a71b910f9c6af4bb4a03b5e851d49d0e91e480a584b6d3921025c3c767"
+   ],
+   "ms": 878.9163999972516,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8772153153380493,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help managing the categories my booking services are in on my Wix website.",
+   "gold": [
+    "9b71e0c1c1101d626c050e2209b382430c36eb91644c25dc9016802164ea769f",
+    "0edfb79224593e47a232c58687f04d0534cabe82e36a6af890f92830860b5b72"
+   ],
+   "top5": [
+    "9b71e0c1c1101d626c050e2209b382430c36eb91644c25dc9016802164ea769f",
+    "7d0da53c57e9fdef4a2e84fdbc3131664c9d589ccd3ba35b7204832ff649fe8e",
+    "52529928c284e230f19a3ce7a4886b1ec209af110cf0332e17ecf5f7a0706cc7",
+    "d78db5eddb580075d43450e6f58a15700a964dfde2cb49c4b7f2232959c08f45",
+    "ed2ab0f505920db46cd8d6c4466f0aedfd2e8a798a41a7d90dee0ca688a5c562"
+   ],
+   "ms": 835.6870999996318,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How do I block off time slots in a staff schedule for a single staff member.",
+   "gold": [
+    "81815895cb357ab2acbf1da52c91beff481c88fe49d416c853b3fb88a4ae92ea"
+   ],
+   "top5": [
+    "81815895cb357ab2acbf1da52c91beff481c88fe49d416c853b3fb88a4ae92ea",
+    "9d8cf3feb31a9db90515b0d05cc1ac69e95d5c60c4c88962167d8e0f567c89c2",
+    "1481f2a9a43b6c969a4d394c2f55aeeac51445a8fbdbb1f33c0c29e7cff19803",
+    "2de6c16958d89aee79f3d5e8f44686b80d74cfccf56b02bd14fecf96663e3c06",
+    "7da481b1ad349cd68739926281cf3cb8836908622f0c63c6fcc02a06650eb8d9"
+   ],
+   "ms": 920.4383000032976,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I delete items from a CMS collection?",
+   "gold": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb"
+   ],
+   "top5": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb",
+    "832c8efcaab6c129db5592ee1e3c06fb03b557c00b0fc3013bd69170b643b12c",
+    "a5d68907355dec75c4a0719073499a65105adda8f709e073f4ed86267df6b6bd",
+    "c2767df20a9cf21855f1214f0e60e7441ab27349a032b1d2d2e2ae38cc9d6d1b",
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb"
+   ],
+   "ms": 875.6861999936518,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.",
+   "gold": [
+    "8c2e56296ddb7b441238ff06cfa9b38204aca9e27371386689b1fa4643cdfbff"
+   ],
+   "top5": [
+    "274d6e98ad9fb6507f3b060889c3bfb9b970ce889712802ff5253321c473b320",
+    "0ff92840c6296b8f06bb70ca2286a70b3bcc9a2798717687a9b122a891372376",
+    "63388a175fcaf170d516f491d846b5454e9b8a0bc7de115a74f1b26b2e738ce6",
+    "8d49b4105ca40d2d98a70262552f00cbf2a217178b38cc1b786262b57cc18555",
+    "cc86dd4b7fde92d9cfbede87588e40e0571c6c61b1a862389e0a24a46c7bcc2f"
+   ],
+   "ms": 967.0839000027627,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1,
+   "ndcg@10": 0.2890648263178879,
+   "first_gold_rank": 10.0
+  },
+  {
+   "question": "I need to add funds to my Wix Payments account in order to issue a refund. Can you guide me on how to do this?",
+   "gold": [
+    "c8a54de5b540e9832be6e6468b5e498d532df9ea6af16ae83fcdcd15647e4c73"
+   ],
+   "top5": [
+    "c8a54de5b540e9832be6e6468b5e498d532df9ea6af16ae83fcdcd15647e4c73",
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04",
+    "92c6eaf176bb945ee4252566fb56e0dfb2bdf2e0235abbaf65ea41530f94b7d8",
+    "d82c6459020fb4f6fac4f66ef45841b68a6ece4dd1d5a02596672daadd2fc240",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9"
+   ],
+   "ms": 854.2402000020957,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to change my domain name to something that doesnt include \"DBT\" for legal reasons.",
+   "gold": [
+    "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd"
+   ],
+   "top5": [
+    "820831bc9ac5026e655fb2d35c6626d60258c8249c01f51f3b3b5ee655e215d9",
+    "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd",
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8",
+    "b25c6efb27a0b9feae21fe8ebef3a7e76676fbe3dc0f619f1f85999f7415eb59",
+    "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a"
+   ],
+   "ms": 796.3537000032375,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How long will it take for my products to show up in a Wix Google Ads campaign?",
+   "gold": [
+    "0a229edfd466b96f849627494fb95e837c7c603cb7fdc5faeadef815a4d24804",
+    "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8"
+   ],
+   "top5": [
+    "4b17e8945d5d21b60e77e2cbf37755cc749a79dafd5e1469cbf3971d80cef5c3",
+    "0a229edfd466b96f849627494fb95e837c7c603cb7fdc5faeadef815a4d24804",
+    "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8",
+    "0e53b10cffbd6fc898458bcd5a45b17035fc8a6a1d5f47d3eed3a3045c2d0a11",
+    "ba15759258ad68550c01c7a4e766c6d64f5d2efa25b43dd850b9c71848c2bcfe"
+   ],
+   "ms": 884.3286999981501,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6934264036172708,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need to know how to change the order of my products.",
+   "gold": [
+    "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809"
+   ],
+   "top5": [
+    "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809",
+    "3a31fc0e32c49491b67a540c59f6c2c54bbca2589138b884ea07c26eb6bfefc7",
+    "9b7d3d3344a0d1eaa58bb7b283f1f6a1bd35cf50d122b085fdb469acd9db9b44",
+    "0c47c352de65ee6256ab79aa11ec3ad030e7c01a010054b8e96f178d86bd2a92",
+    "f02bd108c91c6fe456f4fbe613888d5436ee83963f076dc3739590345203c76f"
+   ],
+   "ms": 829.414200001338,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to know if more information is required for Wix payment verification status for my individual account.",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "5968b19fa7b995ef64c9412c8f4579b7480995a1f78571f104a206a6a6b072da",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "ms": 951.8003999983193,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to know if more information is required for Wix payment verification status for my business account.",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "cc96f67f189abb885dd6b2f57c6f8d1aa2e7d65115189816e2e1870d2e5bb67c"
+   ],
+   "ms": 949.0703000046778,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to renew my Premium Business plan after missing the renewal notice. I couldnt find the subscription under my account, but I want to proceed with purchasing a new Premium plan for my site.",
+   "gold": [
+    "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098"
+   ],
+   "top5": [
+    "3991395257e1c296442b754e2518baf651f0bf5bf800f5ea511d20b8134526f4",
+    "f995b4841c7848460bcd56134d0ce98406a20104364229e89b6b8a12190e0a6e",
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "b3f3800fbc1cb116b447ce6860a7f7fc834e18ae4f1184094f94412b872a7df7"
+   ],
+   "ms": 873.6292999965372,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "How can I restore some deleted products?",
+   "gold": [
+    "f353775648c196649a0cf3bf26ddea340192587efe7c0813b798325f1c412d9f"
+   ],
+   "top5": [
+    "f353775648c196649a0cf3bf26ddea340192587efe7c0813b798325f1c412d9f",
+    "0c47c352de65ee6256ab79aa11ec3ad030e7c01a010054b8e96f178d86bd2a92",
+    "1b11d44594adc7f148e1391a28aba35b72640f272526097ae8039dd808553ea1",
+    "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f",
+    "cd254913ef790eee118b00e98b407a61c614985f38f38755e3fb68c0c602ce2b"
+   ],
+   "ms": 719.5724999983213,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Hoe can I restore the selection of projects for my Wix collection?",
+   "gold": [
+    "13ae20110f373b7614a4594a0b47cd190eaecba13c74138551ee24f682b43f08",
+    "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f"
+   ],
+   "top5": [
+    "f8fd89bdc4873ce1a3123712392d9eb0b1e683c2dc6d30b13e8019627070c8bb",
+    "13ae20110f373b7614a4594a0b47cd190eaecba13c74138551ee24f682b43f08",
+    "b952bcfbb4406e34a6db30e41935ce8d105e2300a90a34f9dd12d869a6fde329",
+    "0605bd5c106742bd9ca62481a833c48eee4e5cc6b91b224078f2d5d289ad657f",
+    "8eec001dd7d045e7db14f1a777c4a1fb12b84cfe00ad32c01a451849f47aa4f3"
+   ],
+   "ms": 858.1835999939358,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.5912352048230277,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I set up an automation for a clients birthday to send an email offering a free class?",
+   "gold": [
+    "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8",
+    "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1",
+    "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6"
+   ],
+   "top5": [
+    "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8",
+    "a8f4e1f684d6917dd099098cf67e8c12a6e4f6ca4b00acf5ab5b852cf62174be",
+    "52029f47b6b6fa813202f9dcd6428528819b5e80ab91d3cd1cb941c552e6936b",
+    "0b612a39f15e80475a70a258ce458856413d4ab1b19b30ab2dd122a4e9c10e19",
+    "518a77fd0cf3993b622846073fe8cd60560532906b00a7c58f6e0bb3a8b454d3"
+   ],
+   "ms": 865.9712999942712,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6105456988825855,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to switch my business type from sole prop to LLC in order to use an EIN.",
+   "gold": [
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489"
+   ],
+   "top5": [
+    "d56cc797742e7d0f98c27dec5f1af036c473f5563e4ae7cc066db75c78d800ef",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "5968b19fa7b995ef64c9412c8f4579b7480995a1f78571f104a206a6a6b072da",
+    "b7a22176a4173e2a1edcb286710965d8c1c2afc70533d49c7607f210bc3d9c62",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25"
+   ],
+   "ms": 923.9554000014323,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.",
+   "gold": [
+    "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae"
+   ],
+   "top5": [
+    "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae",
+    "01b6a53dc20fd8962276dc713e5ef82421f7bc041b2009010cdb8bf5398203df",
+    "50ebe0e45c4c6d2eef8aa22e35d3b47a02d9798e4868cec0551ab2c1f52ba9a4",
+    "376b35b441c2b3716d1543444b6e78bd3b012852e7e45be6671c81cfadfb7e42",
+    "186ad4a2da9f1f30c95f049cd4c3ee935224c9fcdd3262010faf63b8308cc96e"
+   ],
+   "ms": 799.3012999941129,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to track the status of chargeback #1124381935-1.",
+   "gold": [
+    "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da"
+   ],
+   "top5": [
+    "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da",
+    "2d70240cb2732aac705b9a677ff29530c3ff5584e077eeffb2b58648dc50135b",
+    "dceb5110971b16ebbbccc6be46a00d135505767f883f398491f2cc52458fb4ac",
+    "90c0f1907b6db8b0278375d8fa2e9514dd2c8880552825ecc53cf96fd88a26a6",
+    "168d1be8402712fe7580fb6ef37a11d0fb3e1314aa68187c5d062ef78b8c9958"
+   ],
+   "ms": 866.6414000035729,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.",
+   "gold": [
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456"
+   ],
+   "top5": [
+    "9f632f35d15caa199ef304c73b15af2e0d7ba0e52603d745a69a49f7096ea853",
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456",
+    "66714ee12feb668a72b055d404e76a2346f18f31b180a7e29c23a185a4ddcdab",
+    "f36fb1f57ea0d1a33b4fdb1875c6ffc735c788e13ecc729415b6d8f03e7e2544",
+    "a64cacf41053234604e05d45255bae13d63974acbfe808ee003ee480107d14d8"
+   ],
+   "ms": 826.5339999998105,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I received a manual payment from the pay button and I am unable to see the payment history.",
+   "gold": [
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9"
+   ],
+   "top5": [
+    "168d1be8402712fe7580fb6ef37a11d0fb3e1314aa68187c5d062ef78b8c9958",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+    "116fadba066537f8bce3108c75d3be41913f93663ba366c1cbcc41e61578543a",
+    "1144ac7138d3f9663460facf7108ccff2446ab14fba846f8a1b5075599cb4c67",
+    "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b"
+   ],
+   "ms": 627.3084999993443,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I add a personalized name to my automated emails? I was advised to use dynamic values for this.",
+   "gold": [
+    "2b832f8ff9989b6dede601a3c6452990cb582aed046dabac16fbc38d73e65ffd"
+   ],
+   "top5": [
+    "0b612a39f15e80475a70a258ce458856413d4ab1b19b30ab2dd122a4e9c10e19",
+    "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a",
+    "bc82c3c0960250a3f5f5510bd660210fe38ab5a8111d4cb9ccdf8a3355b2ae17",
+    "2b832f8ff9989b6dede601a3c6452990cb582aed046dabac16fbc38d73e65ffd",
+    "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc"
+   ],
+   "ms": 822.1757999999681,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "How can I add delivery information to my product page?",
+   "gold": [
+    "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8"
+   ],
+   "top5": [
+    "6697378ef837d9e6f7eea3e6c13f0e62ba98767c7c8ad136723e7d52b0211c87",
+    "18a7f827ef7868dc877fd515b14bac931efa154be813e9fec225aafd33809379",
+    "fffa20adec9063647072cdd505008cf495aeb0016be6103799c13a5b68e88a09",
+    "6bd5e9744053bc655b25368e4b1627c9ec99a0c9e61d90e95843778989a84777",
+    "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336"
+   ],
+   "ms": 718.3040999952937,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "I want to change the currency for my course.",
+   "gold": [
+    "61ffa2b0a7c68212db74fe792ac05131ccc9a4b25309047f15b1d5f6f4bca55e"
+   ],
+   "top5": [
+    "db91a241dd3d3d15130dc81cf290747812961cc3ae49d4ee907c8740ed3a5675",
+    "65699c3123d049bc2a39b1eb2ecab94d9e3fc705c9afb270f6a67b3636a4d97e",
+    "61ffa2b0a7c68212db74fe792ac05131ccc9a4b25309047f15b1d5f6f4bca55e",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+    "b4e1be549a51f1e48ce755c6cc1e96723158f932dd393c010478347ae5dc77e9"
+   ],
+   "ms": 725.4113999952096,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I want to change the header background to black when scrolling in Wix Editor.",
+   "gold": [
+    "26300cd857c9f66141d42e808c89f5d48534efcfb0c3392eae63a5245df92e8e"
+   ],
+   "top5": [
+    "26300cd857c9f66141d42e808c89f5d48534efcfb0c3392eae63a5245df92e8e",
+    "357bcc68b224aa5b2509286cc511900f2ab174a2d50366ac5b214f4265f00550",
+    "cbaf6eee344de199ed04e9a48542aa58ed03b83bdf168b5d06492fda0538b383",
+    "a5bc5c2e9c8a6e8e6488d016f792e13d2b075ec5b291ea09c850b266ca62bb83",
+    "83dafaa7fb8598367f32ef2d9fb39c1aa49650ca2f64f1509f7823fc117b664a"
+   ],
+   "ms": 759.4717999963905,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to create a custom sign-up form that links to the members area on my site.",
+   "gold": [
+    "1609e162350e7c1bb21e17a9e6a3b5e78a34d4dd9ff087188115313cb2d53d86"
+   ],
+   "top5": [
+    "1609e162350e7c1bb21e17a9e6a3b5e78a34d4dd9ff087188115313cb2d53d86",
+    "fd4a1a184443034c56b9349c673df7612a8626d6651c378c779a05a676bcbfc7",
+    "a8e1cca62f28c128f1f1b609d54a597a86834935af5cc697f796147d3ec8df1e",
+    "9a28ec51ade7c171024b17dc6a996ed94e45d9bec7bbaa7c53b2babc74006262",
+    "6e858d81fc430adaf5f4fab45bad597e1503298103a5a7c39d641a1f0514e0ff"
+   ],
+   "ms": 934.1071000017109,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to customize a booking form.",
+   "gold": [
+    "76ae63aeb65260f8f2735b59718c74b58d2d364a65690e561675eb247b9eae7f",
+    "869c8a200a23aa567dbb783a8461a4f0857ee2ffeb38b296560268911e83b2cc"
+   ],
+   "top5": [
+    "10bc00890702f54d4b634234f6a1fc4109abf86f46c27de79ab1d362af1ab300",
+    "76ae63aeb65260f8f2735b59718c74b58d2d364a65690e561675eb247b9eae7f",
+    "869c8a200a23aa567dbb783a8461a4f0857ee2ffeb38b296560268911e83b2cc",
+    "31a546256ae9033bb7085467c1262f906d91560fa36b86681f3c101f0f9c09d4",
+    "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9"
+   ],
+   "ms": 789.7089999969467,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6934264036172708,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to delete other payment methods and keep Square as my only payment processor.",
+   "gold": [
+    "7ccd1a9278fc1868865563acc0217c1d235e1ce76037eafcde2c68cef64a8134"
+   ],
+   "top5": [
+    "f2d01108299cda19c3bd1d9239055438d91390974da52e87ab0aa839e19bb3ef",
+    "0fcfea86f2422e40c1d74495764817afcc22483f94db858512f2215794d8cb68",
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc",
+    "5a0debdfd275851889425b6ef3de3db8f03c69b27d4f9087c5933bb224c4482c",
+    "2bc0653bf1e6ad7785824e29027d8a3cde1e462a7e3c6517dc4b8d3145a22481"
+   ],
+   "ms": 723.4883999990416,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "I want to enable customers to personalize shirts on my website by adding their name. I need guidance on adding a custom text field to the product page for this purpose.",
+   "gold": [
+    "0b6d939e9e0d8599e895cad834a336ccec3f5e4c149645def2ea4d4d6091b356"
+   ],
+   "top5": [
+    "0b6d939e9e0d8599e895cad834a336ccec3f5e4c149645def2ea4d4d6091b356",
+    "5bd2cb738f2f50c0432e20fdc105925525cb42f9ee3bd2b3120d3dc2a688397d",
+    "711acfbc2b51b3556b63392e0c34e99298ac5c639cf85c63e1372ff065ecc001",
+    "cd7459dc47a1a155729db120553d95a87ea57213eff1563091dc1cf1fc534cd5",
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91"
+   ],
+   "ms": 796.4881000007153,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to know how to add a subscribe form to my site.",
+   "gold": [
+    "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3"
+   ],
+   "top5": [
+    "d46a9df4489f79b489434a779b535ff7e48460da1ca04b6812a74a7138032366",
+    "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3",
+    "773d4e9c66d6af39fe68ed82243eed869df6e7ac0e26cd09fb647b119ff53cf0",
+    "be611b520461922bdebc00899e69b47b1f58f403e987f9ca6ad55de78598b653",
+    "3834f22ffea1bcfbe81e0babcb3ad64bc29b0fb3cdc6417c8b66be2350b3ea3e"
+   ],
+   "ms": 762.8926000033971,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to know how to add or mark a certain item as low in stock in my Wix shoe store.",
+   "gold": [
+    "c71c2c71e9442d4007e45716aa6e8f4826f19a00e850c8b742bd10aa6090a1e5"
+   ],
+   "top5": [
+    "4b0d39b1b924f1de650a14c78cf0c9af5734db5c051da69f52b97497689ea0f6",
+    "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15",
+    "c71c2c71e9442d4007e45716aa6e8f4826f19a00e850c8b742bd10aa6090a1e5",
+    "e4112406490228be5b7062417312637bc81e039fa99766e32189f76653008813",
+    "dc681b8b2f26aab48068170ae2b5cd628509cdb172dcedd633dd4de83b5d95b5"
+   ],
+   "ms": 868.9205999980913,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I want to know how to do tests with orders in Wix Stores.",
+   "gold": [
+    "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744"
+   ],
+   "top5": [
+    "003efbd783d316797b64972d68a75e557b942ac0b4f21fee4b7242ac4b783331",
+    "eefa364831fdb01ae86ee46473e7ed3e349b9f9ee1a86702844b2d9d475ae921",
+    "9d61f9311b7b1355b19d957f22eb1a2cc7c3053536bf2c5e0927343580f17275",
+    "274d6e98ad9fb6507f3b060889c3bfb9b970ce889712802ff5253321c473b320",
+    "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744"
+   ],
+   "ms": 614.9471999960952,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "I want to know more about the \"Right Click Protect App\" to prevent visitors from copying my website content.",
+   "gold": [
+    "9127986712d7e0b33baf120a91ba5ea476a3b62e99269a561dd5e530db3df2b0"
+   ],
+   "top5": [
+    "32b11f1254391b3d9f790bc190ce04afa1ad34efdbcbe24571dbad88aa59d193",
+    "64a1f0618778134714eaac51dcd34eb4e998670c9a3dd9bc0f00cdd3afe72b91",
+    "9127986712d7e0b33baf120a91ba5ea476a3b62e99269a561dd5e530db3df2b0",
+    "7320cd647f0461809afbfe69c564816ba1700604e61c9fdbde7e729d0c96cafb",
+    "5d2c316fce54aadf798dc88ed8a9bc3eef65b1c9865b4e72547101e7fc129965"
+   ],
+   "ms": 749.87770000007,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I want to know where to find Marketing Integrations in my sites dashboard to connect tools like Google Tag Manager and Google Analytics.",
+   "gold": [
+    "3a7ba684b5e7faa2655c89d099e584de6ee63108a373400a59695da8167db572"
+   ],
+   "top5": [
+    "3a7ba684b5e7faa2655c89d099e584de6ee63108a373400a59695da8167db572",
+    "a11f4f2799400fd88319fbb24a8708402099d2767d2e342b84ea438030245d86",
+    "52bd00c3501b4e3f8ba0effd4ccdabb8f3538d2f6930a2aae9e32e184676df6e",
+    "404274a237be144bea379beef1abd5af71f09f8f82589182ff5e6f4b12e81b26",
+    "3a854daa2463c6798c33ff593c7e464a15aa590b341a036902e47478945bb775"
+   ],
+   "ms": 861.3212999989628,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.",
+   "gold": [
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04"
+   ],
+   "top5": [
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+    "c8a54de5b540e9832be6e6468b5e498d532df9ea6af16ae83fcdcd15647e4c73",
+    "a5412e70f09fa591abef338c83fd97a6093e4cffc08a7517708b0e01a2ca91c0",
+    "d82c6459020fb4f6fac4f66ef45841b68a6ece4dd1d5a02596672daadd2fc240"
+   ],
+   "ms": 872.5084000034258,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.",
+   "gold": [
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+    "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a"
+   ],
+   "top5": [
+    "ad82f0ce63c046ba5ffcfd561c98943b3555ba835f93788a8aa346608151385d",
+    "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+    "f1ea7e9d3ffa1285fcad6b15128b3a8fe222452d5c7f2f4fa140fe81fcca9cc0",
+    "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+    "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356"
+   ],
+   "ms": 893.1205000044429,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.2640681225725909,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "I want to take the home page of my copy site and make it the home page on my current site.",
+   "gold": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+   ],
+   "top5": [
+    "dba54aa283972cca34cd2252fe88cf5d741d4d6c98207aa4bbf6160b47e822f7",
+    "a223b8b0e540f2092dad20f684d23473ebfa03a86a60f505543dc9a262fab653",
+    "689192b42afe23d3b986d4da6cec1b0021eb230bdcc798c7e73f16a98f6be216",
+    "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8"
+   ],
+   "ms": 850.5866000050446,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "I want to transfer my domain to another host.",
+   "gold": [
+    "5097c7944bbd290a11bf9dbf7624d475139d109ed0b33bc0449f53e8583be1f3",
+    "caa8c4985acb151b210db3cf155fab9318119c9bf80eaef6ad5c1cd971e675ae"
+   ],
+   "top5": [
+    "afecdc4b81f81faee0c1356f6cd93a9baadb25b6e22f7afbdc521edf97a1e618",
+    "5097c7944bbd290a11bf9dbf7624d475139d109ed0b33bc0449f53e8583be1f3",
+    "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+    "7c2286ba8ee512b56aede8d8296387177331a899a61c2c0470cfe2a4dcca4896",
+    "3647760eaafa0bdfdcac5de6e25cbe8d84ac3e2115888a89feb0a958bea492ee"
+   ],
+   "ms": 732.6868000018294,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to unfreeze the header on my Wix site.",
+   "gold": [
+    "83dafaa7fb8598367f32ef2d9fb39c1aa49650ca2f64f1509f7823fc117b664a"
+   ],
+   "top5": [
+    "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e",
+    "d7113791e44cd37735438840a7ffa14c24a38e862b214af542841a649b658fbc",
+    "0d2f810dbb7d1b156844e2c28c3601d27b19a1261cdd0d407ad668e6ccd9b92f",
+    "cbaf6eee344de199ed04e9a48542aa58ed03b83bdf168b5d06492fda0538b383",
+    "41536da0a7fa854e5c168bff651626fe963b1e7b6f9bc1ae01382e3837a0a69e"
+   ],
+   "ms": 602.6278999997885,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "I want to update the picture that appears when I share my website link with someone using my editor.",
+   "gold": [
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456"
+   ],
+   "top5": [
+    "66714ee12feb668a72b055d404e76a2346f18f31b180a7e29c23a185a4ddcdab",
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456",
+    "9bed0dc85682286a409c9cfda741758506b5a82620445ae303f3296cbf473503",
+    "36f6a89154f892f39b9fcf9407c4e4a69c383ac14c0c76dea4d08446117dbeca",
+    "64b2f51338fbf9f033d7f710b01f186d4bab93867c127a8d933a1260b5dd9a33"
+   ],
+   "ms": 601.5194999999949,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to change my billing cycle from 2 years to monthly payments.",
+   "gold": [
+    "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0"
+   ],
+   "top5": [
+    "e4ca27f7596f17c593c3b87e29d09b1bd68b614c03ea7d9b06c63394adb1d0c6",
+    "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0",
+    "46ad3582bd5c91ba3eacb320ac0cff60b3dbfcae3fc618849f4048ef1cd04717",
+    "897d73c3084173d159d367aa61cce9023498b0442335cec40e899aa310bcd14d",
+    "5aed134dcf099cc0fe93f3a4c998dc5c31467cf0b210d98abe9375d6dc9c9490"
+   ],
+   "ms": 794.3455000058748,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to download the reports of my website visits from December 15 to January 15.",
+   "gold": [
+    "44ac80104f2840a040407f38c3c6ed70d6b93277419d8a5b16d34d60ed86423b"
+   ],
+   "top5": [
+    "c5068b5dbf18730c4ee86e2d41e0cf2e73da61c9a06cdc626c4b0d727c3f82d7",
+    "d29f0d42a13626a3711c36f4ef96ea241644df9e8cc6132320e1cf8fef479be8",
+    "0a7f058fad69b8be410fed4859f3be4b4fc5d55cf631e4f0f3409985f78d26bb",
+    "44ac80104f2840a040407f38c3c6ed70d6b93277419d8a5b16d34d60ed86423b",
+    "d1ccdc725973841d89ac0b636428219d40bfa93d756cd37c05e875d683f96bf4"
+   ],
+   "ms": 826.6433000026154,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "I would like to know how many options Wix offers per product.",
+   "gold": [
+    "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15"
+   ],
+   "top5": [
+    "0ff6a114780726b38635d0b046ea503dc4f2a11be06c805ab31e2e613fdbc8de",
+    "80f713366c2599da0c718797a8174799885289c8c050fccccb21442a90f0c03a",
+    "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15",
+    "0ca8b5fc871e54b4ef8c20c4351c9465ab89582b47df76e69edbd73b34234958",
+    "2d6c5e49d5051a7fb368a1e7cc7e9bbf295b8b36eb92d698aa30b5479b1df261"
+   ],
+   "ms": 736.8082000029972,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like to know how many sites I can have.",
+   "gold": [
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe"
+   ],
+   "top5": [
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe",
+    "68489e2021f5deec26d9a003700f05252f6bd2fe4cbbf4ca6b24b808eb01c1fc",
+    "2b74df85e3398b0b4c89b71fea3a7d2a4340c1be3b95211d20044620e6fe8d3d",
+    "9726c6d50aef91f1c989f4e960bb234e073c174a715be20cfac7da6848425856",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb"
+   ],
+   "ms": 748.4860000040499,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.",
+   "gold": [
+    "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336"
+   ],
+   "top5": [
+    "24855adcdbccf625ff56d2f28a796ba54e56a3b4b8258fd08c77cf03aff2ee6f",
+    "a442cb7836f76810d0dacde700d29de164eadd924c91904115ac42c784aa807e",
+    "88374b1a9db46ecf82e45829121d84d5dfc024a46a2600097de95b44b43d43ae",
+    "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336",
+    "2dc662f80a2af9aa209981a6aba1962f140573cba262184f4240b67a1d26772a"
+   ],
+   "ms": 799.5085000002291,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "I'd like to see what items my customers added to their cart, and how items were sold",
+   "gold": [
+    "3c497f685ef01dea8fc0e5b2e4f848ed5306b1ebe2c6b291477269a4266d6d98",
+    "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970"
+   ],
+   "top5": [
+    "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970",
+    "a0be84aa0ed242115a7864d391d5c04b84ad1d9b7e3b4c3747417e5397c9b208",
+    "d49593c1f9e9e5ac1b2d144f2be1b02650faa1ea621b510db827b19835d1065a",
+    "4c9dbac07f7897e15a34e3a3b60bb6c7805ec9a08ec21341df16f3af3e4b37ba",
+    "6f3c841d4efe8c1f6b5484c751892cc2b0968077eaf79ae147a0941ec20ab72e"
+   ],
+   "ms": 800.8125999986078,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I would like to know the cost of 1 business starter Google Workspace email.",
+   "gold": [
+    "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4"
+   ],
+   "top5": [
+    "831afaa79c4f934acebf8439e9e99db648d6d3189aeab7217de3bd790a4805ef",
+    "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4",
+    "3e773bad90815903e07d2e01a49bcf0b85ba693f977d41611362c58f506418e6",
+    "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+    "b7a58fd35146f64b5a2d795844c57b31d7f398118c8cafb13b9ff3f713ce3559"
+   ],
+   "ms": 817.7244999969844,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to unpublish my site.",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "top5": [
+    "c350e14137ca357dc47f846e48f30866ee068922505d017625a66c44ffaf900f",
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "6c922e656af3673a907e1b31c918d03b9344b8b98276be5572878ceaded15721",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274"
+   ],
+   "ms": 772.9676000017207,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to view my invoices.",
+   "gold": [
+    "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9",
+    "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f",
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf"
+   ],
+   "top5": [
+    "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9",
+    "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f",
+    "995e880942e021bf716fdcbb0a65c4a759e2cba74293033663e23a9f7da29959",
+    "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf",
+    "26f430a890330f28e45b56a877d2fee2be3fbe1165f32e27fc9a8dca06f44362"
+   ],
+   "ms": 720.535700005712,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.9674679834891693,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I'm attempting to redesign the product page of my Wix Store. I need guidance on customizing the layout, image display & button text.",
+   "gold": [
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551",
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91"
+   ],
+   "top5": [
+    "9505bb0014529f7fad4affc451ea3b6685798dfeb7e8cbe2f2d542f8e42e89c5",
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91",
+    "a5db22e4e55bdd3141efbb4d72e0a2969ddf5dab2cb5e777bd0fe8196b5f42df",
+    "ed030b47bf62a40570f557ee4960a042ad95eabfcf006133d6b6a32cd9696fa7",
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551"
+   ],
+   "ms": 853.7285999991582,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6240505200038379,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I customize my wishlist page?",
+   "gold": [
+    "13b7554664bd39da1825c1d396cefbb0afd2d9989c1a15659dd158b0a46b916c"
+   ],
+   "top5": [
+    "13b7554664bd39da1825c1d396cefbb0afd2d9989c1a15659dd158b0a46b916c",
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91",
+    "9505bb0014529f7fad4affc451ea3b6685798dfeb7e8cbe2f2d542f8e42e89c5",
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+    "3c2e1d622571cc7e0214c1e86ff27f23e964a2d01e65e2b5f8609bd3f36cd82e"
+   ],
+   "ms": 803.6744999990333,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I'm interested in customizing the layout of my products in a grid gallery",
+   "gold": [
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551"
+   ],
+   "top5": [
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551",
+    "a3467734252b07c555f4678d924eda2ce99f3038f27f0d374222209fa22828fe",
+    "bd10074323be425b000e0a414268b184960a4111feb06247993df69da9c3eba0",
+    "4a85600598b19bd973f1df7c773deb21ea257212509e4d42fee5eb3ddeeaefde",
+    "a5db22e4e55bdd3141efbb4d72e0a2969ddf5dab2cb5e777bd0fe8196b5f42df"
+   ],
+   "ms": 813.1054999976186,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I'm a sole trader in the UK. What account type is best for me?",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "5968b19fa7b995ef64c9412c8f4579b7480995a1f78571f104a206a6a6b072da",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "ef612b4ff20a495c8bb67e39dc901280883009787741c67ce5f2aa8a878411db",
+    "d56cc797742e7d0f98c27dec5f1af036c473f5563e4ae7cc066db75c78d800ef"
+   ],
+   "ms": 897.2643000015523,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im encountering an error with Wix Payments regarding region or currency.",
+   "gold": [
+    "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+    "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78"
+   ],
+   "top5": [
+    "fc26f6fc3f36ca51f8691ca36c952902127157b2d48f63f0095eaadffda07f74",
+    "29139bd7c379ff77420de4d7c558f9afee494dcb567a1e52ff3f510e32215dfe",
+    "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+    "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+    "3b2e9b0c4273f8c9e3c9598e5a9070464d3817ff3cdfd57f4e24b5e4e1631c33"
+   ],
+   "ms": 657.9072000022279,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.2640681225725909,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im encountering an issue with my payment settings on my unpublished website. The error message says that payouts are on hold.",
+   "gold": [
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb"
+   ],
+   "top5": [
+    "6d370f7f64eaee8681dc3d8adf2d7a7bfa004f7629bfd90bffc6fc5507885a09",
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+    "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+    "0bd8c0f278240832809105c8b3f5df54fce623032bbc4657b017549c80739641"
+   ],
+   "ms": 835.5950999975903,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6052602440527057,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im experiencing an issue with my website automation. Despite receiving form submissions, the trigger for my automation is not working. The automation is set to trigger immediately after the form submission.",
+   "gold": [
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d",
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed"
+   ],
+   "top5": [
+    "529dda665a910444f97de96f6d58acfa122e40e7ff90afadd7d106118fcbcedf",
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed",
+    "d8b4e92745bd4e30abc518a18ea6933eb4fd580e227e3157ef2002b8f04ba4ae",
+    "2696ba43117ff8b3ae1ad8f46ee1d52e49b1a07f24a0bf748ef37fd9f6bd6456",
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d"
+   ],
+   "ms": 890.7022999992478,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6240505200038379,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im experiencing trouble with the website editor. Theres a stray logo on the published version that doesnt show up in the editor, making it impossible to correct.",
+   "gold": [
+    "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e"
+   ],
+   "top5": [
+    "dd6385654e2bc9cc5fcaf350bc944449291fa2377a61e06052035a2f0605c5b5",
+    "6f06822050545a44b061a611db6a619cbc3eac59a271b77cbda70adeb63ed913",
+    "609d82c2ad5487c9019ea9c291f8faed6fdc9be6bdc3026a8fd8be6526465e2b",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "9ef2ad4673daff6315afaae6d7e054a2c581ebd5bd839373a50cef4f6a9e9152"
+   ],
+   "ms": 808.9830999961123,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.012658227848101266,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 79.0
+  },
+  {
+   "question": "Im having trouble applying a 50% off coupon in Wix Stores. Its not applying the discount, and I need assistance with this issue.",
+   "gold": [
+    "dbe0a26325502a70afa42a8484e6e062fc31132896f4319cb0fc34f834551ee0"
+   ],
+   "top5": [
+    "dbe0a26325502a70afa42a8484e6e062fc31132896f4319cb0fc34f834551ee0",
+    "853c9ba6d800c79269b51b11850582ad62ddc104bf0af55cb59a694e29b40f7f",
+    "609a5b288a999a02d8c96a1438bf09d3ef1e23dc90cac5285be2b1b5c097e49d",
+    "c39fa5bb81c1a40ef4add10c0b6acbe0bcd9c307e4959abf821dfe2132607f4d",
+    "9a7107acd3aa9fad0857b4d3c2def20d7d0bc6d81b78877a6295b6beafc8dcf0"
+   ],
+   "ms": 847.5445999938529,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+   "gold": [
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9"
+   ],
+   "top5": [
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+    "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+    "068089624a4193b076d499745f7a879ecac53be5b04976c066b9a64980c168b0",
+    "e36c7b519a41270326b8d5b7e54b1fc4b21578620a1c49fa24e37d155841de24"
+   ],
+   "ms": 955.4022999946028,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?",
+   "gold": [
+    "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be"
+   ],
+   "top5": [
+    "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be",
+    "514665714ae4910fd0f270ba73bbbfe73e6e195d8129e21d083bd31ae1dd7fa2",
+    "b4c33ab98764716a544fc906873207440395751cde169c4dc48211a706b67e1d",
+    "b13564d6c176238735573ea43abcd3d64f26c4de1291da6c4084b0dabbd0a864",
+    "45f8e4707c4fb654268e89d242d2090293eca099efd37181c0bcec45fb3a9acc"
+   ],
+   "ms": 789.1864999983227,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.",
+   "gold": [
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8",
+    "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951"
+   ],
+   "top5": [
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8",
+    "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951",
+    "2e9085a789a8c51bf40949a518669c3d35cab79ae47c5a106649917d052d0865",
+    "72a52f4fcd8fa24a32732827c9b707d47220fcc49f77c148e15157d9acaabfbf",
+    "0f0d12c640c6348dc1b2eaff0ae490bc671af87b83fc8022bf72050885dd6936"
+   ],
+   "ms": 861.4069000032032,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+   "gold": [
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04"
+   ],
+   "top5": [
+    "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04",
+    "d82c6459020fb4f6fac4f66ef45841b68a6ece4dd1d5a02596672daadd2fc240",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+    "f4725903367518822574340c21d144a5e451573d8fb5a23a9fb5ea498f1d07ee",
+    "6dd47d082e8c9bedab098989974378d35a725ebcb7956022ac0f7098db0b8af0"
+   ],
+   "ms": 770.1811000006273,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble resizing the gallery widget in the desktop editor.",
+   "gold": [
+    "be7dc55f18f09992ba827908f0e022346f4e05c76aabd81090798aa28714ff0d"
+   ],
+   "top5": [
+    "be7dc55f18f09992ba827908f0e022346f4e05c76aabd81090798aa28714ff0d",
+    "7d66a687109668b498e21ad69cafca682a0f41153241ea6a3a3b77972ceaf6a5",
+    "fbe74db2c8f440ce3ac36a5570d18b7c09bb44001adee9497cf80e3f461d0a02",
+    "2426a4669836a90cf5750b65dda00e30ea9840e7d56f19ce382b95747f1c4cc7",
+    "f4a7a61c7d96b5869bfed58e4b088a4652599916114a54a6d513592408732ed9"
+   ],
+   "ms": 738.758700004837,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble updating the terms & conditions checkbox at checkout in Wix Stores. I confirmed that I have a \"Products\" section in my sites dashboard.",
+   "gold": [
+    "2dc662f80a2af9aa209981a6aba1962f140573cba262184f4240b67a1d26772a"
+   ],
+   "top5": [
+    "cbb742f72d7fd00b58e65565992d118a5455f8f99121ed9f016bb9e905b94daf",
+    "0010fc0d88716db20a88fa0e894378ac47bd9a2e8e23a70f8a4573a5282e2b13",
+    "69d173b727fb562910b949feaa4c69f6d0281dd20c0bdbecbe7414b74915f2c5",
+    "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8",
+    "4048758c618b83b97daddf13784db03bdc7cc4c3c84e578acda9daf2f2ee6503"
+   ],
+   "ms": 795.9475000025122,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.015873015873015872,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 63.0
+  },
+  {
+   "question": "Im having trouble with a popup that says \"You cant order this plan at the moment\" on my Wix site. When I cancel the popup, I can see the plan with a \"buy\" button. I would like instructions on how to enable guest checkout for my pricing plans.",
+   "gold": [
+    "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab"
+   ],
+   "top5": [
+    "d674ff116deff024369324a1faf19659a32b5a91462ca9a55118fe0751ade096",
+    "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd",
+    "16ea617b047469e1b60c55a4ce6efdf424789583272ab6b6bcbaca019ef14e7d",
+    "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab",
+    "d3f9d3a71b910f9c6af4bb4a03b5e851d49d0e91e480a584b6d3921025c3c767"
+   ],
+   "ms": 879.466099999263,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im having trouble with my site not being indexed by Google. Ive checked that my site is published and not password protected, but its still not being indexed.",
+   "gold": [
+    "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617"
+   ],
+   "top5": [
+    "c0f1c23e583a20a059cedde0cc669d8a107116b604f048e0306f6999bea9a9ef",
+    "457cea590ed9e23236f8bfecb4cf0704b9b5ce3dadab31ae858f67c16d759cee",
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "97335afab79ec5eaf0aa1c30fd8ef9264d0b3c7b7e7df864e8657ffdc903eabc",
+    "30fe46f0c7adbbca7d1dfc7dc2e47442c53b4f20cd168ced20f3a1c89757df6c"
+   ],
+   "ms": 908.3752000005916,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.08333333333333333,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 12.0
+  },
+  {
+   "question": "Im having trouble with the verification process for my Wix Payments account. Specifically, my documents arent being accepted.",
+   "gold": [
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51"
+   ],
+   "ms": 905.6781999970553,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "What are the collection limits in Wix Store?",
+   "gold": [
+    "80f713366c2599da0c718797a8174799885289c8c050fccccb21442a90f0c03a"
+   ],
+   "top5": [
+    "82a3169bfe68550327f3a9afe982db42cfb530413d93918837b647d1ef4e29cd",
+    "80f713366c2599da0c718797a8174799885289c8c050fccccb21442a90f0c03a",
+    "933f6dbe84eb58572a28df597aa5d3a87714b20af13a902bfc61507cec5cde70",
+    "2d5e14acdb81a11b16a563e4276ba97cc37446d31458ae537f92c127d2ce00e8",
+    "e13f3532e52f10ebf004fbb65b3807aa5b86b9b0b5f0f6145ee2aa8d10d2dd66"
+   ],
+   "ms": 832.6315000012983,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How do the payment processing fees for credit card, PayPal, and Apple Pay work in Canada?",
+   "gold": [
+    "db8689fb79cbb114d40d38ef89019ee4ee0498e18d25fcd9d53fc2fa42a27f80",
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af"
+   ],
+   "top5": [
+    "dac7e28acec1adb029827eeff74fdf3042e309080980a10a77fde79264179260",
+    "f2eb9642480965c6a908eb6e333565377dcd6380f2a584e5170af05a3687ffa1",
+    "ffa93cfbc54f683ddd7f3e7292e5ac0dee49e762e553733938695290ddf255d0",
+    "db8689fb79cbb114d40d38ef89019ee4ee0498e18d25fcd9d53fc2fa42a27f80",
+    "286dfb9cecdc287fab36ae371709801ca18bba3e672601130a7c2bc0629e1bcd"
+   ],
+   "ms": 867.1866000004229,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.2640681225725909,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "What is the pricing for email marketing on Wix?",
+   "gold": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8",
+    "1403e3db0171995eea2a0db5b92dd93976f60c48784dbe752b45b337a386adf5"
+   ],
+   "top5": [
+    "ae3c99c14e9630bb708b1ee1dbabd899e50fd729d0234ace7d7e0c56e513b8bf",
+    "352943a1ba104aa2e2985607b96f3aa09a7eb187c4a7b07b7325025c23a4aab8",
+    "281ebd6f74ccdd709ec58830db08c3b6db268c96f2cd7b0f1ccb8e444cb10389",
+    "623c22739960f7bbc352d0be7df87d13dcd56b632e430c83264ea8bf3f7674a7",
+    "557cbe7c324c9e230e9aa7c457aaacefa52aa267155f011a63c7153b8d5478d9"
+   ],
+   "ms": 764.8351000025286,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.08333333333333333,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 12.0
+  },
+  {
+   "question": "Im inquiring about the duration for Wix payment verification for my account.",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "62b26d2236aba83295c706d5285e063a5fa09be6fc2d892d642540a04b1c4d85",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1"
+   ],
+   "ms": 815.2260999995633,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im inquiring about the refund policy for canceling my Premium Light account.",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "64c612dc0e4263eaf2dc3a7ec55e6639020f309273995794779229a5cb5a72f7",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "bc7601b2166f46ea878c5536e0f641b8241a27f381f75c9ca5f9a0d88bc1e276",
+    "72ef835a970c2dd1dce89f00eff8051c31236791d491e52ddb70930a41938eb7"
+   ],
+   "ms": 864.1835999951581,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im interested in finding a Wix Partner to help redesign and update my existing website.",
+   "gold": [
+    "c260289b0947792bce0e1eac376a70ecf0d3482c1cde01fa22d8f44e6f7c0ee0"
+   ],
+   "top5": [
+    "ff90eb357000721da1372be13a4fa125327a93df486c93a63d5dc1bd58b330e7",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb",
+    "c260289b0947792bce0e1eac376a70ecf0d3482c1cde01fa22d8f44e6f7c0ee0",
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "ae4ab56b9050c190e0db8539322bef7844dfb3fb4a70dcce667884766f5fa2b9"
+   ],
+   "ms": 730.489800000214,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Im looking to create an automation for a standard Wix form.",
+   "gold": [
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed"
+   ],
+   "top5": [
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed",
+    "529dda665a910444f97de96f6d58acfa122e40e7ff90afadd7d106118fcbcedf",
+    "1b347bdcb2e5fb7af4417c4905fbe53895009ff325bad417d5661e13c06099a7",
+    "ac8d3a165449b001cc93503cf53bd76bf8084933d7c60902a493e16f5e9328e2",
+    "9b7e58fecd4926707ca8b7ce9ea4d5d203caebd8e51a6fc81f3cee767526ac0f"
+   ],
+   "ms": 774.8389999978826,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+   "gold": [
+    "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+    "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c"
+   ],
+   "top5": [
+    "bc82c3c0960250a3f5f5510bd660210fe38ab5a8111d4cb9ccdf8a3355b2ae17",
+    "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+    "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+    "e21b995febc8f9b1773f81914e9b30f012bc085d5259ecb7d0ae15953cfbb2b4",
+    "a29cd5f4aeb40c7a70e0978f7863ab7ee1a2ff8ac1379c68de1780cda89afca4"
+   ],
+   "ms": 787.2181000057026,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+   "gold": [
+    "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+    "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c"
+   ],
+   "top5": [
+    "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+    "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+    "bc82c3c0960250a3f5f5510bd660210fe38ab5a8111d4cb9ccdf8a3355b2ae17",
+    "a29cd5f4aeb40c7a70e0978f7863ab7ee1a2ff8ac1379c68de1780cda89afca4",
+    "2295398de50d638fdbbfff6c116bb691e10e5101a6fed0b82cfe38ef5a610d7e"
+   ],
+   "ms": 818.1627000012668,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im looking to set up an option for free shipping when the customer buys more.",
+   "gold": [
+    "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866",
+    "571ab41fb9e80c99d0f10cfceae8b71ed3d426c5b13c9745655925b4161e8fd4"
+   ],
+   "top5": [
+    "d0429a7fff33bc6fc4a198bcf0d080f7403a52fd95637a482bac159258b891ae",
+    "72b0e7a5966ce8cf8a16163fecc8ee33133e4cc5e72b04d3e108f004c6e622c3",
+    "3e9ab42858d429c3091f046d5b53f5f00b2fdf6f34c4d26daaa05ec06a89ce80",
+    "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866",
+    "ec8f72aa903614901593a38336bb9d82c594bd75c6cf3a34cfaed687c8fa0eb8"
+   ],
+   "ms": 828.4657999975025,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.46845052016107697,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im not seeing a payment reflected in my Chase account from a payout through Wix. The payout status is fine, and it has been 4 days since it was sent.",
+   "gold": [
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "62b26d2236aba83295c706d5285e063a5fa09be6fc2d892d642540a04b1c4d85"
+   ],
+   "top5": [
+    "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb",
+    "62b26d2236aba83295c706d5285e063a5fa09be6fc2d892d642540a04b1c4d85",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "2d70240cb2732aac705b9a677ff29530c3ff5584e077eeffb2b58648dc50135b"
+   ],
+   "ms": 807.5447000010172,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.9197207891481876,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.",
+   "gold": [
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d"
+   ],
+   "top5": [
+    "2696ba43117ff8b3ae1ad8f46ee1d52e49b1a07f24a0bf748ef37fd9f6bd6456",
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d",
+    "529dda665a910444f97de96f6d58acfa122e40e7ff90afadd7d106118fcbcedf",
+    "b55765bb32e649f31e66ffe1fe0da0684e399b2674a63a97114195af5e8efff9",
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed"
+   ],
+   "ms": 895.284600002924,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im trying to add a hamburger menu to my desktop site in the Wix Editor, but its not listed.",
+   "gold": [
+    "21d0c4a48a5cb926c651d84555c943756b3c980010fff778098ebd5758e8dd10"
+   ],
+   "top5": [
+    "21d0c4a48a5cb926c651d84555c943756b3c980010fff778098ebd5758e8dd10",
+    "05e94f4ebe4f36cb8f948b754d0ceaafb0bcab54087fd13eb10946cf102909ba",
+    "f5731dbdda06b57826334c3093083b23130f491a0bdf2ca930cbaaa8d8751edf",
+    "33674049e8b052fd0bd0e98cbab339cf7d924c9d4fbb8d0cb0104949da016687",
+    "3e47590264b1a87674f4c21a5c3d6e699b31a4ecd1a622233c9eec6641fffe57"
+   ],
+   "ms": 762.5482000003103,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im trying to connect my domain to the correct website on Wix. The domain is already added to my Wix account but for some reason, its attached to another website.",
+   "gold": [
+    "7f54f872dcefc45fec8d7bcaabce47769bccfd8f4efa5ffe8e8232fe11aa24c0"
+   ],
+   "top5": [
+    "f31827e591d6d7e78f82fed298e8ef5a2539c2adb892efd9e2b36571d2ed28e3",
+    "cd0533628d75bfa3b9b5bcd5868518715a5058be83ec059e0e7466f169212ae4",
+    "0d44c71ed30300fc60e008beecd6b708e02db0b0d1c3fdaae96ceec2dfec9f92",
+    "23c695d8bb96518defe44476105cfaa7a38f6b00e51c8394b526b2e7a356b7a5",
+    "7f54f872dcefc45fec8d7bcaabce47769bccfd8f4efa5ffe8e8232fe11aa24c0"
+   ],
+   "ms": 816.2309999970603,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "Im trying to set up events with my Meta Pixel for Wix Bookings. I need guidance on how to track events related to service views and bookings.",
+   "gold": [
+    "68cbfcb0aff2ca1fdf344999c66e4d87d40a216564a892512ff8018cf2bfe253",
+    "7d8d492c5a4e6bf7d47764f9674e840b6fc652c98689d1791c3442f306478613"
+   ],
+   "top5": [
+    "a0752072dce181a94bea835e1efa035d696d6d938b4db6938271e74ae469d9de",
+    "619aa94c2c5559a145a71dfbe8327ba64c4a20e16236c226987f66a3f2ddc100",
+    "cf7a834b8f6b593b9767765b9f1ba3ca23550399ef6d38fd790f92c0a667746c",
+    "0b49e6703c24cf2d6859ad2ad5ad2e828f0397b22db15e6e503157b6acdce8f9",
+    "73cc6dbfa7eacc75d60157b4d3ddb78969c553377934006280f6d9c71a11c9a4"
+   ],
+   "ms": 849.3950000047334,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.021739130434782608,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 46.0
+  },
+  {
+   "question": "Im unable to access the Google Maps element in the footer of my Wix site. Im having trouble removing it, and I dont know where the overlapping items feature is located.",
+   "gold": [
+    "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e"
+   ],
+   "top5": [
+    "86b96b9f88efe6e11aa0e28e5cbe92ea7ccddb9dab49f884f353bd12dc55aad3",
+    "4494029b263aeea9e7a67a7f44021d89e82f4adafda59a94085cba4bb3ee9535",
+    "37d3608e200f381e49b000780499800a8b5b86cf4018e3c5d6b8e9f973c8bf49",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "760055ea10a0a91af1301a2c37913b0eb12192f64b6f112e2183b962728a719c"
+   ],
+   "ms": 851.524799996696,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "I'd like to know how to customize the cart page on the mobile version of my site.",
+   "gold": [
+    "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa"
+   ],
+   "top5": [
+    "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa",
+    "ac540a8ff5f734da3de3ab861df1825c94984063eb2db25cd036efba1539b2a2",
+    "5f8c26803a21f33cfeee3b986e6dfc63514753007df43e8c21ce5c9a50508aa2",
+    "0527ab90346832b4db22058cdcafd9dc9b98a900428f3eaf7fd206a86aa8ddb2",
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551"
+   ],
+   "ms": 820.9674000027007,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im using Wix Payments and Im trying to figure out where my payments are going.",
+   "gold": [
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb",
+    "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b"
+   ],
+   "top5": [
+    "2d70240cb2732aac705b9a677ff29530c3ff5584e077eeffb2b58648dc50135b",
+    "f97bbc1c09be520991dd37a33b2260f546d898e33a793be24941578996e8b497",
+    "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b",
+    "168d1be8402712fe7580fb6ef37a11d0fb3e1314aa68187c5d062ef78b8c9958",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1"
+   ],
+   "ms": 877.2466000009445,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.3065735963827292,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "My automated emails triggered by form submissions are not sending.",
+   "gold": [
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d"
+   ],
+   "top5": [
+    "2696ba43117ff8b3ae1ad8f46ee1d52e49b1a07f24a0bf748ef37fd9f6bd6456",
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d",
+    "d8b4e92745bd4e30abc518a18ea6933eb4fd580e227e3157ef2002b8f04ba4ae",
+    "529dda665a910444f97de96f6d58acfa122e40e7ff90afadd7d106118fcbcedf",
+    "1774e4b4615dad14947fb8acb753f98708f3c30459bc5f9c0b9f8ca7adaa6233"
+   ],
+   "ms": 904.380800006038,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "My banking information for payouts hasnt been updated for a couple of weeks. I need help with identifying if theres an issue with the verification process for my individual account or if the details were not updated correctly.",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "6d370f7f64eaee8681dc3d8adf2d7a7bfa004f7629bfd90bffc6fc5507885a09",
+    "016169a98d1575f711476487eb5984555e1158d2e6b88b4ea8883e389a3b78c0",
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51"
+   ],
+   "ms": 848.721000002115,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8772153153380493,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My business email in GMAIL suite is suspended and I dont know why or how to reactivate it. It says \"suspended by reseller.\"",
+   "gold": [
+    "fa04af5bc8c305f900f1f6bcea2fe66b5a4e6b1a84450b1f6a980084d3d4addc"
+   ],
+   "top5": [
+    "fa04af5bc8c305f900f1f6bcea2fe66b5a4e6b1a84450b1f6a980084d3d4addc",
+    "7479044fad0772eb415f0e23a36bf678c4f698fd3dcb25d76b59c01d7a7dd1da",
+    "a6b007316074e7d8740bc1c7e5ad35e82991276b238f90cbbb5abb35462afea0",
+    "4c51ffc230aff4c691dd9b2a0df42766a70a4e35071b688219e5f4780bec3b13",
+    "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4"
+   ],
+   "ms": 786.395299997821,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My customers are unable to complete orders with the message \"Sorry, we are not accepting orders.\" I am using cash on delivery as the payment method and do not have a premium plan. If I want to receive manual payments, do I have to buy a plan?",
+   "gold": [
+    "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa"
+   ],
+   "top5": [
+    "4e37d1744a02eefcf2fcd1ee1c0de5d1bd674848ff9e8de2e3e94c9be69ee2b0",
+    "7a6e4f2cd1d83b2d52442a3c315f2f44176e88e74499f5b5b88bfc5dea8f146e",
+    "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+    "116fadba066537f8bce3108c75d3be41913f93663ba366c1cbcc41e61578543a",
+    "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa"
+   ],
+   "ms": 814.653500005079,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "My emails sent through Wix Email Marketing are being marked as spam or not received by clients, leading to delivery issues.",
+   "gold": [
+    "a591b77f0a070d2ba56e5ec94f24cfbbe9890bb5260b49a533de802033741aa5",
+    "917dc0f5c250da8787fde5f21c192cd6906aa239bd4d2c499277c2606a93c974"
+   ],
+   "top5": [
+    "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d",
+    "2696ba43117ff8b3ae1ad8f46ee1d52e49b1a07f24a0bf748ef37fd9f6bd6456",
+    "0f24ddd3f8f8221404ff07078f508702dad84300757adf8769066aa956edbe5e",
+    "85b4ca0818615bf92f648a05cf9c39f352a64bd133396415db2988a3203db358",
+    "82c34ef50ccf23c5e2cd21b76792cd97e829b1dd99b22f7b86a7fc5848b77865"
+   ],
+   "ms": 812.9375999997137,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.41183384043543503,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "My old website pages are still showing on Google despite updating the SEO. I have already tried removing the old URLs and submitting the updated sitemap to Google, but the issue persists.",
+   "gold": [
+    "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171",
+    "24953d9f24a1cd711d55a2a3729dd74257e6de98ea882b8a9ae49e2d2720d1fa",
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506"
+   ],
+   "top5": [
+    "fda5d55a46aafa7371e4858ddeab1f746f686c36f8ad62e6cfc92804c0a69dc2",
+    "24953d9f24a1cd711d55a2a3729dd74257e6de98ea882b8a9ae49e2d2720d1fa",
+    "b315accbc4fd6067dc839cdb6dd605e9a865831a1e70f82db84dc98976d04fff",
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171"
+   ],
+   "ms": 912.7329000039026,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6797310500037655,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "My Premium plan auto-renewed, and Im seeking a refund. The renewal occurred within the last 14 days, so I may be eligible for a refund.",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "top5": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "2d2313593a6d93ceed58105a0fdfd7e6f26d15274c36d51281940fe0de1d87ea",
+    "d262c28f3f0024e0dfb60eb25002640afa800a29d6b4263c4158996b59cd3b51",
+    "77e0db48f8847cdf58336a331bd5070b8d6dc02c7372128f1f3c54b51fee20b6",
+    "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20"
+   ],
+   "ms": 785.8233000006294,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My site is unable to provide a secure connection.",
+   "gold": [
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782"
+   ],
+   "top5": [
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782",
+    "7a41c2861f9b080e4c17b7dd870e5b3bdd92a9a8ba284b6f0018788f5d4abbbc",
+    "08f931dbf03e7f9e628f4ec34209b5fb0233402203b64a89057ae421d82ea020",
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "ddb15eaa04af393615f79bec9a756331f880b21f3290bd751cfce34a123c798f"
+   ],
+   "ms": 781.4482000030694,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My website does not appear in search engine results. I need help with indexing and optimizing my site's SEO to ensure it gets listed.",
+   "gold": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506"
+   ],
+   "top5": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "19c646352aff99a496a337e57ec2609112a136102d1246d92cfd823b6c0ef460",
+    "457cea590ed9e23236f8bfecb4cf0704b9b5ce3dadab31ae858f67c16d759cee",
+    "9d48a84e25f29bd651cd24ad35607d54207d7efffb85bfb8552dcab6886712b2",
+    "d865f382d178585d3cc362f735231366d17085679bb0b1e448e08d653bf748bf"
+   ],
+   "ms": 822.8926000010688,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My website stopped working, and I received a DNS_PROBE_FINISHED_NXDOMAIN error. I havent made any changes to the domain, and its connected to Wix. I also encountered an error with ID 7809 and the opcode QUERY.",
+   "gold": [
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417"
+   ],
+   "top5": [
+    "ddb15eaa04af393615f79bec9a756331f880b21f3290bd751cfce34a123c798f",
+    "5222179ba79f5a127befff92c5bf2bd92c1ce07f0dc231255168634f8056aee5",
+    "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+    "cf6bab02097f612b9037212b4466a5e775f50962fa391e0882e1cc7dbdab1dfb",
+    "f21e23a1cd13dc02dfde5a722330f7ba5fa088d6b5c5b57dd170df58f53e7ec3"
+   ],
+   "ms": 886.3253000017721,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "My Wix Payments account verification documents have been denied, specifically the company details.",
+   "gold": [
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+    "b7a22176a4173e2a1edcb286710965d8c1c2afc70533d49c7607f210bc3d9c62",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25"
+   ],
+   "ms": 886.9714000029489,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.",
+   "gold": [
+    "d44da9f63404b7f277086f617efa87e65efc5cb8fd237e6d9470ffdcd38c9e46"
+   ],
+   "top5": [
+    "d44da9f63404b7f277086f617efa87e65efc5cb8fd237e6d9470ffdcd38c9e46",
+    "be2c674a3e8b84956d7707e5ff1b227f2c7f25e91658915dd76f30d27eff257c",
+    "bc2b7db94ac8435de4379c35798d4f425a808bea6d7e4706292614e939c65a07",
+    "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+    "448efe25c4640b047c29c82a952c07a16aefae960ff0274063bfb98864f56d99"
+   ],
+   "ms": 678.0486999996356,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.",
+   "gold": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80"
+   ],
+   "top5": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80",
+    "0ed8daee793a41e1e2f4a20b819c798ab2c8b6e284f47aebf5ce79b9c0f02ba1",
+    "c63bbb8dfcf509b579894b0c275713dcb9d00f548bc9d9057c365b4edd3668e6",
+    "a146c52dbc1b785fafdecd47fe55fb6fab0b1432a90fb2ec96fdf7f870c4e62d",
+    "45bdc16f0b744496da17a069d879bed4fb3f325363fb795a2df06c3646d48b52"
+   ],
+   "ms": 784.1210000042338,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "The user is inquiring about connecting Google Analytics 4 with their Wix site.",
+   "gold": [
+    "e63fe24104428cb2bb94d1087fbb7a9c7136f0c028f7a441bbfeb33357069d25"
+   ],
+   "top5": [
+    "a11f4f2799400fd88319fbb24a8708402099d2767d2e342b84ea438030245d86",
+    "2a04963f596e76abed1294d360fe0c82b1e52d92f503234244854ca61bf7768b",
+    "52bd00c3501b4e3f8ba0effd4ccdabb8f3538d2f6930a2aae9e32e184676df6e",
+    "7d3dda5e51a5015aa5a59c23832a2014087393b26e43dcf95f2350e5e7159349",
+    "3a7ba684b5e7faa2655c89d099e584de6ee63108a373400a59695da8167db572"
+   ],
+   "ms": 856.7373999976553,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.037037037037037035,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 27.0
+  },
+  {
+   "question": "The user is inquiring about how the billing works with Google Ads.",
+   "gold": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd",
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855"
+   ],
+   "top5": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd",
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855",
+    "0b86c76f39f6d8c9079ab4b69a89e8e3e3ee2d6c552d9a3f0721ca992b564711",
+    "0e53b10cffbd6fc898458bcd5a45b17035fc8a6a1d5f47d3eed3a3045c2d0a11",
+    "f463eff60be3ca4de6d9c9c4fb3cb3e1fd3db2e246d4365209785cd7c9dbdb4e"
+   ],
+   "ms": 834.8815999997896,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I would like to know how to sell products on my site",
+   "gold": [
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51"
+   ],
+   "top5": [
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "0a796881dbe1fb392600a038eae8a6c2e0ebc2aaecfeb4cb1a6dd6a04578a34c",
+    "31fcbf898059ac0b1c54f157898e9f0120d468d55e6bfc969bf13326605f8d6e",
+    "80ec392cbffa4ec23094a8c5d25e70190f8db58c4738f6f7dea2ba5c58f1f868",
+    "2c93c951f3fa22ba7aba3bf397fc36450b5e122d85a73444ee25647b46d476e6"
+   ],
+   "ms": 863.5938000006718,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.047619047619047616,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 21.0
+  },
+  {
+   "question": "User is inquiring about adding more menu titles to show in the header on their website.",
+   "gold": [
+    "df9f74cf9a89d202a31987b14b341e2568b71e795d65c737c3cc7c8b1f19061a"
+   ],
+   "top5": [
+    "0d2f810dbb7d1b156844e2c28c3601d27b19a1261cdd0d407ad668e6ccd9b92f",
+    "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+    "0425b3ae67f7d35ac6d0c29868e329c0aac4e0fe869bded26b393de9b8380b37",
+    "ce004cb7b3e1144932e2086e4d7905666ab0e2bfa891f1e4942e12f215516a92",
+    "cac95951b8c6c24d11adde573ff5f3a1741b6d73ff5e4e9edb48e8d6d632d9c0"
+   ],
+   "ms": 859.7532999992836,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.015384615384615385,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 65.0
+  },
+  {
+   "question": "User is inquiring about setting up the website to require an account for placing orders.",
+   "gold": [
+    "8355a228e57d0a766b3bdfd591d86a12b060f7e7f7d4fd19c468cb8f1c336721"
+   ],
+   "top5": [
+    "8355a228e57d0a766b3bdfd591d86a12b060f7e7f7d4fd19c468cb8f1c336721",
+    "937738820624272cc17b15057139f11c7604cabf4823790d1f392125fd6de274",
+    "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8",
+    "e47dc2a17ee48c069b43ccb2fbfc440d6558e7f0e2abd53b121cdb59d35c68fe",
+    "3c2e1d622571cc7e0214c1e86ff27f23e964a2d01e65e2b5f8609bd3f36cd82e"
+   ],
+   "ms": 730.6330999999773,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "User is requesting assistance with adjusting the menu layout on the mobile site.",
+   "gold": [
+    "82e09fe1f4ab70ddd74290b51b6f3182ea71e460664d48ba6d550961e312bfd8"
+   ],
+   "top5": [
+    "3312972142d9534dea3e5a71f5dae2b297b7219766589ede99aa91f0ac8627f2",
+    "04d978d416f02cb70923ee70b6dc0872b9a69ceaccf0500b58fe2b8196b28b9b",
+    "82901d04466cc974577f1092e6b42f55c0cbe998a9f31f68eab8b36721b0c2e7",
+    "408f0528e1f512cfb06069f0f38498d92a5672d8f7a96a69152a8bcd552a07c8",
+    "ee8c679963bcba62ea5882ef0b26201d9d63cefec0385c77b166e6f51b6ad9f0"
+   ],
+   "ms": 716.4506999979494,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "I am experiencing issues with fonts not displaying correctly on the mobile version of my website. The fonts I am using are default fonts provided by Wix.",
+   "gold": [
+    "6d5d61b21e2981893d50b1c101694cddc3c88c93e4f2b14b02143c0f19038687"
+   ],
+   "top5": [
+    "6d5d61b21e2981893d50b1c101694cddc3c88c93e4f2b14b02143c0f19038687",
+    "c1f01125813f688c543e478437a187b5d6383df064c054481414ea5c1ecfceb8",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90",
+    "211efe79015ca8f13e8c8fce95d66397ff3c3feab6ed7bad2009888a44574233",
+    "2426a4669836a90cf5750b65dda00e30ea9840e7d56f19ce382b95747f1c4cc7"
+   ],
+   "ms": 871.1315999971703,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Can I get information about the 2-step methods verification on Wix?",
+   "gold": [
+    "50d02c7ce566adb08742f7cc810bfceab55f9a7c43fcd7fe73f932c2cd8c88b1"
+   ],
+   "top5": [
+    "50d02c7ce566adb08742f7cc810bfceab55f9a7c43fcd7fe73f932c2cd8c88b1",
+    "dd3151930e0f2adecd1b621ee2d4bc0e9ddcc5aa194b41cd558f37cb0d459cd1",
+    "e66921c123178508a8f7fecee48c05a72c26034f14b3c6eca09ece512701aa7b",
+    "5a5b56dd9b075f4a44c9fc694f0d7f89eb874c7aeadd9379b811bf164f3816c9",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "ms": 952.3152999972808,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help adding new bank details to Wix Payments.",
+   "gold": [
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "top5": [
+    "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb",
+    "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "09c5b027c3bc064fce040e3026d4c53857ea73d1044bbe51bcf3de0dfa08efbc"
+   ],
+   "ms": 807.5620000017807,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.5640920940185894,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I would like to know how to change my payment provider for my Wix site after funds have been sent for an order.",
+   "gold": [
+    "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926",
+    "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4"
+   ],
+   "top5": [
+    "f6c867409f22677a4cb07e940e62a2ac1b7567ffc1df88b26a6bc9f7503c2f1b",
+    "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926",
+    "787dfc451b8b67e23c20f93c17beb76b510499bfa65b7ec2c1322b8b65aa413c",
+    "0a796881dbe1fb392600a038eae8a6c2e0ebc2aaecfeb4cb1a6dd6a04578a34c",
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8"
+   ],
+   "ms": 827.3167000006652,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I am not satisfied with the product and would like to request a refund for my Google Ads campaign.",
+   "gold": [
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855"
+   ],
+   "top5": [
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855",
+    "ecf928e5d6a7798f4efd40ae0662ae228f0c3caa283113bfc85b2970ad2af06c",
+    "d1a0641b06d05292c0f601de086a1ef9fe5e53cb1d1b523752c3f18bd1206e97",
+    "0e53b10cffbd6fc898458bcd5a45b17035fc8a6a1d5f47d3eed3a3045c2d0a11",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "ms": 830.8025999940583,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I am trying to cancel my Premium subscription within the 14-day period, but I cant find the cancel feature.",
+   "gold": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be"
+   ],
+   "top5": [
+    "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be",
+    "06d043ae624e6ca1c58506fbaa4d354432c7730ad3623de1fae509de525105ea",
+    "57ce9b42be24221045dd221deddb64ac5fafd33e052a355ffc0c8f4946cd14a7",
+    "8310352ece655655b2d246e71df83c9454ceaf1626b99b0ab2cc33df36ad397f",
+    "efa9d191c2c7a0203986b74789139b53ab14e75bef77e05dd6340d0570533c04"
+   ],
+   "ms": 856.3759000026039,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help enabling customers to purchase multiple quantities of the same product at a discounted rate. For example, \"Buy 3 hats, get 20% off\".",
+   "gold": [
+    "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36"
+   ],
+   "top5": [
+    "6347807f934f8f9e21327a3a08c742351c475ab10e40f71593aca507fb48bbe0",
+    "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866",
+    "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36",
+    "31fcbf898059ac0b1c54f157898e9f0120d468d55e6bfc969bf13326605f8d6e",
+    "3c971f1c64e350e8d165b5cef8502c3a6b8efb5b18534756fbdc35f320667068"
+   ],
+   "ms": 922.7930999986711,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I need to know how to reinstall the blog app to improve the loading issue on Wix.",
+   "gold": [
+    "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3",
+    "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2"
+   ],
+   "top5": [
+    "ccfab89d51e5f475163e34f9cd6623f6bc03d4a44afb5ab42068ae8054e2829e",
+    "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3",
+    "80b06e67d3d9883a19f1ec00256bf1042c8598dc29294abb9311a08e1ee11bb9",
+    "0b18e27614c5284540ae12f9d83fd60b5c10e27b1fd6ca114165ebb76182b96c",
+    "cc3133c1c94cda0281e101a9795e454189cf7b53fc0f7ec9b180493807428c23"
+   ],
+   "ms": 631.1512000029325,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need help with our Google Ads campaign. I cant see our paid ad in the campaign list and Im wondering if it will appear after its been reviewed. Also, I want to know if the payment for our campaign will be automatically deducted from our credit card or if we need to top up the credit.",
+   "gold": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd",
+    "1d9d696fc7b02666984ce70a49e3b106ce8bf6f4fefe351d2cd4d1ec98253aac"
+   ],
+   "top5": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd",
+    "0e53b10cffbd6fc898458bcd5a45b17035fc8a6a1d5f47d3eed3a3045c2d0a11",
+    "ba15759258ad68550c01c7a4e766c6d64f5d2efa25b43dd850b9c71848c2bcfe",
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855",
+    "0b86c76f39f6d8c9079ab4b69a89e8e3e3ee2d6c552d9a3f0721ca992b564711"
+   ],
+   "ms": 919.4887999983621,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8315546295836225,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I rename web links?",
+   "gold": [
+    "e5d4d43fc8badaf4ce4f7f3a548fbda56f60f10e1dcc73c0a408d154c3a3608d"
+   ],
+   "top5": [
+    "ef19b1f40e1ae5d10ef2f7b9de5f92c0d6371584dd4ba8d6d8273af406d94375",
+    "8d60dad67f546427af4517aaf8efc221716143fb7669d6a2a3f804809532df0d",
+    "ce004cb7b3e1144932e2086e4d7905666ab0e2bfa891f1e4942e12f215516a92",
+    "355b85ced83b437926ae725adb60b0091e584575fd4be424c1a6f15444f9e2aa",
+    "129ae0ab291b311f8faa424f96500e7af32e17d14388a5f8edeb6d409c271269"
+   ],
+   "ms": 610.0667999999132,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.05555555555555555,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 18.0
+  },
+  {
+   "question": "I tried updating the picture that shows up when sharing my website link, but it didnt work.",
+   "gold": [
+    "a64cacf41053234604e05d45255bae13d63974acbfe808ee003ee480107d14d8"
+   ],
+   "top5": [
+    "66714ee12feb668a72b055d404e76a2346f18f31b180a7e29c23a185a4ddcdab",
+    "c78af5a96d24478d956683a319b07dff1f26afbd2ee1c2b4a46c772aeea01ad4",
+    "122a4a4e71dc25f63bad4a83494d4895c63cf39721d4f7c2dd74b90ed975b66a",
+    "27590df696f6226a64e7942103af66fbac406488f85a5be5b9ee1bd14e8be00c",
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456"
+   ],
+   "ms": 673.6400000008871,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.03125,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 32.0
+  },
+  {
+   "question": "I want to know how to go back to the history of my Wix site.",
+   "gold": [
+    "cca1a826035f2460c3bcd3e68d4b52927f10be5f289de310f592625890e6f520"
+   ],
+   "top5": [
+    "cca1a826035f2460c3bcd3e68d4b52927f10be5f289de310f592625890e6f520",
+    "5ac63d8b4ad2811983f9e4a7e6b42715f14d968af8104931e6f572bd4328b994",
+    "6beaa15cf0c7d10349e1e0346014330977090a302b7f09306d05a00ee3851022",
+    "823dd0b5a604e87f4b0b6341063e68d375f2853b7202f92320162bf2eb2aa89b",
+    "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa"
+   ],
+   "ms": 743.9891999965766,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to know how to clear my browser cache.",
+   "gold": [
+    "67b2ea3d053a9791a200c8dbdded565fa8ccccb50d375cca1c745ecefba17e88"
+   ],
+   "top5": [
+    "67b2ea3d053a9791a200c8dbdded565fa8ccccb50d375cca1c745ecefba17e88",
+    "138edfda7951a4662caa446eb94763aa3ad9588a82f7af9cd4ac657fcb4d6b0d",
+    "405b60999354d5644b591e25a4baaa9935d692eeb0e025cc1a90726515f3d473",
+    "388e7cbf8273b493da3268236f32f9053763c80e114149dd2d498dd1fb29fef0",
+    "6422800c4efd015b5f08ddfe73e9e355a596cfea702802bf38a866b06e44e9c7"
+   ],
+   "ms": 779.6614000035333,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having an issue with changing the name of a menu item on my site using the Wix Editor.",
+   "gold": [
+    "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26"
+   ],
+   "top5": [
+    "afb7c53784f208dafc7c40cf5206776b38f6384a124cd0965e20b43479ace28a",
+    "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26",
+    "90b78b0c784d8366c13a12d03d91ecfd93c539360d6e2003c04089d3064fd6f9",
+    "355b85ced83b437926ae725adb60b0091e584575fd4be424c1a6f15444f9e2aa",
+    "1a119f28f47a8c27118aea57613973fa54b1666ebfbf5a4c0f95999ab7ba00f8"
+   ],
+   "ms": 748.6644000018714,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need to know how to transfer the edited page from the copy version of my site to the original version.",
+   "gold": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+   ],
+   "top5": [
+    "8c4d8178a94918f25335cb215426d1f02bff4eb1ac792d2b2fc48a773051e1f3",
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+    "5ac63d8b4ad2811983f9e4a7e6b42715f14d968af8104931e6f572bd4328b994",
+    "4caf64495d252cdd4d75cc6aa0629a71a1cfa69ba3934cf219b9725e4b615d0c"
+   ],
+   "ms": 791.026700004295,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im having trouble removing a lightbox I added for subscriptions in the Wix Editor.",
+   "gold": [
+    "7be79d27b2ef237124f1629a4f23d8b41c90ebf31dc773ca90e86aadb95fa09f"
+   ],
+   "top5": [
+    "7be79d27b2ef237124f1629a4f23d8b41c90ebf31dc773ca90e86aadb95fa09f",
+    "e50de10192b5400200a660fbb369e74b41e34993d266575c850adb5f133ad8ec",
+    "5a23d108665a11c69ee3255679d72439a219c1e188b088fe8f36381701625f1e",
+    "5a8a5390ae52400867f7abb9528de89bc512f6e570f83638cf224384a0b10f9a",
+    "95991edcaa9206d41efb49be069bbb0419a0931d4f3b5547b6d09c88575eea39"
+   ],
+   "ms": 629.7804999994696,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I accidentally erased something in the Wix Editor and I need to add it back on.",
+   "gold": [
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1",
+    "ef059ae18c89167addcdbf182f654898434af7b6ca75577fdc7e006c65568be1"
+   ],
+   "top5": [
+    "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa",
+    "a7134143d1b7f52920053788ed10d0cbc030c04ba5fd16b27740e2755e963ff0",
+    "cc61446a4963aeefffd410707169810ae69d6ba8c942e468b8f1784cc66bbf36",
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1",
+    "5ac63d8b4ad2811983f9e4a7e6b42715f14d968af8104931e6f572bd4328b994"
+   ],
+   "ms": 862.9560000044876,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.46845052016107697,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im trying to connect my business Instagram account to my Wix site.",
+   "gold": [
+    "73962a6c69a291d8a5d108b0a2116dd29341275b37c155084612574eb649c8d7"
+   ],
+   "top5": [
+    "66ccb06f98d5dc373f8b238f9c4f8274c4a735d254791bf71ad587b0adc12fc9",
+    "8f75535d9e4da125f409c551a9606beda8b8475d6c1351f783dd13914103962f",
+    "73962a6c69a291d8a5d108b0a2116dd29341275b37c155084612574eb649c8d7",
+    "8c02dd9d3945d76c99a985d073d54bad2bcd87dd066ea33105349ddac078a8f7",
+    "e794c331975103a7ef80b7c31f7a0cf21c29503579b88bb3677f6cf5c41c61eb"
+   ],
+   "ms": 806.5000999995391,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I want to update the Wix Editor to the new Wix Studio Editor.",
+   "gold": [
+    "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514"
+   ],
+   "top5": [
+    "db9b8f95520bd66408fc707325f564bda43a4f859a72cda23fc0effcbf7ef176",
+    "894a79110541072848fc4fb1b30b50208ddd45b2bc9d3f172898dd6e905b165a",
+    "fea3cf693046978de3c46dce1d77d83dc94f3e44da5397ad26a103dac8c89beb",
+    "bf71ae25a6b15ccac0ddbdba904381067035fbaeb6a521019040765d6b4e76cf",
+    "1925e8f4684bea3aca98c7d72dcc2ffd8d7ee7f5f89e83d0d567c3d1b942a428"
+   ],
+   "ms": 772.208700000192,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+   "gold": [
+    "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
+    "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+    "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58"
+   ],
+   "top5": [
+    "da68cd2b9322292feea54effa570bc61d0d16803ae67da1c7084aba1f7de187b",
+    "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+    "189edeba25e6ed2774b4f69dac02de75c94c7cff92798ad1a7b0c524b1c7caf9",
+    "1403d508164e4e5696497050cb9d3cd4dd37144fda63a38cffed6ebdbeb0d511",
+    "ec3f3a282b0049ec542625ff87d8c88de1c6a0e679519041710329ba84f0c865"
+   ],
+   "ms": 654.4567000019015,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.2960819109658652,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to make a duplicate version in the dashboard of my site for testing and trying new things.",
+   "gold": [
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2"
+   ],
+   "top5": [
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2",
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb",
+    "35f0302cafcab44cf6cc1f182f37950f9c7613f6a231c4ddcc103907a0525b66",
+    "92d10851432767334626612ac87accef1cea68f37d33f0143d12b7149ec62884"
+   ],
+   "ms": 771.1869999984629,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to block access to my website from countries other than the UK. Can you provide information on how to achieve this?",
+   "gold": [
+    "0f62233f56e2ec9872da8bf74fda8cf9af0dad4b186d40e3cd8284495d2027a3"
+   ],
+   "top5": [
+    "968232ff8df9da8330f8c0018a0d2f3a05f0d5f3606f78936ae173e1189bfb38",
+    "0f62233f56e2ec9872da8bf74fda8cf9af0dad4b186d40e3cd8284495d2027a3",
+    "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+    "5e72fc158b67beb82781c96b550e415704fc7920781f363487a5f29901af82e6",
+    "2843c863ae7392bb8acd252fd61fccd76e14f5029ccbee7d2a939e44864adbea"
+   ],
+   "ms": 838.3219000024837,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I need help setting up an email for website messages to go to instead of mine.",
+   "gold": [
+    "63feacd4199e7305e277fb785d3ee7a86252a753036d619d4a940b4cc36d5f82"
+   ],
+   "top5": [
+    "0aa8796a12152b1024403536cd9a9f6de6d4e578b0c6f03086d285b0faa78f5e",
+    "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a",
+    "8bbeafc9f41ebb073e9eaf7219389dc36237b343a8033653359d9413ae1aafee",
+    "3ceabf67db7639b6f12626ae0cfdb305309d29de7e84d7131134b2a748fecef2",
+    "63feacd4199e7305e277fb785d3ee7a86252a753036d619d4a940b4cc36d5f82"
+   ],
+   "ms": 768.2865999959176,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "I need help with switching my websites template to a new design.",
+   "gold": [
+    "c8ecc53ea0624b4a821db3a01ce700772ef6415db04a456ed9f06bd55e1d1fe6"
+   ],
+   "top5": [
+    "c8ecc53ea0624b4a821db3a01ce700772ef6415db04a456ed9f06bd55e1d1fe6",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+    "5d91682a3ccf89e0b666cd84cf7ce3ffa54627a528f9fd22a30fe9f3166f01ab",
+    "e54d86dc81cf8253357f49186576b522130dde62ca4bbc64994495d823e68224",
+    "71f0acf1623266c695c5ca732a9fb22e6bb0f12714d568d64d3e6e13fe88dc79"
+   ],
+   "ms": 749.852799999644,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help putting an anchor on a page using the Wix Editor.",
+   "gold": [
+    "7702378a3ae3fe2d928d1610769855c7f506efa705b43039177cfcd85e93766a"
+   ],
+   "top5": [
+    "7702378a3ae3fe2d928d1610769855c7f506efa705b43039177cfcd85e93766a",
+    "1a119f28f47a8c27118aea57613973fa54b1666ebfbf5a4c0f95999ab7ba00f8",
+    "5955dce28d0cbf1af1bb0c6accbae9f4ee5b61d9603b8188d82e2a533d71c3a0",
+    "76147b1471d71f9d7cc7234cfe6bddfc17482da894bcf074ef70cc6c1d7090cd",
+    "38c535c6c159bbfa22e35b62de5ed65303773a6f997dd34cfede05b4f1d2ef6f"
+   ],
+   "ms": 704.5434000028763,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I accidentally deleted a photo from the Wix Editor and lost all my work. Im still in the editor and dont know how to undo the deletion.",
+   "gold": [
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1"
+   ],
+   "top5": [
+    "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa",
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1",
+    "ef059ae18c89167addcdbf182f654898434af7b6ca75577fdc7e006c65568be1",
+    "1c75794bda59dfc3e62aeb1f33c7f9325e3e5ea9d04d7a6c1e8030bc80ba3ff0",
+    "06f16b6e04eadd9d7b5657fa88af05fd37f0f7a18fc60a309ae4c1decb4bd257"
+   ],
+   "ms": 793.7753000005614,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I created a website using the Wix Editor, but it\u2019s not responsive.",
+   "gold": [
+    "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7"
+   ],
+   "top5": [
+    "bf67c1b509b9054396aaaa110d454136999d17332cb68a3a8b781074ed0386af",
+    "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7",
+    "36f8bcdcc4c13d06274c2d6da10fa309d81e587eb25ceb2327b66f3ea138e875",
+    "9891eff2151031b155b7c45a5f6ee0f355be8e0901271a886ae24bff3b438dea",
+    "fefa59a0994fadc9667b222d855653e89050fa7b2430875d2332ad810f8d1b72"
+   ],
+   "ms": 789.0360000019427,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.",
+   "gold": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+   ],
+   "top5": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+    "34bd4337e458616d672a68c45974117aa98cb954beef00e4621d62833092f901",
+    "2b4f554395182c51310ec55933467dad38e6e418aae1742761d9900eedb53685",
+    "39c3e1f2940810bcb5bcccb103cca46e095fae78bb321091a23aa49e7dfcbf76"
+   ],
+   "ms": 771.1694999961765,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble connecting my Instagram business account to my Wix site. The instructions are saying to clear cookies if there are issues.",
+   "gold": [
+    "8f75535d9e4da125f409c551a9606beda8b8475d6c1351f783dd13914103962f"
+   ],
+   "top5": [
+    "8f75535d9e4da125f409c551a9606beda8b8475d6c1351f783dd13914103962f",
+    "c73efb4c7e723bab5236913fc7028fd5ab151e97488d6574ba7d3d650ae3eac9",
+    "bed3276b59c8d589f6828c94c7d2c4fcb733428761248e994b648017e74995e3",
+    "73962a6c69a291d8a5d108b0a2116dd29341275b37c155084612574eb649c8d7",
+    "66ccb06f98d5dc373f8b238f9c4f8274c4a735d254791bf71ad587b0adc12fc9"
+   ],
+   "ms": 843.288100004429,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I'm experiencing slow performance and unresponsive pages in the Wix Editor. How do I open my browser in incognito mode to troubleshoot this issue?",
+   "gold": [
+    "b1294bb659f5a89d919117c0b9b00387752d0e8cbfdc681113616775aae5ef9b"
+   ],
+   "top5": [
+    "2c1cfbdffd686c067c718ba09df4f1be69152ef1944991c80ef7eee8502cc946",
+    "a0e7b6ada81bf3643befb45d6516a6b556300a47ab41dcdc48c3ac26a39ee199",
+    "138edfda7951a4662caa446eb94763aa3ad9588a82f7af9cd4ac657fcb4d6b0d",
+    "e018dd96eabfdfcb8f7d58a10e55a47e5bb0392bb010c7564d40ff225e9c6b3a",
+    "b1294bb659f5a89d919117c0b9b00387752d0e8cbfdc681113616775aae5ef9b"
+   ],
+   "ms": 846.2956000003032,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "Im experiencing a 404 error when trying to access my store page. It occurs on multiple platforms and with other users.",
+   "gold": [
+    "77c054b29c894610643f474b8ddf92ab5d587006d3e23d13d38da92df7944d8e"
+   ],
+   "top5": [
+    "77c054b29c894610643f474b8ddf92ab5d587006d3e23d13d38da92df7944d8e",
+    "825b1ea1bc55346d0cab9fe91d1244892e6214b4003834938f5a458677ffe154",
+    "8a6b18d1c16efdef74f0ccbfd505a8bae109e97172d5f20c7f00f02a253818be",
+    "ca156e7edc834879d080552737a32916fd904a887a67ffc219ec7a528cfd5904",
+    "65b202ba7ee449edae4aa4620d8c3b9f5f5df59d6f63ea39eb6fe787e6760830"
+   ],
+   "ms": 777.112900002976,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to know how to transfer the edited page from the copy version to my original site without overwriting the original page.",
+   "gold": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+   ],
+   "top5": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "8c4d8178a94918f25335cb215426d1f02bff4eb1ac792d2b2fc48a773051e1f3",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+    "afb50e74f0a750ebe789474c0e9cbcf6c70163e8e79c30814405024b54afaa9c",
+    "4caf64495d252cdd4d75cc6aa0629a71a1cfa69ba3934cf219b9725e4b615d0c"
+   ],
+   "ms": 800.9817999991355,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im experiencing an issue with my image on the website. When I try to resize it, the image gets cut off and then multiplies.",
+   "gold": [
+    "82536ac2af6aa83c87762d382aa1e3d223101ddaca264de4e98e7d229b15e398"
+   ],
+   "top5": [
+    "82536ac2af6aa83c87762d382aa1e3d223101ddaca264de4e98e7d229b15e398",
+    "ed030b47bf62a40570f557ee4960a042ad95eabfcf006133d6b6a32cd9696fa7",
+    "670cea7e4802fceacc4d3713b0fc58e5dcbf69b5bc514af577176495c1659ce9",
+    "2426a4669836a90cf5750b65dda00e30ea9840e7d56f19ce382b95747f1c4cc7",
+    "b77670e275cdd7c5e91793273623900dde53ecfaca6e91b029dad3ecad21ccd2"
+   ],
+   "ms": 764.3241999976453,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im encountering an Error 403 \"We Looked Everywhere For This Page\" while trying to modify my website.",
+   "gold": [
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+    "a3c3c5e722dc8315970e6716f6437f346b313e57b347f50df990006cea519384"
+   ],
+   "top5": [
+    "30fe46f0c7adbbca7d1dfc7dc2e47442c53b4f20cd168ced20f3a1c89757df6c",
+    "a3c3c5e722dc8315970e6716f6437f346b313e57b347f50df990006cea519384",
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+    "35bb023caf8d093c06e7e071d64d2fe7bfa5449657e0560d1fc939661671352e",
+    "59be6e01c77e5a8bdbdf3b5b01095fd33b34c22935b15bd08353f046492431b5"
+   ],
+   "ms": 814.5462000029511,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6934264036172708,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "Im having trouble adding a page to the horizontal menu on my website.",
+   "gold": [
+    "76f467a6f07dedfe956e5c2587bdfbc6d1e75e955efafb23605310cb93b2a658"
+   ],
+   "top5": [
+    "a8f36badee4f33fdc7fa73df6664c251b38d8d0bfdd975069b9d541d853b8ba8",
+    "6eb987f260ef0416c3d9da57432da773f077387943b4c841a3286e6e0f25b368",
+    "05e94f4ebe4f36cb8f948b754d0ceaafb0bcab54087fd13eb10946cf102909ba",
+    "ce004cb7b3e1144932e2086e4d7905666ab0e2bfa891f1e4942e12f215516a92",
+    "cef4d05300a324c8ce6241299401fc352b22eba2409745dcf4a01c17bb86ed2e"
+   ],
+   "ms": 732.6976000040304,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "I want to change the preview picture that shows when using my URL.",
+   "gold": [
+    "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456"
+   ],
+   "top5": [
+    "c78af5a96d24478d956683a319b07dff1f26afbd2ee1c2b4a46c772aeea01ad4",
+    "5e64402a7d71a2b76f2b6b1d75b373579b0d81d343ecd33b74522f18e0930363",
+    "72b62477337b4a4c24f1bb769e27885191000914d58ec1eb3b7cd5c2a9a84af4",
+    "32efd47d5c0f9cdb189135bd56a1093ada91777e1852b12dac1b4d5ec085a80c",
+    "2740d8be2217b0c32641bb58d426ac017d328fb589639f26d2b21a59eedb48ca"
+   ],
+   "ms": 631.7880999995396,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.125,
+   "ndcg@10": 0.31546487678572877,
+   "first_gold_rank": 8.0
+  },
+  {
+   "question": "I want to use pre-set Wix website designs.",
+   "gold": [
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8"
+   ],
+   "top5": [
+    "27a5eeeff887095aa332fdb449bee5d6a03601364e4f6cd66c54d9fc9c04becc",
+    "a138c220cb83fd01c8dca4487bd03b2cfdbe552416f0565cbf9440dcdbeb25d9",
+    "aff981aa2d24b04bb5cbe543433ad2d400e3d97085bafd3b3cece3a3ff0d4463",
+    "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+    "e6a6890795a7d513fa84dbd128ee2efde7db0ccaaadcbf489b64e192b8b7a182"
+   ],
+   "ms": 579.656599998998,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.0625,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 16.0
+  },
+  {
+   "question": "Im having trouble adjusting the page height in the Wix Editor for a page without a footer. The section will not moving as expected.",
+   "gold": [
+    "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb"
+   ],
+   "top5": [
+    "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "4494029b263aeea9e7a67a7f44021d89e82f4adafda59a94085cba4bb3ee9535",
+    "735192a6908a6e32f8d05ca6ed29e484ddd35f44fb22f67d693869a8b5937aae",
+    "b201f5cc7940185c1b3d437e92acbf080fc103454ab7119db3e2775449f5353b"
+   ],
+   "ms": 701.0201000011875,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.",
+   "gold": [
+    "c1e76a9137405f2f62ea51a52f42bbf9fea7cb9b16938168117fd534a5ebb314",
+    "dd1291f6b0918036ef572c2420931b0f24a2936fcdad9b187567cac915b00b33"
+   ],
+   "top5": [
+    "c1e76a9137405f2f62ea51a52f42bbf9fea7cb9b16938168117fd534a5ebb314",
+    "b1096c775cb567b0e005fa2f9c5829f3fb8378b672773b71a1f5dbbd5d324887",
+    "06d62ed5bdbe3f51f4644de6e1b180dad7ac71dae6f36946d3b8cc41e8a97ee8",
+    "29178bbe5ddeeef6430928aca5a9d02a0a0aad3adb7e0bacc18b4db9d9e26109",
+    "8f17a7304e4cf3b4f5ff799ead9b32c65b70c13d021579e8ab698e3ac481803c"
+   ],
+   "ms": 868.4687999993912,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.8065735963827293,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "My website displays correctly on PC and smartphone, but not on a tablet. The words on the page are off the screen.",
+   "gold": [
+    "fc00aa38975e2ccdb0406699909a3fd7a4b50bbdba6bcdad41c83e28db994ab4"
+   ],
+   "top5": [
+    "d9ca4be93f8840731a76df2f1c17407b81983db984fe78c0c8cbf0b7cbeb61df",
+    "fc00aa38975e2ccdb0406699909a3fd7a4b50bbdba6bcdad41c83e28db994ab4",
+    "17181058a8efccf5946b01f02946a3a64801278883411625fa61c7e78f3d141d",
+    "405b60999354d5644b591e25a4baaa9935d692eeb0e025cc1a90726515f3d473",
+    "2fe1b0f1d11156372dec99ad9214cc71a3b59e15c59422f936dfe16781aeff15"
+   ],
+   "ms": 829.2680000013206,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I am struggling with adjusting section heights in the Wix Editor. I need assistance with this issue.",
+   "gold": [
+    "f9cf92b16b6d02aa90ad11d717bbd3f75ff35b0fd1b9f8043f751413ff06a7ef"
+   ],
+   "top5": [
+    "f9cf92b16b6d02aa90ad11d717bbd3f75ff35b0fd1b9f8043f751413ff06a7ef",
+    "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58",
+    "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb",
+    "75dba4f7b4602675735dcc63a86d7fc11c1b3005f66adfc2b4b346e7bf35dc7f",
+    "e7afd751c5080f7233f91a1af20788664786ef7cd347afbcd762a1500bd83d6a"
+   ],
+   "ms": 676.9209999984014,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How can I use the Toolbar and Layers Panel in the Wix Editor to adjust the positioning of my images?",
+   "gold": [
+    "75dba4f7b4602675735dcc63a86d7fc11c1b3005f66adfc2b4b346e7bf35dc7f",
+    "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5"
+   ],
+   "top5": [
+    "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5",
+    "75dba4f7b4602675735dcc63a86d7fc11c1b3005f66adfc2b4b346e7bf35dc7f",
+    "f8009fce0f6c3d810b16b24bca49ccf291576edd4da4c837cb18f3ae59f6710c",
+    "cf3aa9e503d4dd0a91ff1d8e9595ff4b70c9601cd36263b291bbc3d88afdda19",
+    "b77670e275cdd7c5e91793273623900dde53ecfaca6e91b029dad3ecad21ccd2"
+   ],
+   "ms": 675.0021000043489,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to undo the latest change in my site design.",
+   "gold": [
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1"
+   ],
+   "top5": [
+    "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1",
+    "4506cd230ca3a7b853c19b7854def3624f6b20381bd377d5119c4e0b115eeb10",
+    "a5f2f66b036c799d8983fa8f43d1d3c43b0288e4491855fd897a1aff14edc7d0",
+    "78a3e8024c159a21e3613171dc787af609ec0cd71214333a80cbe0e83912c11d",
+    "632ccd138068381151077aac6aaa6025e6f9d2b3c27421b407b8db2fdd08a27e"
+   ],
+   "ms": 814.6621999985655,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to unpublish my site on Wix using the Wix Editor.",
+   "gold": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "top5": [
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "6c922e656af3673a907e1b31c918d03b9344b8b98276be5572878ceaded15721",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "f010580c88fde71422fe1c8535b35c7060af3a5b4a34a2992e4209b21d66a090",
+    "6f06822050545a44b061a611db6a619cbc3eac59a271b77cbda70adeb63ed913"
+   ],
+   "ms": 754.1475999969407,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.",
+   "gold": [
+    "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072"
+   ],
+   "top5": [
+    "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072",
+    "138edfda7951a4662caa446eb94763aa3ad9588a82f7af9cd4ac657fcb4d6b0d",
+    "01bf05a59e5c4c0a444a6d45c80cca1e19a3be452368e449842fbbd97d990030",
+    "ef19b1f40e1ae5d10ef2f7b9de5f92c0d6371584dd4ba8d6d8273af406d94375",
+    "405b60999354d5644b591e25a4baaa9935d692eeb0e025cc1a90726515f3d473"
+   ],
+   "ms": 770.1004999980796,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need help adding a button with a link in the Wix Editor.",
+   "gold": [
+    "68ab3d953de53475aa5aac38c7e91c4c3db4364376bab1b1909747ffe2ddbeb1"
+   ],
+   "top5": [
+    "fc77f819a1aa63b79ce1da3773d855ad14d1469c0ecd351abed9a7645a8ee08a",
+    "bca0413a1b3b41ea23a11e5963d21433e02e636823a71a4a6388eaaa963abd18",
+    "fe6393d8648dd1a3b4c6c7ad77875a8ef43461242b2012d06ab287ff2c32e156",
+    "68ab3d953de53475aa5aac38c7e91c4c3db4364376bab1b1909747ffe2ddbeb1",
+    "cdbdff0da4acf7a773369a2ba993a949a28eed754664d8a9989475f0d1ba9340"
+   ],
+   "ms": 672.8060000023106,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im using the Wix website editor and Im experiencing free space on the edges of my site on larger screens. I need to understand why this is happening and how to correct it.",
+   "gold": [
+    "153d5a847abdb50f5a761f9051a4dd86544d59b3df8535dd1b0181fdad85b3ce"
+   ],
+   "top5": [
+    "153d5a847abdb50f5a761f9051a4dd86544d59b3df8535dd1b0181fdad85b3ce",
+    "667dcd07658af8763c000216a85bc77ccf530a11271c1c29f60f836c18ff9175",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "3402e1425bfde79f9cb39a5e78717264f8b33e2362adaeff1ec112b2ae918ed3",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90"
+   ],
+   "ms": 827.1145999970031,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I would like to change the text size.",
+   "gold": [
+    "708a5fa702a563c41598a4d2b446735e9e382ecec5b1e8a9b63a23c20fca6b47"
+   ],
+   "top5": [
+    "47eb289b5649c81f6ef883be4a82f427d8419dd70fc523fe2d7f77957a980cbf",
+    "708a5fa702a563c41598a4d2b446735e9e382ecec5b1e8a9b63a23c20fca6b47",
+    "4b374f79565cf473ce0fa4a9e08d62643e9bc1e1ecff4f97c627c441a68c35a8",
+    "cb7910d87c65e1ddbbe41f28b726bdf272224da9704b9a5fdf64972b823ff3a8",
+    "5af27f67c0509bbf23900cf27a4f8dbce91d3e24997fce01e71ce52654f9175d"
+   ],
+   "ms": 590.5994999993709,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I am inquiring about the steps to publish my website in the real world.",
+   "gold": [
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274"
+   ],
+   "top5": [
+    "aff981aa2d24b04bb5cbe543433ad2d400e3d97085bafd3b3cece3a3ff0d4463",
+    "b90e622132c5500a0993a952e8f7614094d046694ca72fcd3520ebf8fd8121ec",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "1e8707d2912b6c0c26ea506d28cb7ebfdf894faad3e02dbfa62b12385ec9e3ed",
+    "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044"
+   ],
+   "ms": 758.5300999999163,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "How can I edit a published website?",
+   "gold": [
+    "31b175af682a7a0437661ebdca352fb3a8bb648ca4b2c165ea92f9b6dc26b71f"
+   ],
+   "top5": [
+    "b90e622132c5500a0993a952e8f7614094d046694ca72fcd3520ebf8fd8121ec",
+    "c63bbb8dfcf509b579894b0c275713dcb9d00f548bc9d9057c365b4edd3668e6",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "6beaa15cf0c7d10349e1e0346014330977090a302b7f09306d05a00ee3851022",
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08"
+   ],
+   "ms": 776.6125999987707,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.09090909090909091,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 11.0
+  },
+  {
+   "question": "Im experiencing unwanted gaps at the bottom of my page when I publish it on the desktop version using the Wix Editor.",
+   "gold": [
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06"
+   ],
+   "top5": [
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "125b3d486c8930a07799bb7630bfe735abf599eb82254e4208108a2e00e6e662",
+    "fcb6dbe7f29b0f8e6ccf54ff1eb1331935ed5e1584e258dd8e94973effd8f77f",
+    "e8b7f7a67c538d2540e1e0f3a9514f94ed43726823186e8e08f5315ec6713b38",
+    "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb"
+   ],
+   "ms": 667.3651000019163,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.010638297872340425,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 94.0
+  },
+  {
+   "question": "I need info on third-party POS solutions that would work for businesses in the UK.",
+   "gold": [
+    "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8",
+    "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400"
+   ],
+   "top5": [
+    "0df6872a49be2cf3ff12b13bd7bcfcd45b502f8c679c2a693a425b1b3cdeb583",
+    "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa",
+    "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8",
+    "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400",
+    "bd517f61768155fbc14a3773cb2a636e2d8eac923e8196d2372b032878df0ae7"
+   ],
+   "ms": 907.7159999942523,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5706417189553201,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I would like to know how to set up all available POS solutions in the UK",
+   "gold": [
+    "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8",
+    "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400"
+   ],
+   "top5": [
+    "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8",
+    "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400",
+    "0df6872a49be2cf3ff12b13bd7bcfcd45b502f8c679c2a693a425b1b3cdeb583",
+    "3b890f1e01410ad9f955665ab365407b0991dbca6d4800967df848fb0f6fd0c1",
+    "ea2e34c209151fb5349bad6208601e150b807f6ee39ff412e57e69e0b2471da3"
+   ],
+   "ms": 572.2992999944836,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I am unable to open the Wix Editor on Google Chrome, even in incognito mode. This issue persists across different devices.",
+   "gold": [
+    "2c1cfbdffd686c067c718ba09df4f1be69152ef1944991c80ef7eee8502cc946"
+   ],
+   "top5": [
+    "2c1cfbdffd686c067c718ba09df4f1be69152ef1944991c80ef7eee8502cc946",
+    "e018dd96eabfdfcb8f7d58a10e55a47e5bb0392bb010c7564d40ff225e9c6b3a",
+    "a1cfb136252aea0f68e35ea1bd733a9dfd431b257d4167a8a0f7e924f1cbab90",
+    "138edfda7951a4662caa446eb94763aa3ad9588a82f7af9cd4ac657fcb4d6b0d",
+    "886b6a6820d3e2e8edc12d7d2bf6433f2ef0194d6f0ff0e1a6f3b203d56be93c"
+   ],
+   "ms": 800.807799998438,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but the \"Connect site to Google Chrome Console\" in the SEO Setup Checklist is still showing as incomplete.  Any ideas on what to do?\n\n\n",
+   "gold": [
+    "c104d7065faf024029b59ab7eebe751d7c7b4a7a4b613d377a90ee7bf266a12d",
+    "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45"
+   ],
+   "top5": [
+    "c104d7065faf024029b59ab7eebe751d7c7b4a7a4b613d377a90ee7bf266a12d",
+    "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45",
+    "b4b4bf7ed850d1f35b2e6bc5fe5b82e98cf5a1c8d42034b2d605c51f4a479495",
+    "7adbe284472823e1434568e3da9c1b1bfc12d7290bd268bf177d0860f268b32d",
+    "41f8df98b48fb03805d983bcfa0c3345b721ab8779fb50bec8c679ebb78c9859"
+   ],
+   "ms": 832.2484999953303,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn\u2019t showing up in Google searches, even for specific queries, and I\u2019ve checked that it\u2019s indexed and can be crawled. Any ideas on what to do?\n",
+   "gold": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506"
+   ],
+   "top5": [
+    "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45",
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "10c86b4c1191c205083e558d08109476d106e408a482a18452b147c469de6f34",
+    "457cea590ed9e23236f8bfecb4cf0704b9b5ce3dadab31ae858f67c16d759cee",
+    "c0f1c23e583a20a059cedde0cc669d8a107116b604f048e0306f6999bea9a9ef"
+   ],
+   "ms": 839.8342000000412,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.6309297535714575,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "How can I get a printed receipt for Wix Mobile POS.",
+   "gold": [
+    "bd86afd5b4d032ce688e73d1d115f85b9ab1c811e5f87b02ae6b2ddb8174a2db"
+   ],
+   "top5": [
+    "bd86afd5b4d032ce688e73d1d115f85b9ab1c811e5f87b02ae6b2ddb8174a2db",
+    "d0a9d4f19233a26e6922f1db7bb03adb0b53baa85e74be463dd0f0123cefda23",
+    "3f112a4df2c5a57cd6882883fea347eec59f44f4e8a387ede877cfaea491bf23",
+    "b47b0f4229040756f38cf57cfb7958931f6e63b1940fd5ae3f91e05a5e0002bf",
+    "001e3689b9a79e8dd5b2cad36c5b8f195e298ebb6acbf519bbdf5f4da85e9e75"
+   ],
+   "ms": 882.6879999978701,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to update the inventory for over 100 product selections with 3 different options each.",
+   "gold": [
+    "69d173b727fb562910b949feaa4c69f6d0281dd20c0bdbecbe7414b74915f2c5"
+   ],
+   "top5": [
+    "69d173b727fb562910b949feaa4c69f6d0281dd20c0bdbecbe7414b74915f2c5",
+    "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15",
+    "0ff6a114780726b38635d0b046ea503dc4f2a11be06c805ab31e2e613fdbc8de",
+    "4b0d39b1b924f1de650a14c78cf0c9af5734db5c051da69f52b97497689ea0f6",
+    "4048758c618b83b97daddf13784db03bdc7cc4c3c84e578acda9daf2f2ee6503"
+   ],
+   "ms": 788.1277999986196,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to completely remove the login bar and anything associated with it from my site.",
+   "gold": [
+    "21b52231b7ae64ad316d4558d1972af4e12c9986a8ba096e466f9e033e31eb9a"
+   ],
+   "top5": [
+    "6e858d81fc430adaf5f4fab45bad597e1503298103a5a7c39d641a1f0514e0ff",
+    "40993784887839063874e292a2260f936c4b8b2a7388ee817976a69c4e09f9e4",
+    "d8db0f6398253d45f88982d9e341558c4d320147abfff474c2f58027ef78e29f",
+    "21b52231b7ae64ad316d4558d1972af4e12c9986a8ba096e466f9e033e31eb9a",
+    "a1a6124b31d03dc97101e07db964e64723baae95d7d33c9989b2147189c5f2cb"
+   ],
+   "ms": 728.6864999987301,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "How can I set up a flat rate shipping fee in Wix Stores.",
+   "gold": [
+    "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8",
+    "72b0e7a5966ce8cf8a16163fecc8ee33133e4cc5e72b04d3e108f004c6e622c3"
+   ],
+   "top5": [
+    "cc9c98c147916014d57df6fb514b58d1554a70675e98ab8e7008344238b93ab9",
+    "b219e4427ccc214b75584b59eaeafbc1512c6a5ace32696f9a5dae4ebd1ae2c0",
+    "72b0e7a5966ce8cf8a16163fecc8ee33133e4cc5e72b04d3e108f004c6e622c3",
+    "7815fa67dfd35eaef1dafece617afa5afc9bbf23e5d38c8a0c02672f709dcf1b",
+    "571ab41fb9e80c99d0f10cfceae8b71ed3d426c5b13c9745655925b4161e8fd4"
+   ],
+   "ms": 841.6159999978845,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5249810332008933,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Im experiencing issues with the mobile view of my site. Elements are misplaced and some are overlapping.",
+   "gold": [
+    "8eb9087663e148864e022b06c70b4c81bda356bdf88cc2ba28dcf874ceff1d2c",
+    "386e74ab93c52d0695c73f765d338c795de37dffd976c98b932bcd6a89fc3248",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90"
+   ],
+   "top5": [
+    "386e74ab93c52d0695c73f765d338c795de37dffd976c98b932bcd6a89fc3248",
+    "bf67c1b509b9054396aaaa110d454136999d17332cb68a3a8b781074ed0386af",
+    "9f443389e1dc06a4137aa9985e56321467186c558ffa354918f295e851884b55",
+    "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90",
+    "2426a4669836a90cf5750b65dda00e30ea9840e7d56f19ce382b95747f1c4cc7"
+   ],
+   "ms": 807.4118000004091,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6713860725233041,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to connect the elements on my dynamic item page to the correct fields in my CMS collection. Im looking for guidance on how to do this in Editor.",
+   "gold": [
+    "79dc16843d8a0dfd5b12f8e260801c1f27e02c813cff37b75e04f023b01cee8c"
+   ],
+   "top5": [
+    "c61652b144d5dec0db6e776226d804c828912dc1ae3e73180cb6b8b31b2f3105",
+    "c8fee1be04325395109bb487220e1821264f6f55bcff5a68fa11d29539b6c59a",
+    "79dc16843d8a0dfd5b12f8e260801c1f27e02c813cff37b75e04f023b01cee8c",
+    "883ab0c454ab3287957abb1a624323e6095097ed5edc3e0f1cd657c2bbe9582f",
+    "7dea1216c61346a64477fd2d46a3ed61cb8da32526466905e577112e940341b4"
+   ],
+   "ms": 849.9093999998877,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I need to know how to prevent an item in my CMS collection from being published to my website before its completed while using the Wix Editor.",
+   "gold": [
+    "32b870b67f3290a2bc22e736b2e2e84c3e5837be7ee447d88bd4efb73d4e8b00"
+   ],
+   "top5": [
+    "32b870b67f3290a2bc22e736b2e2e84c3e5837be7ee447d88bd4efb73d4e8b00",
+    "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08",
+    "6544f3b1d55a4cef996359c2173f3b685fb5bcf9d5533bf3c5c77035f74c9fd3",
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "ec3f3a282b0049ec542625ff87d8c88de1c6a0e679519041710329ba84f0c865"
+   ],
+   "ms": 781.5308999997796,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble getting my dynamic list page to show items alphabetically on the published site, even though I have set up the sort conditions in the dataset settings.",
+   "gold": [
+    "3e67c7354f82374d09126f1c6dbbd0cc6faf8b4f4ffda2f9dd8dd941a94900ce"
+   ],
+   "top5": [
+    "c8fee1be04325395109bb487220e1821264f6f55bcff5a68fa11d29539b6c59a",
+    "bdd09c248261e2853757c8b29e53bb31402e7b99ab638a0ef95593c15a4cac51",
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+    "836d90df57667b7d9d93d514b7dd404e99ceeda54e6552603bc10bdd6d162f9a",
+    "f34cd0da71f7ad67307c45ae6e8690b36b07d5faf21736a72339aeb86940ee37"
+   ],
+   "ms": 935.7337999972515,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.16666666666666666,
+   "ndcg@10": 0.3562071871080222,
+   "first_gold_rank": 6.0
+  },
+  {
+   "question": "Im having trouble with my URL not indexing on Google. The URL inspection says the URL is available to Google and can be indexed, but its still not indexing.",
+   "gold": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506"
+   ],
+   "top5": [
+    "60e1dec59784efa50fa065950cb0f2a9e16a46fc00a3ed29f22bb86003167f52",
+    "97335afab79ec5eaf0aa1c30fd8ef9264d0b3c7b7e7df864e8657ffdc903eabc",
+    "457cea590ed9e23236f8bfecb4cf0704b9b5ce3dadab31ae858f67c16d759cee",
+    "c0f1c23e583a20a059cedde0cc669d8a107116b604f048e0306f6999bea9a9ef",
+    "59be6e01c77e5a8bdbdf3b5b01095fd33b34c22935b15bd08353f046492431b5"
+   ],
+   "ms": 845.7525999983773,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.14285714285714285,
+   "ndcg@10": 0.3333333333333333,
+   "first_gold_rank": 7.0
+  },
+  {
+   "question": "How users can check my calendar on the website?",
+   "gold": [
+    "bdcb95cf95836b146655fa214e21f1efbed7d11994679cba47d3b93230107c37"
+   ],
+   "top5": [
+    "e1c57d424980feec3ff77547e7c2111b535ad55acf457243072846f18a4084ef",
+    "2eaa8da75c9efc6891d9893a76a2c65373fe6f8963ccff49e74279e948e7dd3d",
+    "3aeb9d7b8d9a9289280fbac55cc41995f07de2ce3e71687040e443d2c802fbce",
+    "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+    "288bd71a1684e6958dc6e28dcb57217de8d7cb3a6138957374d50c0437d5089a"
+   ],
+   "ms": 516.4586999962921,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.02040816326530612,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 49.0
+  },
+  {
+   "question": "I want to know how to set up a table and connect it to my collection in Wix Studio.",
+   "gold": [
+    "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013"
+   ],
+   "top5": [
+    "6a704771422e261444c0ce785d5c66782839b684df574f878763c40e34d379ba",
+    "7dea1216c61346a64477fd2d46a3ed61cb8da32526466905e577112e940341b4",
+    "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013",
+    "bfea4b80bdf769ab6fab69e9af1957a5b56ba9e96edb45674982aca7ec2f6f9b",
+    "380c51641aabc2936b63a6bfeb2de9ce9820c21c139c91693b1a11bfb9cc6352"
+   ],
+   "ms": 884.9817000009352,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "I want to add and format text in a Rich Text field in the CMS.",
+   "gold": [
+    "80fcb5fecede003f96127d01abb7581d7064e1794c279cb679d2df6fa20085e6"
+   ],
+   "top5": [
+    "80fcb5fecede003f96127d01abb7581d7064e1794c279cb679d2df6fa20085e6",
+    "63f69cd28b215dba0fd2766f18f00735f71b8c005bec6bcfa88bbef4adf72a5c",
+    "c81d2c6d287492054c16f0b45602e1250e6b00be5d4ddcd254420591b607e0d3",
+    "d804eefee52aefbea658d01667f067ad5a74398da72e9d204fdc2101ac35f223",
+    "c3108db30ee81bb421fe9013f9474cacf201ee6d565e870c281420461cf183c9"
+   ],
+   "ms": 902.8887999957078,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im looking for the autoplay toggle for a video.",
+   "gold": [
+    "0818abadd5ad83b3f396db90f9b5720cda7b873449c63b9e0518e668992f8545",
+    "b4b30ce184e3ca7b78c04b615831ebaee8d5a029b95c2ea42fb30bdb2262e697"
+   ],
+   "top5": [
+    "0818abadd5ad83b3f396db90f9b5720cda7b873449c63b9e0518e668992f8545",
+    "03c028d6a24d33eb7a49567cfa7f9633bb1f1e74b5fe215cd533140640d3e856",
+    "dfb29c98021a4743ff10fc3c994eb561abe7af6e3e91fb213eeccdc2db7a820f",
+    "7f86cb2456b838fac68dd9024672af259ad782216c8fc8e7cfb6f5b40fb73d97",
+    "b2981dfbf7bb55661d320cee0fbd271ae8ebe6d27938228f53318f795d88bae4"
+   ],
+   "ms": 820.8809999996447,
+   "recall_any@1": 1.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 0.6131471927654584,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to create a new domain name and website with Wix.",
+   "gold": [
+    "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b"
+   ],
+   "top5": [
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+    "4ed3a4edb26ebfe461fc0e1672cf79e73f4258d10ad6ed283c6decbdf57e445c",
+    "cf6bab02097f612b9037212b4466a5e775f50962fa391e0882e1cc7dbdab1dfb",
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8"
+   ],
+   "ms": 841.6212999945856,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.5,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 2.0
+  },
+  {
+   "question": "I want to customize the email template for my thank you emails in automations.",
+   "gold": [
+    "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a"
+   ],
+   "top5": [
+    "033ef2db166c000f23cfe35b383fdd293eea3bcb99c443adb0b06e512e700d1e",
+    "0b612a39f15e80475a70a258ce458856413d4ab1b19b30ab2dd122a4e9c10e19",
+    "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a",
+    "bc82c3c0960250a3f5f5510bd660210fe38ab5a8111d4cb9ccdf8a3355b2ae17",
+    "ac8d3a165449b001cc93503cf53bd76bf8084933d7c60902a493e16f5e9328e2"
+   ],
+   "ms": 814.7738999978174,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Im experiencing an issue with a strangely large space between the footer and the bottom of the page that cannot be fixed.",
+   "gold": [
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37"
+   ],
+   "top5": [
+    "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+    "125b3d486c8930a07799bb7630bfe735abf599eb82254e4208108a2e00e6e662",
+    "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37",
+    "fcb6dbe7f29b0f8e6ccf54ff1eb1331935ed5e1584e258dd8e94973effd8f77f",
+    "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb"
+   ],
+   "ms": 721.2656000046991,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.5,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.",
+   "gold": [
+    "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5"
+   ],
+   "top5": [
+    "b4a8c1564e67ce5823e1ffcf1c7019f0cb5a7c8006f741c3f05a40f7e29de17a",
+    "cf3aa9e503d4dd0a91ff1d8e9595ff4b70c9601cd36263b291bbc3d88afdda19",
+    "929c2196ff712329e76515643b314c0aca00e1e554d568ee32295e2532f90af6",
+    "838544fcb118f1c659b81372b462d77fc2150f7ce4cc085f3dd4ea77aa21d2ec",
+    "f8009fce0f6c3d810b16b24bca49ccf291576edd4da4c837cb18f3ae59f6710c"
+   ],
+   "ms": 817.9768999980297,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.1111111111111111,
+   "ndcg@10": 0.3010299956639812,
+   "first_gold_rank": 9.0
+  },
+  {
+   "question": "Im having trouble updating a PDF on my website using the dashboard CMS. After replacing the PDF in the collection, it doesnt update on the website. I need guidance on enabling sandbox collections and syncing them with live collections to resolve this issue.",
+   "gold": [
+    "bf96e8499d7d40177f154c45cd2a0d6b030ce05011680f948720cac228907870"
+   ],
+   "top5": [
+    "bf96e8499d7d40177f154c45cd2a0d6b030ce05011680f948720cac228907870",
+    "95117fe82ec4907897c4130bb88cab9c41e55a8c27cf092a15930f74c80966df",
+    "c67fd4534311f2618de96dfa7e3ad92e69102baed03fdd3900382f006695bbfe",
+    "dc140252fede91aac29607c32017601f789c536a1934a048edc4fa3763e8b46a",
+    "b59b43bd54ac99c7ab6426e9e19b8449ece6830f83c5a2da19e0f1f3182abd13"
+   ],
+   "ms": 875.8678000012878,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "How does the pricing for Google Ads work?",
+   "gold": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd"
+   ],
+   "top5": [
+    "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd",
+    "0e53b10cffbd6fc898458bcd5a45b17035fc8a6a1d5f47d3eed3a3045c2d0a11",
+    "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855",
+    "f463eff60be3ca4de6d9c9c4fb3cb3e1fd3db2e246d4365209785cd7c9dbdb4e",
+    "ba15759258ad68550c01c7a4e766c6d64f5d2efa25b43dd850b9c71848c2bcfe"
+   ],
+   "ms": 840.2261000010185,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I want to retry a subscription payment using the same card.",
+   "gold": [
+    "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597"
+   ],
+   "top5": [
+    "428356e4448822ac2daf47dab1c15d470369ef3502e9a4b128cc542372e7d28b",
+    "6b1c9fd8d22289a705acc8666e053ef82aa778e1b020154edd9149807d3883db",
+    "b7835006b407139fe8541e1162533a7b2b9cf3be3c3bf0d10211f52ae22cb20c",
+    "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597",
+    "05faa31b57e5221a3f3a1483fa5f146a56cf8546024841cfeae5d7c48c821793"
+   ],
+   "ms": 793.5790999981691,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "My website isnt showing up on Google. I checked if its indexed and nothing showed up. I need help with allowing search engines to index my site and submitting my sitemap to Google.",
+   "gold": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506"
+   ],
+   "top5": [
+    "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506",
+    "c0f1c23e583a20a059cedde0cc669d8a107116b604f048e0306f6999bea9a9ef",
+    "3dd7c171213c36e197900fbbfe5c40faeddb256e9cef85e3133dc6d5d349130c",
+    "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617",
+    "97335afab79ec5eaf0aa1c30fd8ef9264d0b3c7b7e7df864e8657ffdc903eabc"
+   ],
+   "ms": 895.4250999959186,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "Im having trouble verifying my business Wix Account to receive payments. The error message says my company couldnt be verified based on the Company number I provided. Its asking me to re-enter the Company number and upload a matching company document.",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "top5": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "b7a22176a4173e2a1edcb286710965d8c1c2afc70533d49c7607f210bc3d9c62",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25"
+   ],
+   "ms": 921.3994000019738,
+   "recall_any@1": 1.0,
+   "recall_all@1": 1.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 1.0,
+   "ndcg@10": 1.0,
+   "first_gold_rank": 1.0
+  },
+  {
+   "question": "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.",
+   "gold": [
+    "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+    "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6"
+   ],
+   "top5": [
+    "8400e2fd6038b1af2e3b62717cdb6f14e56efa166957a2e6f553bf0cfda632b3",
+    "c2d8292daa2283ff8c10427fdafa08477bc7eeb2f8520d144005e040943537d1",
+    "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+    "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+    "4eef3d147ee91fcde07bab055ecdf72adeb38851b7612de6419aa71122126bf0"
+   ],
+   "ms": 809.1566000002786,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg@10": 0.3065735963827292,
+   "first_gold_rank": 3.0
+  },
+  {
+   "question": "Im having trouble resizing the image and adding text to a new section I added to my site on Wix editor.",
+   "gold": [
+    "cb6b0342764eae6b79f220a5c257bd78c798cf2d3bb048b30f513593a44cd99c"
+   ],
+   "top5": [
+    "c1f01125813f688c543e478437a187b5d6383df064c054481414ea5c1ecfceb8",
+    "033604372233568d938eab0688f5670f7f3319bcede80c4636af89836ad353c6",
+    "82536ac2af6aa83c87762d382aa1e3d223101ddaca264de4e98e7d229b15e398",
+    "cb6b0342764eae6b79f220a5c257bd78c798cf2d3bb048b30f513593a44cd99c",
+    "b7f4abb7e02c7ba688a83a945b8bffaa403b07f0fa0862c3ba23268a519b91cb"
+   ],
+   "ms": 693.0232000013348,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.25,
+   "ndcg@10": 0.43067655807339306,
+   "first_gold_rank": 4.0
+  },
+  {
+   "question": "Im having a glitch on my site where the text on one of my menu items wont update.",
+   "gold": [
+    "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26"
+   ],
+   "top5": [
+    "afb7c53784f208dafc7c40cf5206776b38f6384a124cd0965e20b43479ace28a",
+    "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+    "bf67c1b509b9054396aaaa110d454136999d17332cb68a3a8b781074ed0386af",
+    "d7113791e44cd37735438840a7ffa14c24a38e862b214af542841a649b658fbc",
+    "0ba57290fa7aac5e24f02051a0e5a5608cc17b85aae57ecd3d1f2752f660bae3"
+   ],
+   "ms": 856.9006999969133,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 0.0,
+   "recall_all@20": 0.0,
+   "mrr": 0.02702702702702703,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 37.0
+  },
+  {
+   "question": "I want to start a new website design from scratch using the Wix Editor.",
+   "gold": [
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8"
+   ],
+   "top5": [
+    "a138c220cb83fd01c8dca4487bd03b2cfdbe552416f0565cbf9440dcdbeb25d9",
+    "c056eb61b233ce7a4987d6f8a2a980cacf9cd44259bd62dda43b6a885439c3f6",
+    "31b175af682a7a0437661ebdca352fb3a8bb648ca4b2c165ea92f9b6dc26b71f",
+    "e6a6890795a7d513fa84dbd128ee2efde7db0ccaaadcbf489b64e192b8b7a182",
+    "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8"
+   ],
+   "ms": 751.519700002973,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 1.0,
+   "recall_all@5": 1.0,
+   "recall_any@10": 1.0,
+   "recall_all@10": 1.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.2,
+   "ndcg@10": 0.38685280723454163,
+   "first_gold_rank": 5.0
+  },
+  {
+   "question": "Im trying to remove a menu from the header of my Wix site.",
+   "gold": [
+    "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa"
+   ],
+   "top5": [
+    "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26",
+    "d7113791e44cd37735438840a7ffa14c24a38e862b214af542841a649b658fbc",
+    "664fcf98c2f6ed45d453021c4dfe79e7a9f4efa30449fa3f451a3dab87e2761b",
+    "02e5d32aeeac7ae9c8544f8bb9dfc4ebb96f62b48df0b8ae00dd129776805281",
+    "52c493a088a8a48fe35b44425fef2735a350f6fb2fc928f53c45af1f74503826"
+   ],
+   "ms": 773.1972000037786,
+   "recall_any@1": 0.0,
+   "recall_all@1": 0.0,
+   "recall_any@5": 0.0,
+   "recall_all@5": 0.0,
+   "recall_any@10": 0.0,
+   "recall_all@10": 0.0,
+   "recall_any@20": 1.0,
+   "recall_all@20": 1.0,
+   "mrr": 0.07692307692307693,
+   "ndcg@10": 0.0,
+   "first_gold_rank": 13.0
+  }
+ ]
+}

@@ -13,4 +13,11 @@ wheels/
 .env
 data/
 indexes/
-runs/
+cache/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# local tool settings
+.claude/
