@@ -61,3 +61,13 @@ didn't, and why. Numbers name the run file they come from.
 - **Added:** `highlight` finds the closest sentence in the cited chunk with the local embedding
   model. All sentences of an answer share two GPU batches, instead of two passes per sentence.
 - **Limit:** the verifier is an LLM and was not checked against human labels.
+
+## Task 1: headline configs re-measured (2026-12-28)
+
+- **Did:** ran dense, bm25, rrf, +minilm and +bge on both sets in one session, on mains power, at
+  commit `2d15f5a`. Runs: `runs/retrieval/<set>/`.
+- **Result:** all metrics and all top-5 lists are identical to the stored ones. Median latency on
+  ExpertWritten: bm25 11 ms, dense 110, rrf 138, +minilm 384, +bge 896.
+- **Didn't work first time:** a disk scan I started overlapped the ExpertWritten +bge and +minilm
+  runs, so those two were repeated.
+- **Also:** `git_sha()` now ignores `runs/`. Without that, saving one run marked the next `-dirty`.

@@ -18,6 +18,25 @@ Config names are `method|chunker|text source`. `article` = one chunk per article
 - Splitting into sections and cleaning the text added 8 points over the paper-style dense setup. The paired test says this is real, not luck (p = 0.005).
 - On the Simulated set the same change gave +2.5 points, which is within noise (the confidence interval crosses zero). It depends on the queries, which is the point of measuring.
 
+## Latency, re-measured in one session
+
+The five configs the app offers were re-measured back to back on 2026-12-28 (commit `2d15f5a`, laptop on mains
+power). Every retrieval metric and every top-5 list came out identical to the first runs, so only the timings
+changed. These replace the latency figures of those five configs in the Step 4 tables below; all other latencies in this report are
+from the original sessions and should not be compared with them.
+
+| config | ExpertWritten p50 / p95 ms | Simulated p50 / p95 ms |
+|---|---|---|
+| bm25 | 11 / 12 | 8 / 9 |
+| dense | 110 / 137 | 145 / 173 |
+| rrf | 138 / 187 | 118 / 156 |
+| dense+minilm | 384 / 492 | 361 / 484 |
+| dense+bge | 896 / 1005 | 850 / 926 |
+
+Dense took 110 ms on one set and 145 ms on the other with the same code, minutes apart. Differences of that size
+(such as dense against rrf) are machine noise. The rerankers' extra time is far larger than that.
+The two ExpertWritten reranker runs were repeated once, because a disk scan had overlapped the first attempt.
+
 ## expertwritten (200 queries)
 
 | config | recall_any@5 | recall_all@5 | recall_any@20 | MRR | nDCG@10 | p50 ms |
@@ -69,25 +88,26 @@ Paired difference, `dense|section|html` minus `dense|article|contents`:
 All four variants share the best baseline: section chunks, cleaned text. `rrf` fuses the BM25 and dense
 rankings with Reciprocal Rank Fusion (k = 60). `+minilm` / `+bge` take dense's top 30 chunks and re-sort them
 with a cross-encoder (`cross-encoder/ms-marco-MiniLM-L6-v2`, 22M params; `BAAI/bge-reranker-v2-m3`, 568M, bf16, max 512 tokens),
-then append the rest of the dense ranking. Latencies are p50 / p95 per query on the RTX 3050.
+then append the rest of the dense ranking. Latencies are p50 / p95 per query on the RTX 3050,
+re-measured in one session on 2026-12-28, commit `2d15f5a`.
 
 ### ExpertWritten
 
 | config | any@5 | all@5 | any@20 | mrr | ndcg@10 | p50 / p95 ms |
 |---|---|---|---|---|---|---|
-| dense (baseline) | 0.830 [0.78, 0.88] | 0.705 [0.64, 0.77] | 0.955 [0.93, 0.98] | 0.605 [0.55, 0.66] | 0.647 [0.60, 0.69] | 123 / 154 |
-| rrf | 0.780 [0.72, 0.83] | 0.675 [0.61, 0.74] | 0.945 [0.91, 0.97] | 0.567 [0.52, 0.62] | 0.605 [0.56, 0.65] | 166 / 191 |
-| dense+minilm | 0.780 [0.72, 0.83] | 0.680 [0.61, 0.74] | 0.945 [0.91, 0.97] | 0.558 [0.51, 0.61] | 0.607 [0.56, 0.65] | 284 / 379 |
-| dense+bge | 0.840 [0.79, 0.89] | 0.690 [0.62, 0.76] | 0.950 [0.92, 0.98] | 0.609 [0.56, 0.66] | 0.649 [0.60, 0.69] | 815 / 923 |
+| dense (baseline) | 0.830 [0.78, 0.88] | 0.705 [0.64, 0.77] | 0.955 [0.93, 0.98] | 0.605 [0.55, 0.66] | 0.647 [0.60, 0.69] | 110 / 137 |
+| rrf | 0.780 [0.72, 0.83] | 0.675 [0.61, 0.74] | 0.945 [0.91, 0.97] | 0.567 [0.52, 0.62] | 0.605 [0.56, 0.65] | 138 / 187 |
+| dense+minilm | 0.780 [0.72, 0.83] | 0.680 [0.61, 0.74] | 0.945 [0.91, 0.97] | 0.558 [0.51, 0.61] | 0.607 [0.56, 0.65] | 384 / 492 |
+| dense+bge | 0.840 [0.79, 0.89] | 0.690 [0.62, 0.76] | 0.950 [0.92, 0.98] | 0.609 [0.56, 0.66] | 0.649 [0.60, 0.69] | 896 / 1005 |
 
 ### Simulated
 
 | config | any@5 | all@5 | any@20 | mrr | ndcg@10 | p50 / p95 ms |
 |---|---|---|---|---|---|---|
-| dense (baseline) | 0.700 [0.64, 0.76] | 0.615 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.503 [0.45, 0.56] | 0.550 [0.50, 0.60] | 146 / 185 |
-| rrf | 0.690 [0.62, 0.76] | 0.625 [0.56, 0.69] | 0.880 [0.83, 0.93] | 0.516 [0.46, 0.57] | 0.554 [0.50, 0.61] | 163 / 206 |
-| dense+minilm | 0.680 [0.61, 0.74] | 0.615 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.510 [0.46, 0.56] | 0.561 [0.51, 0.61] | 285 / 374 |
-| dense+bge | 0.680 [0.61, 0.74] | 0.610 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.524 [0.47, 0.58] | 0.581 [0.53, 0.63] | 791 / 899 |
+| dense (baseline) | 0.700 [0.64, 0.76] | 0.615 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.503 [0.45, 0.56] | 0.550 [0.50, 0.60] | 145 / 173 |
+| rrf | 0.690 [0.62, 0.76] | 0.625 [0.56, 0.69] | 0.880 [0.83, 0.93] | 0.516 [0.46, 0.57] | 0.554 [0.50, 0.61] | 118 / 156 |
+| dense+minilm | 0.680 [0.61, 0.74] | 0.615 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.510 [0.46, 0.56] | 0.561 [0.51, 0.61] | 361 / 484 |
+| dense+bge | 0.680 [0.61, 0.74] | 0.610 [0.55, 0.68] | 0.915 [0.88, 0.95] | 0.524 [0.47, 0.58] | 0.581 [0.53, 0.63] | 850 / 926 |
 
 ### Paired differences vs the dense baseline (variant minus dense)
 
@@ -104,8 +124,8 @@ then append the rest of the dense ranking. Latencies are p50 / p95 per query on 
 
 - **RRF** makes expert-question ranking measurably worse (nDCG@10 −0.042, p = 0.04). BM25 is the weaker
   voter (any@5 0.54 vs 0.70 on Simulated), and RRF gives it an equal vote. This is the same lesson as the 2025 prototype.
-- **MiniLM** (a small reranker trained on web search) trends worse on expert questions and doubles latency.
-- **bge-reranker-v2-m3** is roughly neutral, with a small nDCG gain on Simulated that is within noise, at about 5.5× the latency.
+- **MiniLM** (a small reranker trained on web search) trends worse on expert questions and takes 2.5 to 3.5 times as long.
+- **bge-reranker-v2-m3** is roughly neutral, with a small nDCG gain on Simulated that is within noise, at 6 to 8 times the latency.
 - The gap the reranker was meant to close is real: the gold article sits in the top 20 for 91.5–95.5% of questions
   but in the top 5 for only 70–83%. Re-sorting 30 chunks with these off-the-shelf cross-encoders does not close it.
   Open checks: how often the gold article is inside the 30 candidates at all; truncation at 512 tokens; and the candidate
