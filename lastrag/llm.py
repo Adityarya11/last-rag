@@ -190,7 +190,7 @@ class LLM:
         response, ms = self._with_retries(model, call)
         result = _result(model, response.text or "", response.usage_metadata, ms)
         if not result.text.strip():
-            raise EmptyResponse(model)
+            raise EmptyResponse(f"{model}: empty reply")
         if _finished(response):
             self._store(key, result)
         return result
@@ -289,7 +289,7 @@ class TokenStream:
 
         text = "".join(pieces)
         if not text.strip():
-            raise EmptyResponse(self._model)
+            raise EmptyResponse(f"{self._model}: empty reply")
         result = _result(self._model, text, final.usage_metadata, _ms_since(start))
         if _finished(final):
             self._llm._store(self._key, result)
@@ -305,7 +305,7 @@ class TokenStream:
         )
         first = next(chunks, None)
         if first is None:
-            raise EmptyResponse(self._model)
+            raise EmptyResponse(f"{self._model}: empty reply")
         return start, first, chunks
 
 
@@ -356,7 +356,7 @@ def _ms_since(start: float) -> float:
 def _failure(model: str, e: Exception) -> Exception:
     """The error to show callers: one of ours if waiting could help, else e itself."""
     if isinstance(e, httpx2.TransportError) or e.code >= 500:
-        return ModelUnavailable(f"{model}: {type(e).__name__}")
+        return ModelUnavailable(f"{model}: overloaded or not responding")
     if e.code != 429:
         return e
     for detail in _error_details(e):

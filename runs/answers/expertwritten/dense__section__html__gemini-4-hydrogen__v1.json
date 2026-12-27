@@ -1,0 +1,635 @@
+{
+ "config": {
+  "method": "dense",
+  "reranker": "off"
+ },
+ "config_name": "dense|section|html",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "v1",
+ "qa_set": "expertwritten",
+ "git": "04d0eb7",
+ "prices": {
+  "gemini-4-hydrogen": [
+   1.5,
+   7.5
+  ],
+  "gemini-3.5-flash-lite": [
+   0.3,
+   2.5
+  ],
+  "gemini-decision-1": [
+   0.1,
+   0.0
+  ]
+ },
+ "prices_checked": "2026-12-27",
+ "updated": "2026-12-27T18:59:44+00:00",
+ "summary": {
+  "n": 5,
+  "n_answered": 3,
+  "n_unverified_units": 0,
+  "metrics": {
+   "gate_refusal_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "not_covered_rate": {
+    "mean": 0.4,
+    "lo": 0.0,
+    "hi": 0.8,
+    "n": 5
+   },
+   "invalid_citation_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 3
+   },
+   "uncited_unit_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 3
+   },
+   "cited_gold_rate": {
+    "mean": 0.6666666666666666,
+    "lo": 0.0,
+    "hi": 1.0,
+    "n": 3
+   },
+   "supported_unit_rate": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 3
+   },
+   "token_f1": {
+    "mean": 0.2827334056384336,
+    "lo": 0.14285714285714288,
+    "hi": 0.358974358974359,
+    "n": 3
+   }
+  },
+  "latency_ms": {
+   "total": {
+    "p50": 123772.20569997735,
+    "p95": 189226.26713999634,
+    "n": 5
+   },
+   "embed": {
+    "p50": 145.77060000010533,
+    "p95": 222.87408000265714,
+    "n": 5
+   },
+   "retrieve": {
+    "p50": 104.6072999961325,
+    "p95": 109.88282000616891,
+    "n": 5
+   },
+   "gate": {
+    "p50": 0.0,
+    "p95": 0.0,
+    "n": 5
+   },
+   "generate": {
+    "p50": 122189.18409999606,
+    "p95": 188792.47866000078,
+    "n": 5
+   },
+   "parse": {
+    "p50": 0.1934999891091138,
+    "p95": 0.37899000017205253,
+    "n": 3
+   },
+   "verify": {
+    "p50": 708.7859000021126,
+    "p95": 844.4819599928451,
+    "n": 3
+   },
+   "highlight": {
+    "p50": 504.8493999929633,
+    "p95": 648.2711500000732,
+    "n": 3
+   }
+  },
+  "paid_equiv_usd_per_query": 0.004211
+ },
+ "queries": [
+  {
+   "question": "Can I start accepting payments on my site while my Wix Payments account is still under verification?",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "answer": "Yes, you can start accepting payments on your site using Wix Payments almost immediately, even if you have not yet completed the account setup or verification process [S2][S3]. Customers can complete their purchases, but you cannot receive payouts to your bank account until your account is verified [S1][S2]. You have 30 days from the time of the first transaction on your site to complete the account setup or verification process, or your Wix Payments account will be suspended and you will not be able to accept payments [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8497337102890015,
+   "source_articles": [
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa",
+    "31b97d3905a8f2e0932b41059c44be3b41fe05b51a3df889e9f3d9b58adb0a80"
+   ],
+   "cited_articles": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1"
+   ],
+   "markers": 5,
+   "invalid": 0,
+   "claims": 3,
+   "uncited": 0,
+   "supported": 3,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.358974358974359,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 159.98599999875296,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 105.74530000303639,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 67249.86219999846,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "input_tokens": 1381,
+     "output_tokens": 503,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.005844
+    },
+    {
+     "stage": "parse",
+     "ms": 0.39960000140126795,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 708.7859000021126,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "input_tokens": 1138,
+     "output_tokens": 63,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0004988999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 664.2069000008632,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 68888.98590000463,
+    "llm_calls": 2,
+    "input_tokens": 2519,
+    "output_tokens": 566,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0063429
+   }
+  },
+  {
+   "question": "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?",
+   "gold": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43"
+   ],
+   "answer": "Yes, you receive the 1 year free domain voucher with the initial purchase of selected yearly or multi-year Premium or Studio plans [S2]. After purchasing your plan, you can go to the Premium Vouchers page in your Wix account to see and claim your vouchers [S2]. Your voucher must be redeemed within 2 months of purchasing your plan [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8395770192146301,
+   "source_articles": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "c2a394bae152f6f8a493a0f5b7e1466b2fe18601f47ce400ec8aee568cfe78b8",
+    "e963147d4ac6765262c56742201c2b11d96b049911518ebac8d0848557c0e32a",
+    "d0e6d5da32a73f520316172effaeaf0ae8bceebce585922691a9c82cb2a909dd"
+   ],
+   "cited_articles": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada"
+   ],
+   "markers": 3,
+   "invalid": 0,
+   "claims": 3,
+   "uncited": 0,
+   "supported": 3,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.3463687150837989,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 238.59610000363318,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 104.6072999961325,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 175828.50969999708,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "input_tokens": 1002,
+     "output_tokens": 348,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.004113
+    },
+    {
+     "stage": "parse",
+     "ms": 0.1934999891091138,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 633.9873999968404,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "input_tokens": 391,
+     "output_tokens": 63,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0002748
+    },
+    {
+     "stage": "highlight",
+     "ms": 372.75330000557005,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 177178.64729998837,
+    "llm_calls": 2,
+    "input_tokens": 1393,
+    "output_tokens": 411,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.004387800000000001
+   }
+  },
+  {
+   "question": "I'm want to know how much it would cost to upgrade my email plan.",
+   "gold": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8"
+   ],
+   "answer": "I couldn't find this in the Wix help center articles I have, so I won't guess.",
+   "gate_refused": false,
+   "not_covered": true,
+   "best_similarity": 0.7689977884292603,
+   "source_articles": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8",
+    "352943a1ba104aa2e2985607b96f3aa09a7eb187c4a7b07b7325025c23a4aab8",
+    "12f5398c4638fbd76907fc24a3caafb5454dd89bcf36d2c3686758485e8a51d3",
+    "bd7a11efd8281971bfcc3c13059361defe7124963a6b75c37aacc1b626fd0868",
+    "e7a4a0d9f1cbd76a257ffb4226fbd5aeab995dbdfac1d619f7e9d10fd432c244"
+   ],
+   "cited_articles": [],
+   "markers": 0,
+   "invalid": 0,
+   "claims": 0,
+   "uncited": 0,
+   "supported": 0,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": null,
+   "token_f1": null,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 133.24679999641376,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 71.45440000022063,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 192033.4709000017,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "input_tokens": 681,
+     "output_tokens": 219,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.002664
+    }
+   ],
+   "totals": {
+    "ms": 192238.17209999834,
+    "llm_calls": 1,
+    "input_tokens": 681,
+    "output_tokens": 219,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.002664
+   }
+  },
+  {
+   "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+   "gold": [
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+    "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9"
+   ],
+   "answer": "Yes, you can sell a service as a product by going to Products in your site's dashboard, clicking +New Product, and selecting Physical product [S2]. You can then enter the service name, description, and price, and click Save [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.834834635257721,
+   "source_articles": [
+    "97ce3bd714def2b1be299cc26c47a94325307a3e9f3d81193bd4ff1fa6ec002c",
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "0adb4a4221072e99f5bb2e61eb3bc324ab6d386629e9d8c4614480390444b34a",
+    "e47dc2a17ee48c069b43ccb2fbfc440d6558e7f0e2abd53b121cdb59d35c68fe",
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51"
+   ],
+   "cited_articles": [
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04"
+   ],
+   "markers": 2,
+   "invalid": 0,
+   "claims": 2,
+   "uncited": 0,
+   "supported": 2,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": false,
+   "token_f1": 0.14285714285714288,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 138.00930000434164,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 80.50299999740673,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 122189.18409999606,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "input_tokens": 1303,
+     "output_tokens": 286,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0040995
+    },
+    {
+     "stage": "parse",
+     "ms": 0.10059999476652592,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 859.5592999918154,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "input_tokens": 606,
+     "output_tokens": 43,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.00028929999999999993
+    },
+    {
+     "stage": "highlight",
+     "ms": 504.8493999929633,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 123772.20569997735,
+    "llm_calls": 2,
+    "input_tokens": 1909,
+    "output_tokens": 329,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0043888
+   }
+  },
+  {
+   "question": "How can I add discounts to my service prices when customers pay for a plan?",
+   "gold": [
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418"
+   ],
+   "answer": "I couldn't find this in the Wix help center articles I have, so I won't guess.",
+   "gate_refused": false,
+   "not_covered": true,
+   "best_similarity": 0.7809145450592041,
+   "source_articles": [
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418",
+    "533cfd5834c9899cc617303c436760665cd3a454e9b58012d26931214741b270",
+    "3f18e67ea2bccc600c1e980728eaaf0ac1f6d5a479c746659b71dc335a69610d",
+    "8836700905e243988bf04c4487700a6b13d5e1bb1bd52a897cf5c3c12d212ef3",
+    "b0aee6bc345dbc77655c197e9f76ff71376890fce5993df413dbb60e9942df77"
+   ],
+   "cited_articles": [],
+   "markers": 0,
+   "invalid": 0,
+   "claims": 0,
+   "uncited": 0,
+   "supported": 0,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": null,
+   "token_f1": null,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 145.77060000010533,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 110.91720000695204,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 72830.9492000044,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "input_tokens": 1106,
+     "output_tokens": 215,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0032715
+    }
+   ],
+   "totals": {
+    "ms": 73087.63700001145,
+    "llm_calls": 1,
+    "input_tokens": 1106,
+    "output_tokens": 215,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0032715
+   }
+  }
+ ]
+}

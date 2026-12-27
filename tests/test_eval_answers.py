@@ -1,3 +1,6 @@
+import json
+import time
+
 import pytest
 
 from lastrag.data import QA
@@ -117,3 +120,27 @@ def test_parallel_questions_are_saved_in_their_original_order(tmp_path):
     run, finished = evaluate(FakePipeline(), QUESTIONS, path, {}, workers=3)
     assert finished
     assert [q["question"] for q in run["queries"]] == ["q0", "q1", "q2"]
+
+
+class SlowFirstQuestion(FakePipeline):
+    """q0 waits until another answer has been written to the run file."""
+
+    def __init__(self, path):
+        super().__init__()
+        self.path = path
+        self.saved_early = False
+
+    def run(self, message, history, config, eval_mode):
+        deadline = time.monotonic() + 5
+        while message == "q0" and not self.saved_early and time.monotonic() < deadline:
+            self.saved_early = self.path.exists()
+            time.sleep(0.01)
+        yield from super().run(message, history, config, eval_mode)
+
+
+def test_an_answer_is_saved_while_a_slower_one_is_still_running(tmp_path):
+    path = tmp_path / "run.json"
+    pipeline = SlowFirstQuestion(path)
+    evaluate(pipeline, QUESTIONS, path, {}, workers=2)
+    assert pipeline.saved_early
+    assert len(json.loads(path.read_text(encoding="utf-8"))["queries"]) == 3

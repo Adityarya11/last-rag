@@ -325,7 +325,7 @@ def _totals(traces: list[StageTrace]) -> dict:
 def _error_message(e: Exception) -> str:
     if isinstance(e, errors.APIError):
         return f"Gemini refused the request ({e.code} {e.status})"
-    return f"{type(e).__name__}: {e}"
+    return str(e)
 
 
 def _ms_since(start: float) -> float:

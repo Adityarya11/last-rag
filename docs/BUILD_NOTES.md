@@ -109,3 +109,15 @@ didn't, and why. Numbers name the run file they come from.
   rewritten; bm25, rrf, bge and minilm each change the sources.
 - **Seen live:** hydrogen timed out on one question and flash-lite answered instead, as designed.
 - The first question with a reranker is slow, because that is when its model loads.
+
+## Task 12: chat page (2026-12-28)
+
+- **Added:** `frontend/` (Vite, React, TypeScript, Tailwind). The chat streams the answer, shows
+  citation chips and a check mark per sentence, highlights the source passage on click, and draws
+  the trace as a waterfall.
+- **npm, not pnpm:** pnpm isn't installed on this machine and npm is. Build with
+  `npm --prefix frontend run build`.
+- **Watch out:** Python counts characters, JavaScript counts UTF-16 units. One emoji in an article
+  would shift every highlight after it, so the UI cuts the text by character.
+- **Checked** in headless Chrome: welcome, streaming, cited answer, highlight, all-from-cache,
+  refusal, mid-stream error and settings, at 1440 and 1180 pixels wide.

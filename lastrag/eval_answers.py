@@ -7,7 +7,7 @@ import json
 import re
 import threading
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -183,7 +183,9 @@ def evaluate(
         return score_question(qa, events)
 
     with ThreadPoolExecutor(workers) as pool:
-        for row in tqdm(pool.map(answer, todo), total=len(todo), desc=path.stem):
+        futures = [pool.submit(answer, qa) for qa in todo]
+        for future in tqdm(as_completed(futures), total=len(todo), desc=path.stem):
+            row = future.result()
             if row is None:
                 continue
             rows[row["question"]] = row

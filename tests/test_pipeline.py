@@ -246,7 +246,7 @@ def test_failure_mid_stream_keeps_the_tokens_and_ends_with_an_error(cache):
     events = run(pipeline)
     assert text_of(events) == "Open Settings "
     assert events[-1][0] == "error"
-    assert events[-1][1]["stage"] == "generate"
+    assert events[-1][1] == {"stage": "generate", "message": "busy"}
     assert cache.stats()["answer"]["rows"] == 0
 
 
