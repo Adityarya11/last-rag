@@ -21,7 +21,7 @@ const STEPS: Step[] = [
   {
     name: 'Search the articles',
     where: 'laptop',
-    text: 'LanceDB compares it with every article section. The best passage of each of the top five articles becomes S1 to S5.',
+    text: 'LanceDB compares it with every article section. The best section of each of the top five articles, with the section before and after it, becomes S1 to S5.',
     cache: 'search results',
   },
   {

@@ -66,12 +66,17 @@ class EmptyResponse(Exception):
     """The model answered with no text."""
 
 
+class MissingKey(Exception):
+    """There is no API key, so no model can be called."""
+
+
 # everything a model call can raise that is about the service and not about our code
 LLM_ERRORS = (
     QuotaExhausted,
     RateLimited,
     ModelUnavailable,
     EmptyResponse,
+    MissingKey,
     errors.APIError,
 )
 
@@ -155,6 +160,11 @@ class LLM:
         # created on the first call, so the app can start without a key
         if self._client is None:
             load_dotenv()
+            if not os.environ.get("GEMINI_API_KEY"):
+                raise MissingKey(
+                    "There is no GEMINI_API_KEY in .env, so new questions can't be "
+                    "answered. Questions answered before still work."
+                )
             options = types.HttpOptions(
                 api_version="v1beta",
                 timeout=int(self.timeout_seconds * 1000),

@@ -64,7 +64,7 @@ export function ChatPage({ turns, busy, online, onAsk }: Props) {
         <aside className="hidden w-[400px] shrink-0 overflow-y-auto border-l border-line px-5 py-6 lg:block">
           <h2 className="mb-3 text-sm font-semibold">
             Sources
-            <span className="ml-2 font-normal text-faint">best passage of each article</span>
+            <span className="ml-2 font-normal text-faint">best part of each article</span>
           </h2>
           <SourcesPanel
             sources={shown.sources}

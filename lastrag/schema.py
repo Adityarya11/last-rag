@@ -8,12 +8,12 @@ from dataclasses import dataclass
 @dataclass(frozen=True)
 class Source:
     id: str  # "S1".."S5", the label the model cites
-    chunk_id: str
+    chunk_id: str  # the best section
     article_id: str
     title: str
     url: str
-    text: str
-    score: float  # cosine similarity to the question
+    text: str  # the best section with its neighbours
+    score: float  # cosine similarity of the best section to the question
 
 
 @dataclass
@@ -22,6 +22,7 @@ class StageTrace:
     ms: float
     cache_hit: bool
     model: str | None = None
+    calls: int = 1  # model calls behind this row, when it has a model
     input_tokens: int = 0
     output_tokens: int = 0
     cached_tokens: int = 0

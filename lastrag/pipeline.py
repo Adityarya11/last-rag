@@ -314,7 +314,7 @@ def _totals(traces: list[StageTrace]) -> dict:
     calls = [t for t in traces if t.model and not t.cache_hit]
     return {
         "ms": sum(t.ms for t in traces),
-        "llm_calls": len(calls),
+        "llm_calls": sum(t.calls for t in calls),
         "input_tokens": sum(t.input_tokens for t in traces),
         "output_tokens": sum(t.output_tokens for t in traces),
         "cost_usd": 0.0,  # free tier

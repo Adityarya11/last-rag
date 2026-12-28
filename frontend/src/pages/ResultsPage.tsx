@@ -180,8 +180,6 @@ function RetrievalTable({ results }: { results: Results }) {
   )
 }
 
-const SET_SIZE = 200 // questions in each WixQA test set
-
 function AnswerSection({ set, run }: { set: string; run: AnswerRun }) {
   const { summary } = run
   const rows = Object.entries(ANSWER_METRICS).flatMap(([key, { label }]) => {
@@ -196,10 +194,13 @@ function AnswerSection({ set, run }: { set: string; run: AnswerRun }) {
         <span className="font-mono text-[13px]">{run.model}</span>. The verifier is itself a model
         and was not checked against people.
       </p>
-      {summary.n < SET_SIZE && (
+      <p className="mb-4 max-w-[65ch] text-sm text-soft">
+        This run is capped at {run.n_planned} of the set's {run.n_in_set} questions, because the free
+        tier allows only 20 answers a day.
+      </p>
+      {summary.n < run.n_planned && (
         <p className="mb-4 max-w-[65ch] text-sm font-semibold">
-          Partial run: {summary.n} of {SET_SIZE} questions, stopped by the free tier's daily limit.
-          Too few to draw conclusions from.
+          Not finished: {summary.n} of {run.n_planned} so far. Too early to draw conclusions.
         </p>
       )}
       <dl className="mb-6 flex flex-wrap gap-x-10 gap-y-4">

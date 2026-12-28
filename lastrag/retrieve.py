@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import time
 from collections import defaultdict
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from functools import cached_property
 from typing import Literal
 
@@ -26,6 +26,7 @@ FETCH_CHUNKS = (
 )
 RERANK_CANDIDATES = 30  # chunks the cross-encoder reads ("fetch 20-25, keep 5-10")
 SOURCES = 5  # articles given to the LLM; matches the measured recall@5
+NEIGHBOURS = 1  # sections added on each side of the best one; steps often sit there
 CHUNK_COLUMNS = ["chunk_id", "article_id", "title", "text"]
 
 
@@ -102,7 +103,7 @@ class Retriever:
         embed_ms = (time.perf_counter() - start) * 1000
 
         start = time.perf_counter()
-        key = make_key(self.config.name, query)
+        key = make_key(self.config.name, f"neighbours={NEIGHBOURS}", query)
         found = cache.get("retrieval", key) if cache else None
         retrieve_hit = found is not None
         if found is None:
@@ -131,7 +132,34 @@ class Retriever:
             distances = self._distances(missing, vector)
             for r in rows:
                 r.setdefault("_distance", distances.get(r["chunk_id"]))
-        return top_sources(rows, self.urls), best
+        return self._with_neighbours(top_sources(rows, self.urls)), best
+
+    def _with_neighbours(self, sources: list[Source]) -> list[Source]:
+        """The same sources, each with the sections around its best one added."""
+        wanted = []
+        for source in sources:
+            wanted += neighbour_ids(source.chunk_id)
+        texts = self._texts(wanted)
+
+        widened = []
+        for source in sources:
+            sections = []
+            for chunk_id in neighbour_ids(source.chunk_id):
+                if chunk_id in texts:  # the article may end before it
+                    sections.append(texts[chunk_id])
+            widened.append(replace(source, text="\n\n".join(sections)))
+        return widened
+
+    def _texts(self, chunk_ids: list[str]) -> dict[str, str]:
+        """The text of each of these chunks that exists."""
+        rows = (
+            self.table.search()
+            .where(_id_filter(chunk_ids))
+            .limit(len(chunk_ids))
+            .select(["chunk_id", "text"])
+            .to_list()
+        )
+        return {r["chunk_id"]: r["text"] for r in rows}
 
     def _rank_rows(self, query: str, dense: list[dict]) -> list[dict]:
         """Chunk rows in the same article order that search() gives."""
@@ -151,11 +179,10 @@ class Retriever:
 
     def _distances(self, chunk_ids: list[str], vector: np.ndarray) -> dict[str, float]:
         """Cosine distance from the query vector to each of these chunks."""
-        ids = ", ".join(f"'{chunk_id}'" for chunk_id in chunk_ids)
         rows = (
             self.table.search(vector, vector_column_name="vector")
             .distance_type("cosine")
-            .where(f"chunk_id IN ({ids})", prefilter=True)
+            .where(_id_filter(chunk_ids), prefilter=True)
             .limit(len(chunk_ids))
             .select(["chunk_id", "_distance"])
             .to_list()
@@ -195,6 +222,19 @@ class Retriever:
             .select([*CHUNK_COLUMNS, "_score"])
             .to_list()
         )
+
+
+def _id_filter(chunk_ids: list[str]) -> str:
+    ids = ", ".join(f"'{chunk_id}'" for chunk_id in chunk_ids)
+    return f"chunk_id IN ({ids})"
+
+
+def neighbour_ids(chunk_id: str) -> list[str]:
+    """The chunk and the ones around it in reading order; the last may not exist."""
+    article_id, number = chunk_id.rsplit(":", 1)
+    first = max(0, int(number) - NEIGHBOURS)
+    last = int(number) + NEIGHBOURS
+    return [f"{article_id}:{n}" for n in range(first, last + 1)]
 
 
 def _articles(rows: list[dict]) -> list[str]:

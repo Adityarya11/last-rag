@@ -4,7 +4,14 @@ import time
 import pytest
 
 from lastrag.data import QA
-from lastrag.eval_answers import evaluate, summarize_answers, token_f1
+from lastrag.eval_answers import (
+    ALREADY_ASKED,
+    MAX_QUESTIONS,
+    eval_sample,
+    evaluate,
+    summarize_answers,
+    token_f1,
+)
 from lastrag.llm import QuotaExhausted
 
 
@@ -144,3 +151,18 @@ def test_an_answer_is_saved_while_a_slower_one_is_still_running(tmp_path):
     evaluate(pipeline, QUESTIONS, path, {}, workers=2)
     assert pipeline.saved_early
     assert len(json.loads(path.read_text(encoding="utf-8"))["queries"]) == 3
+
+
+def test_stop_message_is_printed_once_for_all_workers(tmp_path, capsys):
+    path = tmp_path / "run.json"
+    evaluate(FakePipeline(fail_after=0), QUESTIONS, path, {}, workers=3)
+    assert capsys.readouterr().out.count("stopped:") == 1
+
+
+def test_sample_is_capped_repeatable_and_starts_with_the_questions_already_asked():
+    questions = [QA(f"q{i}", "a", ("gold",)) for i in range(200)]
+    sample = eval_sample(questions)
+    assert len({qa.question for qa in sample}) == MAX_QUESTIONS == 60
+    assert sample[:ALREADY_ASKED] == questions[:ALREADY_ASKED]
+    assert sample == eval_sample(questions)
+    assert sample != questions[:MAX_QUESTIONS]

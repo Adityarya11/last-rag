@@ -107,6 +107,8 @@ export type Options = {
 
 export type AnswerRun = {
   model: string
+  n_planned: number
+  n_in_set: number
   git: string
   updated: string
   summary: {

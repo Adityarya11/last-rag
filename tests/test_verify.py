@@ -77,6 +77,13 @@ def test_rate_limit_falls_back_to_the_decision_model():
     assert "Plans renew yearly" in question and "Plans renew every year" in context
 
 
+def test_fallback_counts_one_call_per_claim():
+    llm = FakeLLM(RateLimited("busy"), decision=True)
+    answer = units("Open Settings first [S1].\nPlans renew every year [S2].")
+    _, trace = verify(answer, SOURCES, llm)
+    assert trace.calls == len(llm.decided) == 2
+
+
 def test_both_models_failing_leaves_units_unverified():
     llm = FakeLLM(RateLimited("busy"), decision=None)
     verdicts, _ = verify(units("Plans renew yearly [S2]."), SOURCES, llm)

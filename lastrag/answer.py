@@ -8,7 +8,7 @@ from dataclasses import dataclass
 
 from .schema import Source
 
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"  # v2: each source also carries the sections around its best one
 NOT_COVERED = "NOT_COVERED"
 MIN_CLAIM_WORDS = 4  # shorter units are lead-ins such as "Here's how"
 

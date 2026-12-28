@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 
 from lastrag.cache import Cache
-from lastrag.retrieve import Retriever, RetrieverConfig, top_sources
+from lastrag.retrieve import Retriever, RetrieverConfig, neighbour_ids, top_sources
 
 
 def test_reranker_requires_dense_method():
@@ -64,6 +64,10 @@ class FakeRetriever(Retriever):
             del r["_distance"]
         return rows
 
+    def _texts(self, chunk_ids):
+        """Every article here has sections 0 to 7."""
+        return {c: f"text of {c}" for c in chunk_ids if int(c.split(":")[1]) < 8}
+
     def _distances(self, chunk_ids, vector):
         return dict.fromkeys(chunk_ids, 0.6)
 
@@ -111,3 +115,19 @@ def test_without_a_cache_every_lookup_searches(cache):
     _, _, traces = retriever.sources("q", None)
     assert [t.cache_hit for t in traces] == [False, False]
     assert retriever.searches == 2
+
+
+def test_neighbours_are_the_sections_either_side():
+    assert neighbour_ids("a:3") == ["a:2", "a:3", "a:4"]
+
+
+def test_first_section_has_no_section_before_it():
+    assert neighbour_ids("a:0") == ["a:0", "a:1"]
+
+
+def test_sources_carry_the_neighbouring_sections_in_reading_order(cache):
+    sources, _, _ = FakeRetriever(RetrieverConfig(method="bm25")).sources("q", cache)
+    # b:7 is the last section of its article
+    assert sources[0].text == "text of b:6\n\ntext of b:7"
+    assert sources[1].text == "text of c:0\n\ntext of c:1\n\ntext of c:2"
+    assert sources[0].chunk_id == "b:7"  # still names the section that matched

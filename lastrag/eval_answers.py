@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import threading
 from collections import Counter
@@ -36,6 +37,9 @@ RUNS = Path(__file__).resolve().parent.parent / "runs" / "answers"
 EVAL_ATTEMPTS = 6  # waits up to a minute between tries before giving up
 EVAL_TIMEOUT_SECONDS = 300.0  # the free tier queues; 128 s was seen for one call
 WORKERS = 4  # questions in flight; nearly all their time is spent waiting for Gemini
+MAX_QUESTIONS = 60  # the free tier allows 20 answers a day, so all 200 take 10 days
+ALREADY_ASKED = 7  # asked in the v1 run; kept so the two versions can be compared
+SAMPLE_SEED = 0
 ARTICLES = {"a", "an", "the"}
 
 
@@ -160,6 +164,14 @@ def percentiles(ms: list[float]) -> dict:
     }
 
 
+def eval_sample(questions: list[QA]) -> list[QA]:
+    """The capped question list. WixQA is ordered by phrasing, so the rest is random."""
+    first = questions[:ALREADY_ASKED]
+    others = questions[ALREADY_ASKED:]
+    size = min(MAX_QUESTIONS - ALREADY_ASKED, len(others))
+    return first + random.Random(SAMPLE_SEED).sample(others, size)
+
+
 def evaluate(
     pipeline: Pipeline, questions: list[QA], path: Path, header: dict, workers: int = 1
 ) -> tuple[dict, bool]:
@@ -170,6 +182,7 @@ def evaluate(
             rows[row["question"]] = row
     todo = [qa for qa in questions if qa.question not in rows]
     stop = threading.Event()
+    failures = []
 
     def answer(qa: QA) -> dict | None:
         if stop.is_set():
@@ -178,7 +191,7 @@ def evaluate(
             events = dict(pipeline.run(qa.question, [], ChatConfig(), eval_mode=True))
         except (QuotaExhausted, RateLimited, ModelUnavailable) as e:
             stop.set()  # questions already in flight still finish and are saved
-            print(f"\nstopped: {e}. Rerun the same command to resume.", flush=True)
+            failures.append(e)
             return None
         return score_question(qa, events)
 
@@ -190,7 +203,9 @@ def evaluate(
                 continue
             rows[row["question"]] = row
             _save(path, header, _in_order(rows, questions))
-    return _save(path, header, _in_order(rows, questions)), not stop.is_set()
+    if failures:
+        print(f"\nstopped: {failures[0]}. Rerun the same command to resume.")
+    return _save(path, header, _in_order(rows, questions)), not failures
 
 
 def _in_order(rows: dict[str, dict], questions: list[QA]) -> list[dict]:
@@ -246,7 +261,8 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
 
-    questions = list(load_qa(args.set))
+    all_questions = list(load_qa(args.set))
+    questions = eval_sample(all_questions)
     config = ChatConfig()
     retriever = OneAtATime(Retriever(RetrieverConfig()))
     retriever.sources("warm up", None)  # model load stays out of the timings
@@ -259,6 +275,8 @@ def main() -> None:
         "model": config.answer_model,
         "prompt_version": PROMPT_VERSION,
         "qa_set": args.set,
+        "n_planned": len(questions),
+        "n_in_set": len(all_questions),
         "git": git_sha(),
         "prices": PRICES,
         "prices_checked": PRICES_CHECKED,

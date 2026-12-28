@@ -4,7 +4,9 @@ import pytest
 from fastapi.testclient import TestClient
 
 from lastrag import server
+from lastrag.answer import PROMPT_VERSION
 from lastrag.cache import Cache
+from lastrag.data import QA
 
 
 class FakePipeline:
@@ -113,3 +115,38 @@ def test_results_are_null_for_runs_that_do_not_exist_yet(client, tmp_path, monke
     results = client.get("/api/results").json()
     assert results["gate"] is None and results["cache"] is None
     assert results["answers"] == {} and results["retrieval"] == []
+
+
+def save_answers(folder, rows, version=PROMPT_VERSION):
+    path = folder / "answers" / "expertwritten" / f"run__{version}.json"
+    path.parent.mkdir(parents=True)
+    path.write_text(json.dumps({"queries": rows}), encoding="utf-8")
+
+
+def test_examples_prefer_answered_questions_and_skip_refused_ones(
+    client, tmp_path, monkeypatch
+):
+    questions = [QA(f"q{i}", "a", ("gold",)) for i in range(4)]
+    monkeypatch.setattr(server, "load_qa", lambda name: questions)
+    monkeypatch.setattr(server, "RUNS", tmp_path)
+    good = {"gate_refused": False, "not_covered": False, "cited_gold": True}
+    rows = [
+        {**good, "question": "q0", "not_covered": True, "cited_gold": None},
+        {**good, "question": "q1", "gate_refused": True, "cited_gold": None},
+        {**good, "question": "q3"},
+    ]
+    save_answers(tmp_path, rows)
+    assert client.get("/api/examples").json() == ["q3", "q2"]
+
+
+def test_examples_work_before_any_answer_run(client, tmp_path, monkeypatch):
+    monkeypatch.setattr(server, "RUNS", tmp_path)
+    assert len(client.get("/api/examples").json()) == server.EXAMPLES
+
+
+def test_answers_of_an_older_version_are_not_shown_as_current(
+    client, tmp_path, monkeypatch
+):
+    monkeypatch.setattr(server, "RUNS", tmp_path)
+    save_answers(tmp_path, [], version="v1")
+    assert client.get("/api/results").json()["answers"] == {}

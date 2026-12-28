@@ -9,6 +9,7 @@ from lastrag.llm import (
     FLASH_LITE,
     HYDROGEN,
     LLMResult,
+    MissingKey,
     ModelUnavailable,
     QuotaExhausted,
     RateLimited,
@@ -294,3 +295,19 @@ def test_answer_written_by_the_fallback_model_is_found_again(cache):
     trace = named(run(pipeline), "done")[0]["trace"]
     generate = next(t for t in trace if t["stage"] == "generate")
     assert generate["cache_hit"] and generate["model"] == FLASH_LITE
+
+
+def test_totals_count_every_call_of_the_fallback_checker(cache):
+    llm = FakeLLM()
+    llm.verdicts = RateLimited("busy")
+    pipeline, _, _ = make(cache, llm)
+    totals = named(run(pipeline), "done")[0]["totals"]
+    assert totals["llm_calls"] == 3  # one answer, then one check per cited sentence
+
+
+def test_missing_key_reaches_the_reader_as_a_clear_message(cache):
+    error = MissingKey("no GEMINI_API_KEY")
+    llm = FakeLLM(streams={HYDROGEN: [[error]], FLASH_LITE: [[error]]})
+    pipeline, _, _ = make(cache, llm)
+    name, data = run(pipeline)[-1]
+    assert (name, data["message"]) == ("error", "no GEMINI_API_KEY")

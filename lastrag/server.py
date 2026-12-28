@@ -20,6 +20,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
 
 from . import embed
+from .answer import PROMPT_VERSION
 from .cache import NAMESPACES, Cache
 from .data import load_qa
 from .evaluate import EVAL_SETS
@@ -140,11 +141,19 @@ def options() -> dict:
 
 @app.get("/api/examples")
 def examples() -> list[str]:
-    questions = []
+    """Suggestions: questions the app answered well, then ones it was not asked yet."""
+    run = _answer_run("expertwritten") or {"queries": []}
+    asked = {row["question"]: row for row in run["queries"]}
+    good = []
+    untried = []
     for qa in load_qa("expertwritten"):
-        if len(qa.question) <= EXAMPLE_CHARS:
-            questions.append(qa.question)
-    return questions[:EXAMPLES]
+        if len(qa.question) > EXAMPLE_CHARS:
+            continue
+        if qa.question not in asked:
+            untried.append(qa.question)
+        elif asked[qa.question]["cited_gold"]:
+            good.append(qa.question)
+    return (good + untried)[:EXAMPLES]
 
 
 @app.post("/api/chat")
@@ -187,8 +196,8 @@ def results() -> dict:
                 retrieval.append({"name": config.name, "qa_set": qa_set, **summary})
     answers = {}
     for qa_set in EVAL_SETS:
-        for path in sorted((RUNS / "answers" / qa_set).glob("*.json")):
-            run = _read_json(path)
+        run = _answer_run(qa_set)
+        if run:
             del run["queries"]
             answers[qa_set] = run
     return {
@@ -210,6 +219,12 @@ def cache_clear(body: ClearBody) -> dict:
         raise HTTPException(422, f"unknown namespace {body.namespace!r}")
     app.state.cache.clear(None if body.namespace == "all" else body.namespace)
     return app.state.cache.stats()
+
+
+def _answer_run(qa_set: str) -> dict | None:
+    """The answer run of the current version; older files are kept as history."""
+    paths = list((RUNS / "answers" / qa_set).glob(f"*__{PROMPT_VERSION}.json"))
+    return _read_json(paths[0]) if paths else None
 
 
 def _retrieval_summary(config: RetrieverConfig, qa_set: str) -> dict | None:

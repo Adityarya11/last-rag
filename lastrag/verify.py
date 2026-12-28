@@ -70,7 +70,7 @@ def verify(
             raise
         answers = _decide_each(cited, text_of, llm)
         ms = (time.perf_counter() - start) * 1000
-        trace = StageTrace("verify", ms, False, model=DECISION)
+        trace = StageTrace("verify", ms, False, model=DECISION, calls=len(cited))
     else:
         answers = _read_answers(result.text)
         trace = to_trace("verify", result)

@@ -11,6 +11,7 @@ from lastrag.llm import (
     HYDROGEN,
     LLM,
     EmptyResponse,
+    MissingKey,
     ModelUnavailable,
     QuotaExhausted,
     RateLimited,
@@ -247,3 +248,10 @@ def test_json_schema_reaches_the_request(cache):
     config = client.calls[0]["config"]
     assert config.response_json_schema == schema
     assert config.response_mime_type == "application/json"
+
+
+def test_missing_key_is_named_in_the_error(cache, monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr("lastrag.llm.load_dotenv", lambda: None)
+    with pytest.raises(MissingKey, match="GEMINI_API_KEY"):
+        LLM(cache=cache).complete(FLASH_LITE, "sys", "hi")
