@@ -36,7 +36,7 @@ on screen is measured on this machine.
 | Concern                       | Decision                                                                                                                                                                                                                                                                                                |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Final retrieval config        | `dense                                                                                                                                                                                                                                                                                                  | section | html`, title on, no reranker. Measured best (ExpertWritten recall@5 0.83). |
-| Context for the LLM           | the best chunk of each of the **top 5 articles** (matches the measured recall@5)                                                                                                                                                                                                                        |
+| Context for the LLM           | the best chunk of each of the **top 5 articles** (matches the measured recall@5), plus the chunk before and after it (changed by the owner on 2026-12-28) |
 | Answer model                  | `gemini-4-hydrogen`, thinking level `low`                                                                                                                                                                                                                                                               |
 | Cheap model (rewrite, verify) | `gemini-3.5-flash-lite`, thinking `minimal`                                                                                                                                                                                                                                                             |
 | Verify fallback on 429        | `gemini-decision-1` (Decisions API; read its docs before coding)                                                                                                                                                                                                                                        |
@@ -56,7 +56,7 @@ user message (+ last 3 turns from the frontend)
   ├─ 1 REWRITE      only if history is non-empty: flash-lite turns the follow-up into a
   │                 standalone question. First message of a chat never calls it.
   ├─ 2 EMBED        embeddinggemma query vector                       cache: query_embedding
-  ├─ 3 RETRIEVE     dense top chunks → top 5 articles, best chunk each cache: retrieval
+  ├─ 3 RETRIEVE     dense top chunks → top 5 articles, best chunk each + neighbours cache: retrieval
   │                 (UI toggles may switch method to bm25 / rrf or add a reranker)
   ├─ 4 GATE         best dense cosine similarity < threshold → reply NOT_IN_KB, stop.
   │                 Zero LLM calls. Dense score is used for every method.
@@ -108,6 +108,7 @@ title, url, text, score}`. Short ids, because models copy short tokens reliably.
   instead. The Synthetic one (0.825) refused 105 of 200 ExpertWritten and 132 of 200 Simulated
   questions, because Synthetic questions were written from the articles and sit much closer to
   them. ExpertWritten is the held-out check. Both percentile tables are in the run file.
+  Confirmed by the owner on 2026-12-28; the report gives false refusals on ExpertWritten only.
 - Below threshold, the reply is the fixed text `NOT_IN_KB_TEXT`, with no LLM call.
 - Reported: the gate's false-refusal rate on the 400 test questions (all answerable), the
   model's own `NOT_COVERED` rate, and how many of 30 off-topic questions are caught (written by
@@ -154,7 +155,7 @@ the pricing docs listed hydrogen at $1.50 / $7.50 and flash-lite at $0.30 / $2.5
 | ------ | ------------------ | --------------------------------------------------------------------------------------------------------- |
 | GET    | `/api/health`      | model loaded, index open, key present (boolean only)                                                      |
 | GET    | `/api/options`     | methods, rerankers, models, defaults, and each option's measured recall@5 / nDCG@10 from `runs/retrieval` |
-| GET    | `/api/examples`    | 8 sample ExpertWritten questions for suggestion chips                                                     |
+| GET    | `/api/examples`    | 8 ExpertWritten questions for suggestion chips: answered well first, then not asked yet, never declined ones |
 | POST   | `/api/chat`        | body `{message, history: [{role, text}], config}`; **SSE stream** (described below)                       |
 | GET    | `/api/results`     | retrieval table, answer-eval summary, gate, cache benchmark, all read from `runs/`                        |
 | GET    | `/api/cache/stats` | rows and hits per namespace                                                                               |
@@ -173,6 +174,10 @@ and end the stream. The frontend reads it with `fetch` plus a stream reader, bec
 the default config and writes `runs/answers/<set>/<config>__<model>__<prompt>.json` holding the
 config, git sha, prices, per-question traces and a summary. Run `--limit 20` first and print a
 token and paid-equivalent estimate for the full set.
+
+**Capped at 60 questions (owner, 2026-12-28),** to stay on the free tier: 20 calls a day would make 200
+take ten days. The 60 are the 7 already asked plus 53 drawn with a fixed seed. Every place that
+reports the results says so.
 
 | Metric                                                        | Computed by                                                          | Over                    |
 | ------------------------------------------------------------- | -------------------------------------------------------------------- | ----------------------- |
@@ -226,7 +231,7 @@ README.
 - [x] Toggling BM25 / RRF / bge changes the sources.
 - [ ] `runs/answers/expertwritten/...json`, `runs/gate/threshold.json` and
       `runs/cache/bench.json` exist from real runs. Simulated too if quota allowed.
-      (2026-12-28: the answer run has 7 of 200 questions; 20 free calls a day.)
+      (2026-12-28: capped at 60 questions; the v2 run has not started.)
 - [x] `reports/rag_app.md` and the README report those numbers, with every number traceable to
       a file in `runs/`.
 - [x] `uv run --no-sync pytest` passes; `uv run --no-sync ruff check .` is clean;

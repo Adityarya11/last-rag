@@ -142,8 +142,11 @@ def options() -> dict:
 @app.get("/api/examples")
 def examples() -> list[str]:
     """Suggestions: questions the app answered well, then ones it was not asked yet."""
-    run = _answer_run("expertwritten") or {"queries": []}
-    asked = {row["question"]: row for row in run["queries"]}
+    asked = {}
+    # oldest version first, so a newer outcome replaces an older one
+    for path in sorted((RUNS / "answers" / "expertwritten").glob("*.json")):
+        for row in _read_json(path)["queries"]:
+            asked[row["question"]] = row
     good = []
     untried = []
     for qa in load_qa("expertwritten"):

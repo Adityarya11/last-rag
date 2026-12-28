@@ -51,16 +51,13 @@ ones it was not tuned on.
 
 | Step | First time | Repeated | Questions |
 |---|---|---|---|
-| Embed the question | 100 ms | 0.03 ms | 400 |
-| Search | 50 ms | 0.04 ms | 400 |
-| Whole answer | 172 s | 0.17 ms | 7 |
+| Embed the question | 108 ms | 0.04 ms | 400 |
+| Search | 60 ms | 0.06 ms | 400 |
 
-The first-time answer is slow because Gemini's free tier was heavily queued during that run.
+### Answer quality: in progress, on 60 questions
 
-### Answer quality: not measured yet
-
-The free tier allows 20 calls a day to the answering model, so only 7 of 200 questions are done.
-That is too few to report. The partial run is in `runs/answers/`.
+The answer evaluation is capped at 60 of the 200 ExpertWritten questions, because the free tier allows
+only 20 calls a day to the answering model. It is not finished, so there are no numbers here yet.
 
 ## Run it
 
@@ -98,9 +95,7 @@ helps on yours.
 
 ## Next
 
-- Finish the answer evaluation.
-- Send the model more of each article. It now gets only the best-matching section, which can leave out
-  the steps, and then it declines a question the article does answer.
+- Finish the 60-question answer evaluation, and run all 200 when the quota allows.
 - A second round on reranking: blending scores, or training a small reranker on this kind of data.
 - Sorting questions by type before searching.
 - Checking the claim verifier against human labels.

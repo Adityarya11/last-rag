@@ -12,12 +12,14 @@ Source: `runs/gate/threshold.json`. The app refuses when the closest passage sco
 | Questions | Refused |
 |---|---|
 | ExpertWritten, not used for tuning | 1 of 200 |
-| Simulated, used for tuning | 4 of 200 |
 | Off-topic, written for this project | 27 of 30 |
 
-The spec wanted the cut-off to come from the Synthetic questions. Those were written by a model from
+False refusals are given on ExpertWritten only. The cut-off was set on Simulated, so its rate there is
+fixed by the method and says nothing.
+
+The first plan took the cut-off from the Synthetic questions. Those were written by a model from
 the articles, so they score unusually high: the same rule would have refused
-105 of 200 ExpertWritten and 132 of 200 Simulated questions.
+105 of 200 ExpertWritten questions.
 
 ## Caching
 
@@ -25,38 +27,34 @@ Source: `runs/cache/bench.json`. Median times.
 
 | Step | First time | Repeated | Questions |
 |---|---|---|---|
-| Embed the question | 100 ms | 0.03 ms | 400 |
-| Search | 50 ms | 0.04 ms | 400 |
-| Whole answer | 172 s | 0.17 ms | 7 |
+| Embed the question | 108 ms | 0.04 ms | 400 |
+| Search | 60 ms | 0.06 ms | 400 |
 
-First-time answers come from the answer run below, so they include Google's queue on 2026-12-28.
-Repeated answers leave out the replayed text stream.
+The time for a whole answer will be added when the answer run below is finished.
 
-## Answers: partial, no conclusions yet
+## Answers: capped at 60 questions, not finished
 
-Source: `runs/answers/expertwritten/`. The free tier allows 20 `gemini-4-hydrogen` calls a day, so the
-run stopped at 7 of 200 ExpertWritten questions. Simulated not run: free-tier quota.
+**The evaluation covers 60 of the 200 ExpertWritten questions, not all of them.** The free tier allows
+20 `gemini-4-hydrogen` calls a day, so 200 would take ten days. With 60, the intervals will be
+nearly twice as wide as with 200. Simulated is not run, for the same reason.
 
-These numbers show that the harness works. They say little about quality:
+The 60 are the seven questions an earlier version had already been asked, plus 53 drawn at random
+with a fixed seed. WixQA is ordered by phrasing, so its first 60 would be a skewed sample.
 
-| Metric | Value | Questions |
-|---|---|---|
-| Model declined ("not covered") | 0.43 [0.14, 0.86] | 7 |
-| Answers citing a correct article | 0.75 [0.25, 1.00] | 4 |
-| Cited sentences judged supported | 1.00 | 4 |
-| Word overlap with the expert (F1) | 0.39 [0.20, 0.62] | 4 |
+There are no results for the current version yet. They will be in `runs/answers/expertwritten/`, in the
+file ending in `v2`.
 
-At paid prices a question would cost about $0.0048, checking included.
+The file ending in `v1` holds seven answers from before the app sent neighbouring sections. Three of
+them were declined although a correct article was among the sources, which is why each source now
+includes the section before and after its best one.
 
-All three declined questions had a correct article among their sources. The model sees only the best
-section of each article, and in at least one case that section was the introduction without the steps.
-Sending neighbouring sections is the first thing to try next, and it needs a fresh answer run.
-
-To continue after a daily reset (midnight Pacific), run
+To continue after a daily reset (midnight Pacific, 13:30 in India), run
 `uv run --no-sync python -m lastrag.eval_answers --set expertwritten`. Finished questions are kept.
+Questions asked in the app use the same 20 calls.
 
 ## Limits
 
+- Answers are measured on 60 questions, because of the free tier.
 - The claim checker is a model and was not compared with human labels.
 - Rewriting follow-ups was tried by hand, not measured.
 - The 30 off-topic questions were written for this project, and three got through.

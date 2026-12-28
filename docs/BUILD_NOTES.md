@@ -155,3 +155,24 @@ didn't, and why. Numbers name the run file they come from.
 - **Added:** `reports/rag_app.md` and a new README. The result tables were filled in from `runs/` by a
   script, not typed.
 - **Open:** the answer evaluation.
+
+## After the plan: neighbouring sections and fixes (2026-12-28)
+
+- **Neighbouring sections:** each source is now the best section plus the one before and after it.
+  A one-off check on 166 ExpertWritten questions (not a stored run), median share of the expert's
+  words that reach the model:
+
+  | Sent | Share | Text sent |
+  |---|---|---|
+  | best section only | 47% | 3,300 characters |
+  | one either side (chosen) | 63% | 7,600 |
+  | two either side | 70% | 10,800 |
+  | whole article | 80% | 17,400 |
+
+  Article ranking and gate scores did not change. Search went from 50 to 60 ms (`runs/cache/bench.json`).
+- **The answer evaluation is capped at 60 questions** to stay on the free tier (20 calls a day). The
+  sample is the 7 already asked plus 53 at random, because WixQA is ordered by phrasing. Old answers
+  stay in the `v1` file; new ones go to `v2`.
+- **Gate:** the Simulated cut-off stays. The report gives false refusals on ExpertWritten only.
+- **Small fixes:** suggested questions skip ones the app declined; a missing API key is named in the
+  chat; the backup claim checker's calls are all counted; the quota stop message prints once.

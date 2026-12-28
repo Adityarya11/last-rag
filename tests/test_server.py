@@ -119,7 +119,7 @@ def test_results_are_null_for_runs_that_do_not_exist_yet(client, tmp_path, monke
 
 def save_answers(folder, rows, version=PROMPT_VERSION):
     path = folder / "answers" / "expertwritten" / f"run__{version}.json"
-    path.parent.mkdir(parents=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"queries": rows}), encoding="utf-8")
 
 
@@ -150,3 +150,15 @@ def test_answers_of_an_older_version_are_not_shown_as_current(
     monkeypatch.setattr(server, "RUNS", tmp_path)
     save_answers(tmp_path, [], version="v1")
     assert client.get("/api/results").json()["answers"] == {}
+
+
+def test_older_outcomes_steer_the_examples_until_a_newer_run_replaces_them(
+    client, tmp_path, monkeypatch
+):
+    questions = [QA(f"q{i}", "a", ("gold",)) for i in range(3)]
+    monkeypatch.setattr(server, "load_qa", lambda name: questions)
+    monkeypatch.setattr(server, "RUNS", tmp_path)
+    declined = [{"question": q, "cited_gold": None} for q in ("q0", "q1")]
+    save_answers(tmp_path, declined, version="v1")
+    save_answers(tmp_path, [{"question": "q1", "cited_gold": True}], version="v2")
+    assert client.get("/api/examples").json() == ["q1", "q2"]
