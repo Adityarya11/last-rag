@@ -1,0 +1,1699 @@
+{
+ "config": {
+  "method": "dense",
+  "reranker": "off"
+ },
+ "config_name": "dense|section|html",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "v2",
+ "qa_set": "expertwritten",
+ "n_planned": 60,
+ "n_in_set": 200,
+ "git": "74a2ebd",
+ "prices": {
+  "gemini-4-hydrogen": [
+   1.5,
+   7.5
+  ],
+  "gemini-3.5-flash-lite": [
+   0.3,
+   2.5
+  ],
+  "gemini-decision-1": [
+   0.1,
+   0.0
+  ]
+ },
+ "prices_checked": "2026-12-27",
+ "updated": "2026-12-28T08:09:44+00:00",
+ "summary": {
+  "n": 13,
+  "n_answered": 12,
+  "n_unverified_units": 0,
+  "metrics": {
+   "gate_refusal_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 13
+   },
+   "not_covered_rate": {
+    "mean": 0.07692307692307693,
+    "lo": 0.0,
+    "hi": 0.23076923076923078,
+    "n": 13
+   },
+   "invalid_citation_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 12
+   },
+   "uncited_unit_rate": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 12
+   },
+   "cited_gold_rate": {
+    "mean": 0.75,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n": 12
+   },
+   "supported_unit_rate": {
+    "mean": 0.9880952380952381,
+    "lo": 0.9642857142857143,
+    "hi": 1.0,
+    "n": 12
+   },
+   "token_f1": {
+    "mean": 0.5034369970733515,
+    "lo": 0.4021466418210966,
+    "hi": 0.6103163683168289,
+    "n": 12
+   }
+  },
+  "latency_ms": {
+   "total": {
+    "p50": 105478.83279999951,
+    "p95": 185455.56420000026,
+    "n": 13
+   },
+   "embed": {
+    "p50": 85.40589999938675,
+    "p95": 159.2485799996211,
+    "n": 13
+   },
+   "retrieve": {
+    "p50": 73.4255999996094,
+    "p95": 91.42441999974834,
+    "n": 13
+   },
+   "gate": {
+    "p50": 0.0,
+    "p95": 0.0,
+    "n": 13
+   },
+   "generate": {
+    "p50": 105283.78689999954,
+    "p95": 183881.6106999998,
+    "n": 13
+   },
+   "parse": {
+    "p50": 0.20340000082796905,
+    "p95": 0.47279000009439154,
+    "n": 12
+   },
+   "verify": {
+    "p50": 1080.3280999998606,
+    "p95": 1415.1826550008986,
+    "n": 12
+   },
+   "highlight": {
+    "p50": 433.1463499993333,
+    "p95": 649.4865299998309,
+    "n": 12
+   }
+  },
+  "paid_equiv_usd_per_query": 0.007368892307692308
+ },
+ "queries": [
+  {
+   "question": "Can I start accepting payments on my site while my Wix Payments account is still under verification?",
+   "gold": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465"
+   ],
+   "answer": "Yes, you can start accepting payments on your site using Wix Payments almost immediately, even before the verification process is complete [S2][S3]. However, you cannot receive payouts to your bank account until your account is verified [S1][S2].\n\nFrom the time of your first transaction, you have 30 days to complete your account setup and verification process, or your account will be suspended and you will no longer be able to accept payments [S2][S3]. If setup is not completed within 60 days, any payments processed through Wix Payments will be refunded to your customers [S3].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8497337102890015,
+   "source_articles": [
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa",
+    "31b97d3905a8f2e0932b41059c44be3b41fe05b51a3df889e9f3d9b58adb0a80"
+   ],
+   "cited_articles": [
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25",
+    "b6c9353c04f2a5e3907ffad8c44109b18c32fbce3efd1a25a7ad0ea9897cb5e1"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 4,
+   "uncited": 0,
+   "supported": 4,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.3548387096774194,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 85.40589999938675,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 82.24490000065998,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 88895.37500000006,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2388,
+     "output_tokens": 367,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0063345
+    },
+    {
+     "stage": "parse",
+     "ms": 0.7588999997096835,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 944.2077999992762,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1556,
+     "output_tokens": 83,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006743
+    },
+    {
+     "stage": "highlight",
+     "ms": 711.8847999990976,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 90719.87729999819,
+    "llm_calls": 2,
+    "input_tokens": 3944,
+    "output_tokens": 450,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0070088
+   }
+  },
+  {
+   "question": "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?",
+   "gold": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43"
+   ],
+   "answer": "Yes, you receive the 1 year free domain voucher with the initial purchase of selected yearly or multi-year Premium or Studio site plans [S1][S2]. After purchasing your plan, you can view and claim the voucher in the Premium Vouchers section of your Wix account [S2][S3]. You must claim and redeem the voucher within 2 months of purchasing your plan [S1][S3].\n\nTo claim your voucher after purchasing the plan:\n1. Go to Premium Vouchers in your Wix account [S3].\n2. Click Claim Voucher or Get Your Domain next to the voucher you want to claim [S3].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8395770192146301,
+   "source_articles": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "c2a394bae152f6f8a493a0f5b7e1466b2fe18601f47ce400ec8aee568cfe78b8",
+    "e963147d4ac6765262c56742201c2b11d96b049911518ebac8d0848557c0e32a",
+    "d0e6d5da32a73f520316172effaeaf0ae8bceebce585922691a9c82cb2a909dd"
+   ],
+   "cited_articles": [
+    "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43",
+    "3e86e4683b655df0208424aeda336b4d0afa8f1aafa0ad4c6fa2baed9610bada",
+    "c2a394bae152f6f8a493a0f5b7e1466b2fe18601f47ce400ec8aee568cfe78b8"
+   ],
+   "markers": 8,
+   "invalid": 0,
+   "claims": 5,
+   "uncited": 0,
+   "supported": 5,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.37320574162679426,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 189.98789999932342,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 81.18409999951837,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 119688.32870000006,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1655,
+     "output_tokens": 507,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.006285
+    },
+    {
+     "stage": "parse",
+     "ms": 0.20120000044698827,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1063.8851999992767,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1088,
+     "output_tokens": 103,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0005838999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 390.2650999989419,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 121413.85219999756,
+    "llm_calls": 2,
+    "input_tokens": 2743,
+    "output_tokens": 610,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0068689
+   }
+  },
+  {
+   "question": "I'm want to know how much it would cost to upgrade my email plan.",
+   "gold": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8"
+   ],
+   "answer": "I couldn't find this in the Wix help center articles I have, so I won't guess.",
+   "gate_refused": false,
+   "not_covered": true,
+   "best_similarity": 0.7689977884292603,
+   "source_articles": [
+    "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8",
+    "352943a1ba104aa2e2985607b96f3aa09a7eb187c4a7b07b7325025c23a4aab8",
+    "12f5398c4638fbd76907fc24a3caafb5454dd89bcf36d2c3686758485e8a51d3",
+    "bd7a11efd8281971bfcc3c13059361defe7124963a6b75c37aacc1b626fd0868",
+    "e7a4a0d9f1cbd76a257ffb4226fbd5aeab995dbdfac1d619f7e9d10fd432c244"
+   ],
+   "cited_articles": [],
+   "markers": 0,
+   "invalid": 0,
+   "claims": 0,
+   "uncited": 0,
+   "supported": 0,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": null,
+   "token_f1": null,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 109.07659999975294,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 85.9693000002153,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 105283.78689999954,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1902,
+     "output_tokens": 199,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0043455
+    }
+   ],
+   "totals": {
+    "ms": 105478.83279999951,
+    "llm_calls": 1,
+    "input_tokens": 1902,
+    "output_tokens": 199,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0043455
+   }
+  },
+  {
+   "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+   "gold": [
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+    "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9"
+   ],
+   "answer": "Yes, you can sell a specific service as a single \"product\" with a predefined price using Wix Stores [S2]. \n\nBefore you begin, keep in mind:\n* You need to add Wix Stores to your site and upgrade to a Premium plan or Studio plan that allows you to accept payments [S2].\n* You will need to manually schedule any appointments in your Booking calendar when selling your services as products [S2].\n* When creating the service in Products on your site's dashboard, you select **Physical product** and enter your service details, media, and price [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.834834635257721,
+   "source_articles": [
+    "97ce3bd714def2b1be299cc26c47a94325307a3e9f3d81193bd4ff1fa6ec002c",
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04",
+    "0adb4a4221072e99f5bb2e61eb3bc324ab6d386629e9d8c4614480390444b34a",
+    "e47dc2a17ee48c069b43ccb2fbfc440d6558e7f0e2abd53b121cdb59d35c68fe",
+    "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51"
+   ],
+   "cited_articles": [
+    "3dec532e992f98076ac901dce5d701b77b45261c14465c1e9d8e0deb95f24f04"
+   ],
+   "markers": 4,
+   "invalid": 0,
+   "claims": 4,
+   "uncited": 0,
+   "supported": 4,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": false,
+   "token_f1": 0.27329192546583847,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 117.3770000004879,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 98.58949999943434,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 113562.23350000073,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2052,
+     "output_tokens": 380,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.005928
+    },
+    {
+     "stage": "parse",
+     "ms": 0.17600000137463212,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 830.7050999992498,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 873,
+     "output_tokens": 83,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.00046939999999999997
+    },
+    {
+     "stage": "highlight",
+     "ms": 558.383400000821,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 115167.4645000021,
+    "llm_calls": 2,
+    "input_tokens": 2925,
+    "output_tokens": 463,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0063974
+   }
+  },
+  {
+   "question": "How can I add discounts to my service prices when customers pay for a plan?",
+   "gold": [
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418"
+   ],
+   "answer": "You can offer a set number of services at a discounted rate by connecting your Wix Bookings services to a pricing plan as a **Package** [S4][S5]. \n\nTo connect booking services to a pricing plan in your dashboard:\n1. Go to Pricing Plans in your dashboard [S5].\n2. Click **Edit** to update an existing plan or click **+ Create Plan** to make a new one [S5].\n3. Enter or update the name, tagline, and benefits as required [S5].\n4. Under **Connect & manage benefits**, select which content and services you want to include in the plan [S5].\n5. Select the checkbox beside the services to connect them to your plan, and select **Limited** to offer a Package (a set number of services at a discounted rate) [S5].\n6. Click **Save** [S5].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7809145450592041,
+   "source_articles": [
+    "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418",
+    "533cfd5834c9899cc617303c436760665cd3a454e9b58012d26931214741b270",
+    "3f18e67ea2bccc600c1e980728eaaf0ac1f6d5a479c746659b71dc335a69610d",
+    "8836700905e243988bf04c4487700a6b13d5e1bb1bd52a897cf5c3c12d212ef3",
+    "b0aee6bc345dbc77655c197e9f76ff71376890fce5993df413dbb60e9942df77"
+   ],
+   "cited_articles": [
+    "8836700905e243988bf04c4487700a6b13d5e1bb1bd52a897cf5c3c12d212ef3",
+    "b0aee6bc345dbc77655c197e9f76ff71376890fce5993df413dbb60e9942df77"
+   ],
+   "markers": 8,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 6,
+   "unsupported": 1,
+   "unverified": 0,
+   "cited_gold": false,
+   "token_f1": 0.3139240506329114,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 73.87300000118557,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 86.6476999999577,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 34130.195699999604,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2256,
+     "output_tokens": 642,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.008199
+    },
+    {
+     "stage": "parse",
+     "ms": 0.2213000007031951,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1014.490300000034,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1124,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006947
+    },
+    {
+     "stage": "highlight",
+     "ms": 598.433400000431,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 35903.861400001915,
+    "llm_calls": 2,
+    "input_tokens": 3380,
+    "output_tokens": 785,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0088937
+   }
+  },
+  {
+   "question": "I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.",
+   "gold": [
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb",
+    "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab",
+    "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8"
+   ],
+   "answer": "If changing the order of items in your CMS collection did not work, check the following limitations:\n\n- **Manual reordering availability:** Manual sorting by clicking and dragging the Reorder icon is only available in the Table layout and is not yet released in all Wix accounts [S1][S5].\n- **Dataset sorts overriding live site order:** If you are trying to change the order on your live site using Mirror on Site, any sorts you have added to datasets will override the order set in your mirrored collection view [S1][S2][S5].\n- **Unsupported collection types for mirroring:** Currently, it is not possible to enable Mirror on Site with external collections and Wix Blocks collections [S5].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8419615030288696,
+   "source_articles": [
+    "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab",
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb",
+    "6544f3b1d55a4cef996359c2173f3b685fb5bcf9d5533bf3c5c77035f74c9fd3",
+    "530ade1e17ca60b90db9ce80a5fc002026932dcc5927fecaa7e937e705a34ab5",
+    "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8"
+   ],
+   "cited_articles": [
+    "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab",
+    "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8",
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb"
+   ],
+   "markers": 6,
+   "invalid": 0,
+   "claims": 3,
+   "uncited": 0,
+   "supported": 3,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.3945578231292517,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 138.75569999981963,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 72.8147000008903,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 82879.1739999997,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 3544,
+     "output_tokens": 391,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0082485
+    },
+    {
+     "stage": "parse",
+     "ms": 0.15329999951063655,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 956.4271999988705,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 2865,
+     "output_tokens": 63,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.001017
+    },
+    {
+     "stage": "highlight",
+     "ms": 444.7593999993842,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 84492.08429999817,
+    "llm_calls": 2,
+    "input_tokens": 6409,
+    "output_tokens": 454,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.009265500000000001
+   }
+  },
+  {
+   "question": "How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?",
+   "gold": [
+    "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28"
+   ],
+   "answer": "You can import your external calendar in iCal format to keep your original Wix Hotels reservation calendar up to date [S5]. The sync is one way only, from iCal to the Wix Calendar [S5].\n\n1. Locate your iCal URL [S5].\n2. Go to your dashboard [S5].\n3. Click the Hotels tab [S5].\n4. Click to expand the Reservations tab [S5].\n5. Select iCal [S5].\n6. Click the Choose Type drop-down menu and select a room type [S5].\n7. Paste your iCal URL into the URL field [S5].\n8. (Optional) Click Add Calendar to add another room type and paste the iCal URL in the URL field [S5].\n9. Click Save [S5].\n\nIf you have multiple room types, you must add a different iCal URL for each room type [S5].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.806056559085846,
+   "source_articles": [
+    "741830b917b47d07623d3a3c82cfbd25e07c069f1f6fa32e1b1f67c2f29c145c",
+    "86d5e16fd47fac9d1c6025f1689de24302490f1bcb9da5901ec107a80472f36c",
+    "ae98415b4f34a32ad0fbea56b28ca9190fa0f5fd599f444517eb0134d5f4870f",
+    "99d35ee73f15bf91e17551ee31a48a2ea55c7cc903cd53a0de5dc0684d074de8",
+    "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28"
+   ],
+   "cited_articles": [
+    "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28"
+   ],
+   "markers": 12,
+   "invalid": 0,
+   "claims": 12,
+   "uncited": 0,
+   "supported": 12,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.6303030303030304,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 102.72439999971539,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 70.37730000047304,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 154615.8871000007,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1808,
+     "output_tokens": 472,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.006252
+    },
+    {
+     "stage": "parse",
+     "ms": 0.23499999952036887,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1113.7045999985276,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 708,
+     "output_tokens": 161,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006148999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 416.50899999876856,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 156319.4373999977,
+    "llm_calls": 2,
+    "input_tokens": 2516,
+    "output_tokens": 633,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0068669
+   }
+  },
+  {
+   "question": "My site is unable to provide a secure connection.",
+   "gold": [
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782"
+   ],
+   "answer": "If you are unable to view your site over a secure HTTPS connection, you can try the following troubleshooting steps:\n\n1. If you purchased your domain outside of Wix, check with your domain host to ensure that DNSSEC is not signed for your domain, as it can interrupt the propagation process [S2].\n2. Ensure that any HTML elements on your site only contain HTTPS code (and not `http://`), as HTTP code can cause your browser to indicate that your site is not fully secure [S2].\n3. To replace HTTP code in an HTML element, navigate to the page in your Editor, click the HTML element, click Edit Code, make sure the code under **Add your code here (HTTPS only)** does not contain `http://`, and click **Publish** at the top right of your Editor [S2].\n4. Update your device to the most recent operating system available from Apple or Windows, as older operating systems can sometimes fail to recognize a modern SSL Certificate [S2].\n5. If you are still unable to view your site over a secure HTTPS connection, submit a ticket with Wix Customer Care [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7766362428665161,
+   "source_articles": [
+    "7a41c2861f9b080e4c17b7dd870e5b3bdd92a9a8ba284b6f0018788f5d4abbbc",
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782",
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "08f931dbf03e7f9e628f4ec34209b5fb0233402203b64a89057ae421d82ea020",
+    "a90835e56e1d8c612dbed1fa900d14a6be4a1d9a8772ce1ed9915cd8971a9f76"
+   ],
+   "cited_articles": [
+    "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782"
+   ],
+   "markers": 5,
+   "invalid": 0,
+   "claims": 5,
+   "uncited": 0,
+   "supported": 5,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.3601440576230492,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 70.54769999922428,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 62.9570999990392,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 163544.46649999954,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2098,
+     "output_tokens": 611,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0077295
+    },
+    {
+     "stage": "parse",
+     "ms": 0.22420000095735304,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 891.9927000006282,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 688,
+     "output_tokens": 103,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0004639
+    },
+    {
+     "stage": "highlight",
+     "ms": 460.55359999991197,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 165030.74179999932,
+    "llm_calls": 2,
+    "input_tokens": 2786,
+    "output_tokens": 714,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0081934
+   }
+  },
+  {
+   "question": "User is inquiring about adding more menu titles to show in the header on their website.",
+   "gold": [
+    "df9f74cf9a89d202a31987b14b341e2568b71e795d65c737c3cc7c8b1f19061a"
+   ],
+   "answer": "In the Studio Editor, you can add items to your menu by following these steps:\n1. Select the menu [S2].\n2. Click Manage Menu [S2].\n3. Click + Add Item at the bottom [S2].\n4. Select the item you want to add, such as Main pages, Dynamic and app pages, Link, or Dropdown [S2].\n\nIn ADI, the menu in your header displays your site's page names or sections of your page (if you only have one page on your site) [S3]. To add a section to a one-page site so its title appears on your site menu:\n1. Hover over Add on the top bar [S5].\n2. Click Section to Page [S5].\n3. Click a section to add it to your site [S5].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7965658903121948,
+   "source_articles": [
+    "82b04186bc2c3f157a9daf6a700f90f1b5608f315d0c25aa7f09896c5c31cbb9",
+    "0425b3ae67f7d35ac6d0c29868e329c0aac4e0fe869bded26b393de9b8380b37",
+    "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+    "cac95951b8c6c24d11adde573ff5f3a1741b6d73ff5e4e9edb48e8d6d632d9c0",
+    "7286f2357dc2d55fbfbe4f873b4da5cdbb622946091c29df8ebb14653681027b"
+   ],
+   "cited_articles": [
+    "0425b3ae67f7d35ac6d0c29868e329c0aac4e0fe869bded26b393de9b8380b37",
+    "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+    "7286f2357dc2d55fbfbe4f873b4da5cdbb622946091c29df8ebb14653681027b"
+   ],
+   "markers": 8,
+   "invalid": 0,
+   "claims": 8,
+   "uncited": 0,
+   "supported": 8,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": false,
+   "token_f1": 0.49382716049382713,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 73.26549999925192,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 66.1485000000539,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 87601.88229999949,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2023,
+     "output_tokens": 701,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.008292
+    },
+    {
+     "stage": "parse",
+     "ms": 0.2387000004091533,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1126.1677999991662,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1502,
+     "output_tokens": 107,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0007180999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 533.4304000007251,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 89401.1331999991,
+    "llm_calls": 2,
+    "input_tokens": 3525,
+    "output_tokens": 808,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0090101
+   }
+  },
+  {
+   "question": "How can I delete items from a CMS collection?",
+   "gold": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb"
+   ],
+   "answer": "Before deleting an item, make sure you do not have any dynamic pages or references in another collection connected to it, as these links or references will break once the item is deleted [S1]. If your content is in both the optional Sandbox and Live collection, you need to delete the item in both locations [S1].\n\n1. Go to CMS in your site's dashboard [S1].\n2. Click the relevant collection [S1].\n3. Select the checkbox next to the item you want to delete (or hold down the Shift key while selecting the first and last items to select multiple items at once) [S1].\n4. Click Delete [S1].\n5. Click Delete to confirm [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.9081051349639893,
+   "source_articles": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb",
+    "832c8efcaab6c129db5592ee1e3c06fb03b557c00b0fc3013bd69170b643b12c",
+    "a5d68907355dec75c4a0719073499a65105adda8f709e073f4ed86267df6b6bd",
+    "c2767df20a9cf21855f1214f0e60e7441ab27349a032b1d2d2e2ae38cc9d6d1b",
+    "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb"
+   ],
+   "cited_articles": [
+    "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 7,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.8020304568527918,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 72.26139999875159,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 78.81569999881322,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 95006.97570000011,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 3182,
+     "output_tokens": 401,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0077805
+    },
+    {
+     "stage": "parse",
+     "ms": 0.20560000120894983,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1096.7710000004445,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 485,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.000503
+    },
+    {
+     "stage": "highlight",
+     "ms": 335.9035000012227,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 96590.93290000055,
+    "llm_calls": 2,
+    "input_tokens": 3667,
+    "output_tokens": 544,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0082835
+   }
+  },
+  {
+   "question": "Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.",
+   "gold": [
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8",
+    "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951"
+   ],
+   "answer": "To display navigation arrows on your slideshow:\n1. Click your slideshow in the editor [S1].\n2. Click the Layout icon [S1].\n3. Enable the **Show navigation arrows** toggle to display the arrows [S1].\n4. Drag the sliders to customize the size and offset [S1].\n\nTo find the **Change Slide Background** option:\n1. Click the slideshow in the editor [S3].\n2. Click the arrows next to the slide number to navigate to the relevant slide [S3].\n3. Click **Change Slide Background** [S3].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8434499502182007,
+   "source_articles": [
+    "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951",
+    "2e9085a789a8c51bf40949a518669c3d35cab79ae47c5a106649917d052d0865",
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8",
+    "e3eb64baf9e5f35644cc4b9ab0d00bc5172f9edfaed52da2534c8f499393ddfa",
+    "0f0d12c640c6348dc1b2eaff0ae490bc671af87b83fc8022bf72050885dd6936"
+   ],
+   "cited_articles": [
+    "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951",
+    "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 7,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.8387096774193549,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 72.03309999931662,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 59.239700000034645,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 92950.8668999988,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1823,
+     "output_tokens": 381,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.005592
+    },
+    {
+     "stage": "parse",
+     "ms": 0.14799999917158857,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1165.4246000016428,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1072,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006790999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 421.53329999928246,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 94669.24559999825,
+    "llm_calls": 2,
+    "input_tokens": 2895,
+    "output_tokens": 524,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0062711
+   }
+  },
+  {
+   "question": "I want to make a duplicate version in the dashboard of my site for testing and trying new things.",
+   "gold": [
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2"
+   ],
+   "answer": "You can duplicate your site from the dashboard to create a safe space for testing without affecting your live site [S2].\n\n1. Go to your site's dashboard [S2].\n2. Click Home on the left [S2].\n3. Click the Site Actions icon [S2].\n4. Click Duplicate Site [S2].\n5. Enter a name for the duplicate site [S2].\n6. Click Duplicate [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7955700159072876,
+   "source_articles": [
+    "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe",
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2",
+    "92d10851432767334626612ac87accef1cea68f37d33f0143d12b7149ec62884",
+    "c1e4799c5d2269bc35b2d505abf958d4cfcea3c13af6ecff836eec8adf08c0ed",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb"
+   ],
+   "cited_articles": [
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 7,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.5306122448979592,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 106.2063000008493,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 73.4255999996094,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 214387.32700000037,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2287,
+     "output_tokens": 325,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.005868
+    },
+    {
+     "stage": "parse",
+     "ms": 0.18400000044493936,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1146.6694999999163,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 506,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0005093
+    },
+    {
+     "stage": "highlight",
+     "ms": 378.98540000060166,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 216092.7978000018,
+    "llm_calls": 2,
+    "input_tokens": 2793,
+    "output_tokens": 468,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0063773
+   }
+  },
+  {
+   "question": "I need to know how to transfer the edited page from the copy version of my site to the original version.",
+   "gold": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09"
+   ],
+   "answer": "If both sites are in the Wix Editor, you can copy and paste regular pages from the copy version of your site to the original version [S2]. Note that in the Studio Editor, it is not possible to copy and paste pages between sites [S1].\n\nTo copy and paste a page in the Wix Editor:\n1. Click **Menus & Pages** on the left side of the Editor [S2].\n2. Right-click the relevant page and click **Copy** [S2].\n3. Open the Editor of the site you want to paste to [S2].\n4. Right-click anywhere on the screen and select **Paste**, or select **Paste & Apply Site Theme** to apply the target site's color and text themes [S2].\n5. In the Pages panel, enter the new page name and click **Done** [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8053038716316223,
+   "source_articles": [
+    "eb87db0f7310e0b9b8a5b83412a37dd9b16733e4325bf775f2d465175e6bf617",
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "4caf64495d252cdd4d75cc6aa0629a71a1cfa69ba3934cf219b9725e4b615d0c",
+    "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2",
+    "8c4d8178a94918f25335cb215426d1f02bff4eb1ac792d2b2fc48a773051e1f3"
+   ],
+   "cited_articles": [
+    "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+    "eb87db0f7310e0b9b8a5b83412a37dd9b16733e4325bf775f2d465175e6bf617"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 7,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.6757990867579909,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 72.7045999992697,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 63.01500000154192,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 129165.33739999977,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1929,
+     "output_tokens": 593,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.007341
+    },
+    {
+     "stage": "parse",
+     "ms": 0.20039999981236178,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1720.44249999999,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1050,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006725
+    },
+    {
+     "stage": "highlight",
+     "ms": 415.55930000140506,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 131437.25920000178,
+    "llm_calls": 2,
+    "input_tokens": 2979,
+    "output_tokens": 736,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0080135
+   }
+  }
+ ]
+}
