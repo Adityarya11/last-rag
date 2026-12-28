@@ -13,7 +13,7 @@ wheels/
 .env
 data/
 indexes/
-cache/
+/cache/
 
 # frontend
 frontend/node_modules/
