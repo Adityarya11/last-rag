@@ -7,9 +7,9 @@
  "model": "gemini-4-hydrogen",
  "prompt_version": "v2",
  "qa_set": "expertwritten",
- "n_planned": 60,
+ "n_planned": 30,
  "n_in_set": 200,
- "git": "8b68cf4",
+ "git": "86b636a",
  "prices": {
   "gemini-4-hydrogen": [
    1.5,
@@ -25,98 +25,98 @@
   ]
  },
  "prices_checked": "2026-12-27",
- "updated": "2026-12-28T08:46:33+00:00",
+ "updated": "2026-12-28T09:06:52+00:00",
  "summary": {
-  "n": 18,
-  "n_answered": 15,
+  "n": 30,
+  "n_answered": 26,
   "n_unverified_units": 0,
   "metrics": {
    "gate_refusal_rate": {
-    "mean": 0.05555555555555555,
+    "mean": 0.06666666666666667,
     "lo": 0.0,
     "hi": 0.16666666666666666,
-    "n": 18
+    "n": 30
    },
    "not_covered_rate": {
-    "mean": 0.11764705882352941,
+    "mean": 0.07142857142857142,
     "lo": 0.0,
-    "hi": 0.29411764705882354,
-    "n": 17
+    "hi": 0.17857142857142858,
+    "n": 28
    },
    "invalid_citation_rate": {
     "mean": 0.0,
     "lo": 0.0,
     "hi": 0.0,
-    "n": 15
+    "n": 26
    },
    "uncited_unit_rate": {
     "mean": 0.0,
     "lo": 0.0,
     "hi": 0.0,
-    "n": 15
+    "n": 26
    },
    "cited_gold_rate": {
-    "mean": 0.8,
-    "lo": 0.6,
+    "mean": 0.8846153846153846,
+    "lo": 0.7307692307692307,
     "hi": 1.0,
-    "n": 15
+    "n": 26
    },
    "supported_unit_rate": {
-    "mean": 0.9793650793650794,
-    "lo": 0.9476190476190478,
+    "mean": 0.9784798534798534,
+    "lo": 0.9519230769230769,
     "hi": 1.0,
-    "n": 15
+    "n": 26
    },
    "token_f1": {
-    "mean": 0.5301729959994295,
-    "lo": 0.4395859455421688,
-    "hi": 0.6244788349925254,
-    "n": 15
+    "mean": 0.5266066130757631,
+    "lo": 0.47123543938599266,
+    "hi": 0.584933218698548,
+    "n": 26
    }
   },
   "latency_ms": {
    "total": {
-    "p50": 105941.0131500008,
-    "p95": 194224.27838500068,
-    "n": 18
+    "p50": 90060.50524999865,
+    "p95": 196254.42059499907,
+    "n": 30
    },
    "embed": {
-    "p50": 79.63945000028616,
-    "p95": 194.54861999929557,
-    "n": 18
+    "p50": 99.54079999988608,
+    "p95": 188.0919599993831,
+    "n": 30
    },
    "retrieve": {
-    "p50": 73.12015000024985,
-    "p95": 88.43896999987918,
-    "n": 18
+    "p50": 77.23224999972444,
+    "p95": 142.56310500004471,
+    "n": 30
    },
    "gate": {
     "p50": 0.0,
     "p95": 0.0,
-    "n": 18
+    "n": 30
    },
    "generate": {
-    "p50": 105283.78689999954,
-    "p95": 192758.3329199995,
-    "n": 17
+    "p50": 90923.12094999943,
+    "p95": 194572.4061699987,
+    "n": 28
    },
    "parse": {
-    "p50": 0.20949999998265412,
-    "p95": 0.5571599991526451,
-    "n": 15
+    "p50": 0.2241000001959037,
+    "p95": 0.6693000004815985,
+    "n": 26
    },
    "verify": {
-    "p50": 1113.7045999985276,
-    "p95": 4229.8302000006515,
-    "n": 15
+    "p50": 1298.2973500020307,
+    "p95": 3705.774425000982,
+    "n": 26
    },
    "highlight": {
-    "p50": 444.7593999993842,
-    "p95": 632.4688200000309,
-    "n": 15
+    "p50": 517.9276000008031,
+    "p95": 947.353499998826,
+    "n": 26
    }
   },
-  "paid_equiv_usd_per_query": 0.007455861111111111
+  "paid_equiv_usd_per_query": 0.00798456
  },
  "queries": [
   {
@@ -1781,6 +1781,129 @@
    }
   },
   {
+   "question": "Im inquiring about the refund policy for canceling my Premium Light account.",
+   "gold": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "answer": "Wix offers a 14-day, money-back guarantee for new Premium or Studio site plans, meaning you are eligible for a full refund if you purchased your plan within the last 14 days [S2]. Both monthly and yearly plans include this 14-day money-back period [S2].\n\nHowever, the 14-day refund policy does not apply to plan renewals or upgrades of existing plans [S2]. If you do not meet these requirements but still believe you deserve a refund, you can contact Wix to have your request reviewed [S2].\n\nTo receive a full refund, simply cancel your site plan within the first 14 days of purchasing it [S2]. If you are eligible, your payment method will be refunded automatically, though it can take up to 20 business days to appear on your credit card statement [S2]. Once you cancel, your site plan is immediately deactivated and you can no longer use Wix's premium features [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7381305694580078,
+   "source_articles": [
+    "b9252e3bcfd33d8b842d88e9f3f2470786f76d5181a328a0c27d20b9e53cbc08",
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8",
+    "fe96e8d30660cddea22d10670b66becd3544c45a2f7674f4b1fd8eb9c311a757",
+    "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+    "a5412e70f09fa591abef338c83fd97a6093e4cffc08a7517708b0e01a2ca91c0"
+   ],
+   "cited_articles": [
+    "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8"
+   ],
+   "markers": 7,
+   "invalid": 0,
+   "claims": 7,
+   "uncited": 0,
+   "supported": 7,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.5252525252525253,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 0.8054999998421408,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 0.6558000004588393,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 20264.740200000233,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2444,
+     "output_tokens": 559,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0078585
+    },
+    {
+     "stage": "parse",
+     "ms": 0.7129000005079433,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1400.1834000009694,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1116,
+     "output_tokens": 143,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006923
+    },
+    {
+     "stage": "highlight",
+     "ms": 650.3961000016716,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 22317.493900003683,
+    "llm_calls": 2,
+    "input_tokens": 3560,
+    "output_tokens": 702,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.008550799999999999
+   }
+  },
+  {
    "question": "I need to know how to clear my browser cache.",
    "gold": [
     "67b2ea3d053a9791a200c8dbdded565fa8ccccb50d375cca1c745ecefba17e88"
@@ -2095,6 +2218,131 @@
    }
   },
   {
+   "question": "I'm attempting to redesign the product page of my Wix Store. I need guidance on customizing the layout, image display & button text.",
+   "gold": [
+    "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551",
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91"
+   ],
+   "answer": "To customize image display on the Product Page in the Wix Editor:\n1. Go to your editor [S4].\n2. Click Pages & Menu on the left side of the editor, click Store Pages, and then click Product Page [S4].\n3. Click the Product Page element on your page and click Settings [S4].\n4. Click the Layout tab [S4].\n5. Choose an option from the Image ratio drop-down [S4].\n6. Choose Crop (to crop images to the same size) or Fit (to display the entire image) under How's image resized? [S4].\n\nTo customize image display on the Product Page in the Studio Editor:\n1. Go to your editor [S4].\n2. Click Pages on the left side of the editor and click your Product page under Store Pages [S4].\n3. Click the Product Page element on your page, and then click the Gallery element on your page [S4].\n4. Click Change Layout, select a layout, and click Customize Layout [S4].\n5. Customize your image using the available options [S4].\n\nTo customize info section layouts and button text on the Product Page:\n1. Click the Design tab to customize the Product Page design [S1].\n2. Under Info Sections, select a layout (Collapse, Stack, Tabs, or Columns) and customize it using the available options [S1].\n3. Under Buttons, customize the Add to Cart button (and repeat for the Buy / Subscribe Now button) by selecting a text font and color [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8463215231895447,
+   "source_articles": [
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91",
+    "911933a5c6399d43c7d459b17417ed6abb61185a260a4a096fb94a92db54491f",
+    "3ee784bd8912888e97b4e792c6fe3e39bc1ce11ed88dd671670aa416762df319",
+    "ed030b47bf62a40570f557ee4960a042ad95eabfcf006133d6b6a32cd9696fa7",
+    "bb8b741119a897cab55d7549b0eacac692489ed00739dc391f3c190127206acd"
+   ],
+   "cited_articles": [
+    "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91",
+    "ed030b47bf62a40570f557ee4960a042ad95eabfcf006133d6b6a32cd9696fa7"
+   ],
+   "markers": 14,
+   "invalid": 0,
+   "claims": 14,
+   "uncited": 0,
+   "supported": 14,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.5685279187817259,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 22.424599999794737,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 0.3871000008075498,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 25119.687099999283,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2719,
+     "output_tokens": 924,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0110085
+    },
+    {
+     "stage": "parse",
+     "ms": 0.34450000021024607,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1503.8411999994423,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1472,
+     "output_tokens": 289,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0011641
+    },
+    {
+     "stage": "highlight",
+     "ms": 608.1039000000601,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 27254.788399999597,
+    "llm_calls": 2,
+    "input_tokens": 4191,
+    "output_tokens": 1213,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.012172599999999999
+   }
+  },
+  {
    "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
    "gold": [
     "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
@@ -2219,6 +2467,1194 @@
     "output_tokens": 885,
     "cost_usd": 0.0,
     "paid_equiv_usd": 0.0095781
+   }
+  },
+  {
+   "question": "I want to know how to add a subscribe form to my site.",
+   "gold": [
+    "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3"
+   ],
+   "answer": "You can add a subscribe form to your site using the Wix Editor, Studio Editor, or ADI [S1][S3][S4].\n\nIn the Wix Editor or Studio Editor:\n1. Go to your editor [S2][S4].\n2. Click Add Elements on the left side of the editor [S2][S4].\n3. Click Contact & Forms [S2][S3].\n4. Scroll down to the Subscribe section, select a form, and drag it onto your site [S2][S3][S4].\n5. Click Publish [S3].\n\nIn ADI (to add a subscribe form to a page):\n1. Click Add on the top bar inside ADI [S1].\n2. Click Section to Page [S1].\n3. Click Subscribe [S1].\n4. Select the layout you want to use [S1].\n\nIn ADI (to add a subscribe form to your site's footer):\n1. Click the footer in the ADI builder [S1].\n2. Select the checkbox next to Subscribe on the left [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8342270851135254,
+   "source_articles": [
+    "d46a9df4489f79b489434a779b535ff7e48460da1ca04b6812a74a7138032366",
+    "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3",
+    "773d4e9c66d6af39fe68ed82243eed869df6e7ac0e26cd09fb647b119ff53cf0",
+    "3834f22ffea1bcfbe81e0babcb3ad64bc29b0fb3cdc6417c8b66be2350b3ea3e",
+    "be611b520461922bdebc00899e69b47b1f58f403e987f9ca6ad55de78598b653"
+   ],
+   "cited_articles": [
+    "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3",
+    "3834f22ffea1bcfbe81e0babcb3ad64bc29b0fb3cdc6417c8b66be2350b3ea3e",
+    "773d4e9c66d6af39fe68ed82243eed869df6e7ac0e26cd09fb647b119ff53cf0",
+    "d46a9df4489f79b489434a779b535ff7e48460da1ca04b6812a74a7138032366"
+   ],
+   "markers": 19,
+   "invalid": 0,
+   "claims": 12,
+   "uncited": 0,
+   "supported": 12,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.5256410256410257,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 0.504300001921365,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 0.13450000187731348,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 4271.478300001036,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2314,
+     "output_tokens": 746,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.009066
+    },
+    {
+     "stage": "parse",
+     "ms": 0.5385000004025642,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1372.2102000028826,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 2041,
+     "output_tokens": 247,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0012297999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 761.1122999987856,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 6405.978100006905,
+    "llm_calls": 2,
+    "input_tokens": 4355,
+    "output_tokens": 993,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.010295799999999999
+   }
+  },
+  {
+   "question": "Im having trouble with the verification process for my Wix Payments account. Specifically, my documents arent being accepted.",
+   "gold": [
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "answer": "To ensure your documents are accepted during the Wix Payments verification process, check that they meet these requirements:\n\n1. **Country of issue:** All documents must be issued within the same country you selected as your business location, though for a business Wix Payments account, your ID may be issued from any Wix Payments supported country [S1].\n2. **Photo ID type and status:** Your photo ID must be an active, non-expired passport, driver's license, or government-issued ID card [S1].\n3. **Photo ID image quality:** The photo must be in color, straightened (not angled or rotated), show all 4 borders and corners, have no blocked or blacked-out information, and not be blurry, overexposed, or copied from another source (such as a screenshot) [S1].\n4. **Photo ID details:** Your first, middle, and last name and your birth date in your Wix Payments account must match those on your ID [S1].\n5. **Additional Photo ID rules:** For passports with a Machine-Readable Zone (MRZ), the MRZ must be visible, and for driver's licenses or government-issued ID cards, you must send a separate file for each side [S1].\n6. **File format and size:** Documents must be in HEIC, JPEG, JPG, PDF, or PNG format, with a maximum file size of 10 MB and a minimum file size of 1 KB for PDF or 100 KB for other formats [S1].\n7. **Address verification:** Your address verification document (such as a utility bill) must have been issued within the last 6 months, and PO Boxes are not accepted as a valid address [S2][S3].\n8. **Bank details:** Your bank statement or document should include the bank logo, your account number, and the account holder name [S3].\n\nIf 7 business days have already passed and you have verified that your information is correct and matches your bank account details, contact Wix Customer Care for further investigation [S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8508666753768921,
+   "source_articles": [
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+    "93d5875467583fb38ea5fbb42570469941d1cad5e50e76c0537f4d290ce05d25"
+   ],
+   "cited_articles": [
+    "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489",
+    "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465",
+    "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3"
+   ],
+   "markers": 10,
+   "invalid": 0,
+   "claims": 9,
+   "uncited": 0,
+   "supported": 9,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.4245810055865922,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 0.509299999976065,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 0.36530000033963006,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 198460.81019999838,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 3744,
+     "output_tokens": 897,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0123435
+    },
+    {
+     "stage": "parse",
+     "ms": 0.4585999995470047,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1503.3260000000155,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 3164,
+     "output_tokens": 183,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0014066999999999999
+    },
+    {
+     "stage": "highlight",
+     "ms": 1107.4633999996877,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 201072.93279999794,
+    "llm_calls": 2,
+    "input_tokens": 6908,
+    "output_tokens": 1080,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0137502
+   }
+  },
+  {
+   "question": "I want to create a new domain name and website with Wix.",
+   "gold": [
+    "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b"
+   ],
+   "answer": "You can create a new site in your Wix account, and there is no limit to the number of sites you can have [S3]. Before you can assign a domain to your site, you must upgrade it with a plan [S1][S3].\n\nTo purchase a new domain from Wix:\n1. Go to Domains in your Wix account [S2].\n2. Click Get a New Domain [S2].\n3. Enter a domain name and extension in the search field, then click Search [S2].\n4. If the domain is available, click Get It [S2].\n5. Select the registration period and click Continue [S2].\n6. Enter or edit your contact information and click Continue [S2].\n7. Select the relevant option under Privacy & Security and click Continue [S2].\n8. Select your payment method and click Submit Purchase [S2].\n\nAfter purchasing your domain, you can assign it to your site from the Domains page in your Wix account [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8323763608932495,
+   "source_articles": [
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8",
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb",
+    "4d67d4b89df26275fc54eaf3ce2549826f6ad7ced9914d2aa0ef91ba37441900",
+    "6b60916bdc3ca28b922c152bd610d2102786b2a3ec7baeba8740f071174a966f"
+   ],
+   "cited_articles": [
+    "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+    "0517ef7fc15c24736f5daac3aa4c44d91384bd4ebbb09274c485c94ba8a69cc8",
+    "980e541460695158ebe5680a64a0dd3678db609686b91b2186643b294fb8a4cb"
+   ],
+   "markers": 12,
+   "invalid": 0,
+   "claims": 11,
+   "uncited": 0,
+   "supported": 11,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.4724919093851133,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 154.003499999817,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 148.09950000017125,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 105446.29290000012,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2211,
+     "output_tokens": 658,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0082515
+    },
+    {
+     "stage": "parse",
+     "ms": 0.2893999990192242,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1449.1505999994843,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1512,
+     "output_tokens": 225,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0010160999999999998
+    },
+    {
+     "stage": "highlight",
+     "ms": 1009.4338999988395,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 108207.26979999745,
+    "llm_calls": 2,
+    "input_tokens": 3723,
+    "output_tokens": 883,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0092676
+   }
+  },
+  {
+   "question": "I need to track the status of chargeback #1124381935-1.",
+   "gold": [
+    "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da"
+   ],
+   "answer": "I couldn't find this in the Wix help center articles I have, so I won't guess.",
+   "gate_refused": true,
+   "not_covered": false,
+   "best_similarity": 0.7315956354141235,
+   "source_articles": [],
+   "cited_articles": [],
+   "markers": 0,
+   "invalid": 0,
+   "claims": 0,
+   "uncited": 0,
+   "supported": 0,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": null,
+   "token_f1": null,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 171.55540000021574,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 209.26289999988512,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 380.81830000010086,
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0
+   }
+  },
+  {
+   "question": "I am inquiring about the steps to publish my website in the real world.",
+   "gold": [
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274"
+   ],
+   "answer": "In the Wix Editor, you can publish your site by following these steps [S1]:\n1. Click Publish at the top right of the editor [S1].\n2. (Optional) Click View Site to see your live site [S1].\n3. Click Done to return to the editor [S1].\n\nIn ADI, you can publish your site by following these steps [S2]:\n1. Click Publish on the top bar inside ADI [S2].\n2. Choose the type of domain you want and click Publish & Continue [S2].\n3. Click View Site to see your site live online [S2].\n\nIn the Studio Editor, click Publish at the top right of the Editor to make your changes live [S5].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7956348657608032,
+   "source_articles": [
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "b90e622132c5500a0993a952e8f7614094d046694ca72fcd3520ebf8fd8121ec",
+    "aff981aa2d24b04bb5cbe543433ad2d400e3d97085bafd3b3cece3a3ff0d4463",
+    "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044",
+    "6beaa15cf0c7d10349e1e0346014330977090a302b7f09306d05a00ee3851022"
+   ],
+   "cited_articles": [
+    "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+    "6beaa15cf0c7d10349e1e0346014330977090a302b7f09306d05a00ee3851022",
+    "b90e622132c5500a0993a952e8f7614094d046694ca72fcd3520ebf8fd8121ec"
+   ],
+   "markers": 9,
+   "invalid": 0,
+   "claims": 9,
+   "uncited": 0,
+   "supported": 9,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.4406779661016949,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 157.12580000035814,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 135.79639999989013,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 14395.961099999113,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2206,
+     "output_tokens": 399,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0063015
+    },
+    {
+     "stage": "parse",
+     "ms": 0.18699999964155722,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 2330.717299999378,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1338,
+     "output_tokens": 120,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0007014
+    },
+    {
+     "stage": "highlight",
+     "ms": 720.4146000003675,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 17740.20219999875,
+    "llm_calls": 2,
+    "input_tokens": 3544,
+    "output_tokens": 519,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.007002899999999999
+   }
+  },
+  {
+   "question": "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+   "gold": [
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+    "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9"
+   ],
+   "answer": "To check which PayPal account is connected to your site:\n1. Go to Accept Payments on your site's dashboard. [S1]\n2. Click Manage next to PayPal. [S1]\n3. View your current provider credentials in the Account information section. [S1]\n\nFor information on where a payment or payout went, contact PayPal directly, as payouts are managed by your payment provider. [S2][S4]",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.7473296523094177,
+   "source_articles": [
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+    "d38961fb3283e17f8f8acef6089260b1c0f6ff2148901bdb9b5229a7542eec57",
+    "59dfec2f16c8f8843643cc409b2067571ce7a9ea21e630b19b9f11fe7db12af9",
+    "e975dbae1561cc7edfe4dc447f8ccd82b2bbc8ab546a7197d8f5abd05bd8c257"
+   ],
+   "cited_articles": [
+    "59dfec2f16c8f8843643cc409b2067571ce7a9ea21e630b19b9f11fe7db12af9",
+    "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+    "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8"
+   ],
+   "markers": 5,
+   "invalid": 0,
+   "claims": 4,
+   "uncited": 0,
+   "supported": 3,
+   "unsupported": 1,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.5245901639344261,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 148.13340000000608,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 94.86710000055609,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 10999.534900000072,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 4186,
+     "output_tokens": 577,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0106065
+    },
+    {
+     "stage": "parse",
+     "ms": 0.3028999999514781,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1224.3845000011788,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 2512,
+     "output_tokens": 83,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0009611
+    },
+    {
+     "stage": "highlight",
+     "ms": 726.6456000015751,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 13193.868400003339,
+    "llm_calls": 2,
+    "input_tokens": 6698,
+    "output_tokens": 660,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.011567599999999999
+   }
+  },
+  {
+   "question": "I created a website using the Wix Editor, but it\u2019s not responsive.",
+   "gold": [
+    "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7"
+   ],
+   "answer": "Wix sites built in the Wix Editor are not fully responsive by default, though you can make them more responsive by using full-width elements that expand to fill the entire width of the screen [S1].\n\nTo improve responsiveness in the Wix Editor:\n1. Use full-width and responsive elements, such as strips and columns, full-width slideshows, horizontal menus and lines, and galleries or Wix apps that have a Stretch icon [S1].\n2. Keep non-responsive elements that cannot be stretched to full width (such as text boxes and images) within the vertical grid lines so they appear correctly on most screen sizes [S1].\n3. Avoid placing non-responsive elements (such as images, text, and shapes) on top of responsive elements like strips, as this can cause differences in how your page looks across different browsers or devices [S1].\n\nIf you are looking for complete responsiveness, you can build responsive sites using the Studio Editor in Wix Studio [S1][S2].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8227306604385376,
+   "source_articles": [
+    "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7",
+    "9891eff2151031b155b7c45a5f6ee0f355be8e0901271a886ae24bff3b438dea",
+    "36f8bcdcc4c13d06274c2d6da10fa309d81e587eb25ceb2327b66f3ea138e875",
+    "17181058a8efccf5946b01f02946a3a64801278883411625fa61c7e78f3d141d",
+    "97958868bc908bd04592e8f34fff59512bc8967fa6108ffd69b06b275dc4b002"
+   ],
+   "cited_articles": [
+    "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7",
+    "9891eff2151031b155b7c45a5f6ee0f355be8e0901271a886ae24bff3b438dea"
+   ],
+   "markers": 6,
+   "invalid": 0,
+   "claims": 5,
+   "uncited": 0,
+   "supported": 5,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.6382978723404256,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 185.77469999945606,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 103.46509999908449,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 9191.61449999956,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2740,
+     "output_tokens": 522,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.008025
+    },
+    {
+     "stage": "parse",
+     "ms": 0.22399999943445437,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1133.8171000006696,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1341,
+     "output_tokens": 103,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0006598
+    },
+    {
+     "stage": "highlight",
+     "ms": 504.2974000007234,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 11119.192799998928,
+    "llm_calls": 2,
+    "input_tokens": 4081,
+    "output_tokens": 625,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0086848
+   }
+  },
+  {
+   "question": "Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.",
+   "gold": [
+    "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072"
+   ],
+   "answer": "If you followed the steps to change your browser tab title and it is still not working, check the following:\n\n1. Make sure you published your site after entering the page title under Title tag [S1].\n2. Try removing any custom code you added to your site, as adding custom code may affect your browser tab title [S1].\n3. Wait for search engines to crawl your site to update your page's title tag, or submit your page's URL to search engines to try to speed up the process [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8586229681968689,
+   "source_articles": [
+    "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072",
+    "84fdb68bc623a355ee6f38b2b6963c5f522a337beab301ff25e5db49ba836bf6",
+    "86b96b9f88efe6e11aa0e28e5cbe92ea7ccddb9dab49f884f353bd12dc55aad3",
+    "a4e961a185fa6ceaa1bce7766f2ae55a7b1a1e337493f07fa6cf68a10834bb1c",
+    "01bf05a59e5c4c0a444a6d45c80cca1e19a3be452368e449842fbbd97d990030"
+   ],
+   "cited_articles": [
+    "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072"
+   ],
+   "markers": 3,
+   "invalid": 0,
+   "claims": 3,
+   "uncited": 0,
+   "supported": 3,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.4717948717948718,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 137.19989999844984,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 82.43539999966742,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 2604.4147000029625,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2096,
+     "output_tokens": 292,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.005334
+    },
+    {
+     "stage": "parse",
+     "ms": 0.2224000018031802,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 2198.606199999631,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 549,
+     "output_tokens": 63,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.00032219999999999997
+    },
+    {
+     "stage": "highlight",
+     "ms": 305.8526000022539,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 5328.731200004768,
+    "llm_calls": 2,
+    "input_tokens": 2645,
+    "output_tokens": 355,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0056562
+   }
+  },
+  {
+   "question": "I want to know how to do tests with orders in Wix Stores.",
+   "gold": [
+    "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744"
+   ],
+   "answer": "You can place a test order in Wix Stores to preview the checkout process before launching your online store [S1].\n\n1. Set up your site so that you can run through checkout without it being available to customers [S1].\n2. Log in to your site's Members Area [S1].\n3. Select a store product to test the checkout process [S1].\n\nOnly the site owner can preview the checkout process, not site Admins or people with other roles and permissions [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8313517570495605,
+   "source_articles": [
+    "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744",
+    "003efbd783d316797b64972d68a75e557b942ac0b4f21fee4b7242ac4b783331",
+    "d7e36c3d34f78301fcc617f1f3d0e49c41d2a028172581efd693bb0351e50b57",
+    "eefa364831fdb01ae86ee46473e7ed3e349b9f9ee1a86702844b2d9d475ae921",
+    "9d61f9311b7b1355b19d957f22eb1a2cc7c3053536bf2c5e0927343580f17275"
+   ],
+   "cited_articles": [
+    "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744"
+   ],
+   "markers": 5,
+   "invalid": 0,
+   "claims": 5,
+   "uncited": 0,
+   "supported": 5,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.4497607655502392,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 163.80080000089947,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 81.9896000011795,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 5701.333699998941,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1632,
+     "output_tokens": 567,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0067005
+    },
+    {
+     "stage": "parse",
+     "ms": 0.20179999955871608,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 2416.4312000011705,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 400,
+     "output_tokens": 103,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0003775
+    },
+    {
+     "stage": "highlight",
+     "ms": 323.67320000048494,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 8687.430300002234,
+    "llm_calls": 2,
+    "input_tokens": 2032,
+    "output_tokens": 670,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.007078
+   }
+  },
+  {
+   "question": "Im looking to create an automation for a standard Wix form.",
+   "gold": [
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed"
+   ],
+   "answer": "1. Go to Automations in your site's dashboard [S1].\n2. Click + New Automation [S1].\n3. Click + Start from Scratch (or search for a keyword like \"forms\" to use a suggested automation) [S1].\n4. Click the title to give your automation a name [S1].\n5. In the Trigger section, click Wix Forms (blue icon) [S1].\n6. Select a trigger under Select a trigger: either \"Option chosen on a form\" (then select a form and a choice field) or \"Form submitted\" (then choose Any or Specific forms) [S1].\n7. Click the Limit frequency to drop-down to set the trigger frequency (Don't limit, Once per contact, or Once per contact every 24hrs) [S1].\n8. (Optional) Add a delay between a trigger and its action, or add a condition to make the automation occur when certain conditions are met [S1].\n9. Choose an action to decide how to respond to the trigger (for example, send an email, a chat message, or a push notification), and optionally add a chain of follow-up actions [S1].\n10. Click Activate to save and activate the automation [S1].\n\nIf you are using Old Forms, click the form on your site, click Form Settings, go to the Automations tab, click Create under a recommended automation, optionally customize it, and click Activate [S1].",
+   "gate_refused": false,
+   "not_covered": false,
+   "best_similarity": 0.8456777930259705,
+   "source_articles": [
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed",
+    "ac8d3a165449b001cc93503cf53bd76bf8084933d7c60902a493e16f5e9328e2",
+    "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6",
+    "932f43582dff69111c909f636a0d485daec605c575186a251f8e827bd9cac9e2",
+    "1b347bdcb2e5fb7af4417c4905fbe53895009ff325bad417d5661e13c06099a7"
+   ],
+   "cited_articles": [
+    "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed"
+   ],
+   "markers": 11,
+   "invalid": 0,
+   "claims": 11,
+   "uncited": 0,
+   "supported": 11,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": true,
+   "token_f1": 0.6975609756097562,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 128.07729999985895,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 75.64880000063567,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 4671.469799999613,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 2049,
+     "output_tokens": 982,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0104385
+    },
+    {
+     "stage": "parse",
+     "ms": 0.23080000028130598,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "verify",
+     "ms": 1399.9960999990435,
+     "cache_hit": false,
+     "model": "gemini-3.5-flash-lite",
+     "calls": 1,
+     "input_tokens": 1021,
+     "output_tokens": 224,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0008663
+    },
+    {
+     "stage": "highlight",
+     "ms": 608.5536999999022,
+     "cache_hit": false,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    }
+   ],
+   "totals": {
+    "ms": 6883.976499999335,
+    "llm_calls": 2,
+    "input_tokens": 3070,
+    "output_tokens": 1206,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0113048
    }
   }
  ]
