@@ -66,7 +66,7 @@ free [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
 uv sync
-echo "GEMINI_API_KEY=your-key" > .env
+echo "GEMINI_API_KEY=your-key" > .env   # more keys: GEMINI_API_KEY_1, _2, ... are rotated
 
 # download the articles and build the search index (needs the GPU, one time)
 uv run --no-sync python -c "from lastrag.index import open_table; open_table('html', 'section')"

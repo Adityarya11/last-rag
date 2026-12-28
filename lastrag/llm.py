@@ -125,16 +125,31 @@ class Throttle:
         self._lock = threading.Lock()
         self._slots: dict[str, deque[float]] = defaultdict(deque)
 
-    def reserve(self, model: str, now: float) -> float:
+    def reserve(self, model: str, now: float, key_index: int = 0) -> float:
         """Books the next free slot and returns how many seconds to wait for it."""
         limit = _rpm(model)
         with self._lock:
-            slots = self._slots[model]
+            # every key has its own per-minute allowance
+            slots = self._slots[f"{key_index}/{model}"]
             start = now
             if len(slots) == limit:
                 start = max(now, slots.popleft() + WINDOW_SECONDS)
             slots.append(start)
         return start - now
+
+
+def api_keys() -> list[str]:
+    """GEMINI_API_KEY and GEMINI_API_KEY_1, _2, ... in order, skipping empty ones."""
+    keys = []
+    for name in sorted(os.environ, key=_key_order):
+        if re.fullmatch(r"GEMINI_API_KEY(_\d+)?", name) and os.environ[name].strip():
+            keys.append(os.environ[name].strip())
+    return keys
+
+
+def _key_order(name: str) -> int:
+    number = name.removeprefix("GEMINI_API_KEY_")
+    return int(number) if number.isdigit() else 0
 
 
 def _rpm(model: str) -> int:
@@ -151,7 +166,10 @@ class LLM:
         timeout_seconds: float = 60.0,
         sleep: Callable[[float], None] = time.sleep,
     ):
-        self._client = client
+        self._clients = [client] if client is not None else None
+        self._dead: dict[str, set[int]] = defaultdict(set)  # model to spent keys
+        self._turn = 0
+        self._pick_lock = threading.Lock()
         self.cache = cache
         self.attempts = attempts
         self.timeout_seconds = timeout_seconds
@@ -159,11 +177,12 @@ class LLM:
         self._throttle = Throttle()
 
     @property
-    def client(self):
+    def clients(self) -> list:
         # created on the first call, so the app can start without a key
-        if self._client is None:
+        if self._clients is None:
             load_dotenv()
-            if not os.environ.get("GEMINI_API_KEY"):
+            keys = api_keys()
+            if not keys:
                 raise MissingKey(
                     "There is no GEMINI_API_KEY in .env, so new questions can't be "
                     "answered. Questions answered before still work."
@@ -173,8 +192,29 @@ class LLM:
                 timeout=int(self.timeout_seconds * 1000),
                 retry_options=types.HttpRetryOptions(attempts=1),  # retried here
             )
-            self._client = genai.Client(http_options=options)
-        return self._client
+            self._clients = []
+            for key in keys:
+                self._clients.append(genai.Client(api_key=key, http_options=options))
+        return self._clients
+
+    def _pick(self, model: str) -> int:
+        """The next key that still has quota for this model, taking turns."""
+        clients = self.clients
+        with self._pick_lock:
+            usable = []
+            for index in range(len(clients)):
+                if index not in self._dead[model]:
+                    usable.append(index)
+            if not usable:
+                raise QuotaExhausted(
+                    f"{model}: daily quota used up on all {len(clients)} keys"
+                )
+            self._turn += 1
+            return usable[self._turn % len(usable)]
+
+    def _retire(self, model: str, index: int) -> None:
+        with self._pick_lock:
+            self._dead[model].add(index)
 
     def complete(
         self,
@@ -193,9 +233,9 @@ class LLM:
 
         config = _config(system, json_schema, thinking)
 
-        def call() -> tuple[object, float]:
+        def call(client) -> tuple[object, float]:
             start = time.perf_counter()
-            response = self.client.models.generate_content(
+            response = client.models.generate_content(
                 model=model, contents=prompt, config=config
             )
             return response, _ms_since(start)
@@ -224,9 +264,10 @@ class LLM:
     def decide(self, question: str, context: str) -> bool | None:
         """Yes or no from the Decisions API, or None if it could not answer."""
         questions = {"q": {"type": "noul", "instructions": question}}
-        self._wait_for_slot(DECISION)
+        index = self._pick(DECISION)
+        self._wait_for_slot(DECISION, index)
         try:
-            response = self.client.decisions.create(
+            response = self.clients[index].decisions.create(
                 model=DECISION, input=context, questions=questions
             )
             return response.answers["q"].noul >= YES_THRESHOLD
@@ -247,32 +288,39 @@ class LLM:
         if self.cache is not None:
             self.cache.put("llm", key, asdict(result))
 
-    def _wait_for_slot(self, model: str) -> None:
-        wait = self._throttle.reserve(model, time.monotonic())
+    def _wait_for_slot(self, model: str, key_index: int) -> None:
+        wait = self._throttle.reserve(model, time.monotonic(), key_index)
         if wait > 0:
             self._sleep(wait)
 
     def _with_retries(self, model: str, call: Callable):
-        """Runs call(), waiting and trying again when the failure may pass."""
-        for attempt in range(1, self.attempts + 1):
-            self._wait_for_slot(model)
+        """Runs call(client), waiting and trying again when the failure may pass."""
+        attempt = 1
+        while True:
+            index = self._pick(model)
+            self._wait_for_slot(model, index)
             start = time.perf_counter()
             try:
-                return call()
+                return call(self.clients[index])
             except (errors.APIError, httpx2.TransportError) as e:
                 # a failed attempt may still count against the daily quota
                 reason = getattr(e, "code", None) or type(e).__name__
                 seconds = _ms_since(start) / 1000
                 log.warning(
                     f"{model}: attempt {attempt} of {self.attempts} failed "
-                    f"after {seconds:.0f} s ({reason})"
+                    f"after {seconds:.0f} s ({reason}, key {index + 1})"
                 )
                 failure = _failure(model, e)
                 if failure is e:
                     raise
-                if isinstance(failure, QuotaExhausted) or attempt == self.attempts:
+                if isinstance(failure, QuotaExhausted):
+                    # this key is spent; the next try uses another one, free of charge
+                    self._retire(model, index)
+                    continue
+                if attempt == self.attempts:
                     raise failure from e
                 self._sleep(_retry_delay(e, attempt))
+                attempt += 1
 
 
 class TokenStream:
@@ -316,11 +364,11 @@ class TokenStream:
             self._llm._store(self._key, result)
         self.last = result
 
-    def _open(self) -> tuple[float, object, Iterator]:
+    def _open(self, client) -> tuple[float, object, Iterator]:
         """Starts the request and waits for the first chunk."""
         start = time.perf_counter()
         chunks = iter(
-            self._llm.client.models.generate_content_stream(
+            client.models.generate_content_stream(
                 model=self._model, contents=self._prompt, config=self._config
             )
         )

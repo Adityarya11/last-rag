@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import logging
-import os
 from collections.abc import Iterator
 from contextlib import asynccontextmanager
 from functools import lru_cache
@@ -25,7 +24,7 @@ from .cache import NAMESPACES, Cache
 from .data import load_qa
 from .evaluate import EVAL_SETS
 from .gate import load_threshold
-from .llm import FLASH_LITE, HYDROGEN, LLM, PRICES, PRICES_CHECKED
+from .llm import FLASH_LITE, HYDROGEN, LLM, PRICES, PRICES_CHECKED, api_keys
 from .pipeline import ChatConfig, Pipeline
 from .retrieve import Retriever, RetrieverConfig
 
@@ -112,7 +111,7 @@ class ClearBody(BaseModel):
 
 @app.get("/api/health")
 def health() -> dict:
-    key_present = bool(os.environ.get("GEMINI_API_KEY"))
+    key_present = bool(api_keys())
     return {"ready": app.state.ready, "key_present": key_present}
 
 

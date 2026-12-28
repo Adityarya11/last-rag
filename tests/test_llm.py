@@ -1,4 +1,5 @@
 import json
+import os
 from types import SimpleNamespace
 
 import httpx2
@@ -16,6 +17,7 @@ from lastrag.llm import (
     QuotaExhausted,
     RateLimited,
     Throttle,
+    api_keys,
     paid_equiv,
 )
 
@@ -149,9 +151,47 @@ def test_per_minute_429_that_never_clears_raises_rate_limited(cache):
 
 def test_per_day_429_raises_at_once(cache):
     llm, client, sleeps = make_llm(cache, quota_error(PER_DAY))
-    with pytest.raises(QuotaExhausted, match=f"{PER_DAY}, limit 20"):
+    with pytest.raises(QuotaExhausted, match="daily quota used up on all 1 keys"):
         llm.complete(FLASH_LITE, "sys", "hi")
     assert len(client.calls) == 1 and sleeps == []
+
+
+def test_spent_key_is_skipped_and_the_next_key_answers_at_once(cache):
+    spent = FakeClient(quota_error(PER_DAY))
+    fresh = FakeClient(reply("ok"), reply("again"))
+    sleeps = []
+    llm = LLM(cache=cache, attempts=1, sleep=sleeps.append)
+    llm._clients = [spent, fresh]
+    assert llm.complete(FLASH_LITE, "sys", "one").text == "ok"
+    assert llm.complete(FLASH_LITE, "sys", "two").text == "again"
+    assert len(spent.calls) == 1 and len(fresh.calls) == 2 and sleeps == []
+
+
+def test_all_keys_spent_raises_quota_exhausted(cache):
+    clients = [FakeClient(quota_error(PER_DAY)), FakeClient(quota_error(PER_DAY))]
+    llm = LLM(cache=cache, sleep=lambda _: None)
+    llm._clients = clients
+    with pytest.raises(QuotaExhausted, match="all 2 keys"):
+        llm.complete(FLASH_LITE, "sys", "hi")
+
+
+def test_calls_take_turns_over_the_keys(cache):
+    first, second = FakeClient(reply("a")), FakeClient(reply("b"))
+    llm = LLM(cache=cache)
+    llm._clients = [first, second]
+    llm.complete(FLASH_LITE, "sys", "one")
+    llm.complete(FLASH_LITE, "sys", "two")
+    assert len(first.calls) == 1 and len(second.calls) == 1
+
+
+def test_numbered_keys_are_read_in_order(monkeypatch):
+    for name in ("GEMINI_API_KEY", "GEMINI_API_KEY_1", "GEMINI_API_KEY_2"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY_10", "k10")
+    monkeypatch.setenv("GEMINI_API_KEY_2", "k2")
+    monkeypatch.setenv("GEMINI_API_KEY_1", "k1")
+    monkeypatch.setenv("GEMINI_API_KEY_3", "  ")
+    assert api_keys() == ["k1", "k2", "k10"]
 
 
 def test_overload_and_timeouts_are_retried_with_growing_waits(cache):
@@ -263,7 +303,9 @@ def test_json_schema_reaches_the_request(cache):
 
 
 def test_missing_key_is_named_in_the_error(cache, monkeypatch):
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    for name in list(os.environ):
+        if name.startswith("GEMINI_API_KEY"):
+            monkeypatch.delenv(name)
     monkeypatch.setattr("lastrag.llm.load_dotenv", lambda: None)
     with pytest.raises(MissingKey, match="GEMINI_API_KEY"):
         LLM(cache=cache).complete(FLASH_LITE, "sys", "hi")
