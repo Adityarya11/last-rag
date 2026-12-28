@@ -1,0 +1,47 @@
+{
+ "retrieval": {
+  "n": 400,
+  "stages": {
+   "embed": {
+    "cold": {
+     "p50": 104.05194999839296,
+     "p95": 133.93818999884382,
+     "n": 400
+    },
+    "warm": {
+     "p50": 0.037200001315795816,
+     "p95": 0.07811999821569769,
+     "n": 400
+    }
+   },
+   "retrieve": {
+    "cold": {
+     "p50": 59.170649998122826,
+     "p95": 65.62266000109958,
+     "n": 400
+    },
+    "warm": {
+     "p50": 0.06355000004987232,
+     "p95": 0.11433999734435925,
+     "n": 400
+    }
+   }
+  }
+ },
+ "end_to_end": {
+  "n": 30,
+  "cold": {
+   "p50": 90060.50524999865,
+   "p95": 196254.42059499907,
+   "n": 30
+  },
+  "warm": {
+   "p50": 0.22125000214145985,
+   "p95": 0.41209500250261044,
+   "n": 30
+  }
+ },
+ "note": "Cold end-to-end times come from the answer eval run, so their model time is network time from that day. Warm times leave out the replayed token stream.",
+ "git": "ad312f4-dirty",
+ "created": "2026-12-28T11:55:48+00:00"
+}
