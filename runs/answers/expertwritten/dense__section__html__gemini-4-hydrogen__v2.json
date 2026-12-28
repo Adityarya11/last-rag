@@ -9,7 +9,7 @@
  "qa_set": "expertwritten",
  "n_planned": 60,
  "n_in_set": 200,
- "git": "74a2ebd",
+ "git": "31b2aaa",
  "prices": {
   "gemini-4-hydrogen": [
    1.5,
@@ -25,9 +25,9 @@
   ]
  },
  "prices_checked": "2026-12-27",
- "updated": "2026-12-28T08:09:44+00:00",
+ "updated": "2026-12-28T08:41:18+00:00",
  "summary": {
-  "n": 13,
+  "n": 14,
   "n_answered": 12,
   "n_unverified_units": 0,
   "metrics": {
@@ -35,13 +35,13 @@
     "mean": 0.0,
     "lo": 0.0,
     "hi": 0.0,
-    "n": 13
+    "n": 14
    },
    "not_covered_rate": {
-    "mean": 0.07692307692307693,
+    "mean": 0.14285714285714285,
     "lo": 0.0,
-    "hi": 0.23076923076923078,
-    "n": 13
+    "hi": 0.35714285714285715,
+    "n": 14
    },
    "invalid_citation_rate": {
     "mean": 0.0,
@@ -76,29 +76,29 @@
   },
   "latency_ms": {
    "total": {
-    "p50": 105478.83279999951,
-    "p95": 185455.56420000026,
-    "n": 13
+    "p50": 110323.1486500008,
+    "p95": 182902.46140000017,
+    "n": 14
    },
    "embed": {
-    "p50": 85.40589999938675,
-    "p95": 159.2485799996211,
-    "n": 13
+    "p50": 79.63945000028616,
+    "p95": 156.68696999964592,
+    "n": 14
    },
    "retrieve": {
-    "p50": 73.4255999996094,
-    "p95": 91.42441999974834,
-    "n": 13
+    "p50": 73.12015000024985,
+    "p95": 90.82732999977452,
+    "n": 14
    },
    "gate": {
     "p50": 0.0,
     "p95": 0.0,
-    "n": 13
+    "n": 14
    },
    "generate": {
-    "p50": 105283.78689999954,
-    "p95": 183881.6106999998,
-    "n": 13
+    "p50": 109423.01020000014,
+    "p95": 181339.46767499982,
+    "n": 14
    },
    "parse": {
     "p50": 0.20340000082796905,
@@ -116,7 +116,7 @@
     "n": 12
    }
   },
-  "paid_equiv_usd_per_query": 0.007368892307692308
+  "paid_equiv_usd_per_query": 0.007367435714285714
  },
  "queries": [
   {
@@ -1693,6 +1693,91 @@
     "output_tokens": 736,
     "cost_usd": 0.0,
     "paid_equiv_usd": 0.0080135
+   }
+  },
+  {
+   "question": "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.",
+   "gold": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80"
+   ],
+   "answer": "I couldn't find this in the Wix help center articles I have, so I won't guess.",
+   "gate_refused": false,
+   "not_covered": true,
+   "best_similarity": 0.7877619862556458,
+   "source_articles": [
+    "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80",
+    "0ebdd1de78ad91b294b5f6a579664ce9c63f47f054ac58799526301811e3f12a",
+    "34b4df7bd9e8a0f8a9e241fc0597d8e2a91dd58d0a22bf2dd216eb20ba014830",
+    "45bdc16f0b744496da17a069d879bed4fb3f325363fb795a2df06c3646d48b52",
+    "c63bbb8dfcf509b579894b0c275713dcb9d00f548bc9d9057c365b4edd3668e6"
+   ],
+   "cited_articles": [],
+   "markers": 0,
+   "invalid": 0,
+   "claims": 0,
+   "uncited": 0,
+   "supported": 0,
+   "unsupported": 0,
+   "unverified": 0,
+   "cited_gold": null,
+   "token_f1": null,
+   "trace": [
+    {
+     "stage": "embed",
+     "ms": 1.065599999492406,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "retrieve",
+     "ms": 0.859199999467819,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "gate",
+     "ms": 0.0,
+     "cache_hit": true,
+     "model": null,
+     "calls": 1,
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0
+    },
+    {
+     "stage": "generate",
+     "ms": 143005.33130000078,
+     "cache_hit": false,
+     "model": "gemini-4-hydrogen",
+     "calls": 1,
+     "input_tokens": 1809,
+     "output_tokens": 618,
+     "cached_tokens": 0,
+     "cost_usd": 0.0,
+     "paid_equiv_usd": 0.0073485
+    }
+   ],
+   "totals": {
+    "ms": 143007.25609999974,
+    "llm_calls": 1,
+    "input_tokens": 1809,
+    "output_tokens": 618,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.0073485
    }
   }
  ]

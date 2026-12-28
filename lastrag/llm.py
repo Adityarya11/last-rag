@@ -170,6 +170,7 @@ class LLM:
         self._dead: dict[str, set[int]] = defaultdict(set)  # model to spent keys
         self._turn = 0
         self._pick_lock = threading.Lock()
+        self._create_lock = threading.Lock()
         self.cache = cache
         self.attempts = attempts
         self.timeout_seconds = timeout_seconds
@@ -179,6 +180,10 @@ class LLM:
     @property
     def clients(self) -> list:
         # created on the first call, so the app can start without a key
+        with self._create_lock:
+            return self._create_clients()
+
+    def _create_clients(self) -> list:
         if self._clients is None:
             load_dotenv()
             keys = api_keys()
@@ -192,9 +197,10 @@ class LLM:
                 timeout=int(self.timeout_seconds * 1000),
                 retry_options=types.HttpRetryOptions(attempts=1),  # retried here
             )
-            self._clients = []
+            clients = []
             for key in keys:
-                self._clients.append(genai.Client(api_key=key, http_options=options))
+                clients.append(genai.Client(api_key=key, http_options=options))
+            self._clients = clients  # set whole, so a second thread never sees half
         return self._clients
 
     def _pick(self, model: str) -> int:
