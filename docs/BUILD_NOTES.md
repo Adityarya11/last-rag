@@ -181,3 +181,7 @@ didn't, and why. Numbers name the run file they come from.
   refused as off-topic. The question is now kept; asking the same question again is still a plain
   retry. Checked in the browser with no key: the follow-up is searched together with the question
   before it.
+- **First batch of the 60 (2026-12-28):** 13 answers saved before the daily limit of 20 stopped the run, so
+  about 7 calls gave no answer. Why isn't known: failed attempts were not logged. They are now, with the
+  model, the attempt, the time and the error code, so the next batch can show it. If this repeats, the
+  60 take four more days, not two. No quality numbers are quoted until the 60 are done.

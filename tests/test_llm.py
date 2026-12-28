@@ -161,6 +161,18 @@ def test_overload_and_timeouts_are_retried_with_growing_waits(cache):
     assert sleeps == [2.0, 4.0]
 
 
+def test_every_failed_attempt_is_logged_because_it_may_use_quota(cache, caplog):
+    timeout = httpx2.ReadTimeout("slow")
+    llm, _, _ = make_llm(cache, OVERLOADED, timeout, reply("ok"))
+    llm.complete(FLASH_LITE, "sys", "a private question")
+    messages = [record.getMessage() for record in caplog.records]
+    assert len(messages) == 2
+    assert f"{FLASH_LITE}: attempt 1 of 3 failed" in messages[0]
+    assert "503" in messages[0]
+    assert "ReadTimeout" in messages[1]
+    assert "private" not in " ".join(messages)
+
+
 def test_overload_that_never_clears_raises_model_unavailable(cache):
     llm, _, _ = make_llm(cache, OVERLOADED, attempts=1)
     with pytest.raises(ModelUnavailable):

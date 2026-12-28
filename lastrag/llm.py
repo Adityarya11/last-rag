@@ -19,6 +19,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 import threading
@@ -48,6 +49,8 @@ WINDOW_SECONDS = 60.0
 FIRST_BACKOFF_SECONDS = 2.0
 MAX_BACKOFF_SECONDS = 60.0
 YES_THRESHOLD = 0.5
+
+log = logging.getLogger("lastrag")
 
 
 class QuotaExhausted(Exception):
@@ -253,9 +256,17 @@ class LLM:
         """Runs call(), waiting and trying again when the failure may pass."""
         for attempt in range(1, self.attempts + 1):
             self._wait_for_slot(model)
+            start = time.perf_counter()
             try:
                 return call()
             except (errors.APIError, httpx2.TransportError) as e:
+                # a failed attempt may still count against the daily quota
+                reason = getattr(e, "code", None) or type(e).__name__
+                seconds = _ms_since(start) / 1000
+                log.warning(
+                    f"{model}: attempt {attempt} of {self.attempts} failed "
+                    f"after {seconds:.0f} s ({reason})"
+                )
                 failure = _failure(model, e)
                 if failure is e:
                     raise
