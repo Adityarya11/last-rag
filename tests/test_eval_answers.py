@@ -162,7 +162,7 @@ def test_stop_message_is_printed_once_for_all_workers(tmp_path, capsys):
 def test_sample_is_capped_repeatable_and_starts_with_the_questions_already_asked():
     questions = [QA(f"q{i}", "a", ("gold",)) for i in range(200)]
     sample = eval_sample(questions)
-    assert len({qa.question for qa in sample}) == MAX_QUESTIONS == 60
+    assert len({qa.question for qa in sample}) == MAX_QUESTIONS == 30
     assert sample[:ALREADY_ASKED] == questions[:ALREADY_ASKED]
     assert sample == eval_sample(questions)
     assert sample != questions[:MAX_QUESTIONS]
