@@ -45,19 +45,53 @@ is the default.
 ### Knowing when not to answer
 
 The gate refuses 27 of 30 off-topic questions and wrongly refuses 1 of 200 real
-ones it was not tuned on.
+ones it was not tuned on, scored together in one batch. In the live answer run it refused 2 of 30
+real questions; see below.
 
 ### Caching (median times)
 
 | Step | First time | Repeated | Questions |
 |---|---|---|---|
-| Embed the question | 108 ms | 0.04 ms | 400 |
-| Search | 60 ms | 0.06 ms | 400 |
+| Embed the question | 104 ms | 0.04 ms | 400 |
+| Search | 59 ms | 0.06 ms | 400 |
 
-### Answer quality: in progress, on 60 questions
+### Answer quality, on 30 questions
 
-The answer evaluation is capped at 60 of the 200 ExpertWritten questions, because the free tier allows
-only 20 calls a day to the answering model. It is not finished, so there are no numbers here yet.
+30 of the 200 ExpertWritten questions, because of the free tier: the 7 an earlier version was asked
+(the first 7 in the dataset) plus 23 drawn at random with a fixed seed. Intervals are 95% bootstrap.
+Source: `runs/answers/expertwritten/dense__section__html__gemini-4-hydrogen__v2.json`.
+
+| Measure | Result | Count |
+|---|---|---|
+| Refused by the gate | 6.7% [0, 16.7] | 2 of 30 |
+| Declined by the model ("the articles don't cover this") | 7.1% [0, 17.9] | 2 of 28 |
+| Answers citing a correct article | 88.5% [73.1, 100] | 23 of 26 |
+| Claims the checker found supported (mean per answer) | 97.8% [95.2, 100] | 184 of 187 claims |
+| Citations to a source that wasn't given | 0% | 0 of 219 |
+| Claims with no citation | 0% | 0 of 187 |
+| Word overlap with the expert answer (token F1) | 0.527 [0.471, 0.585] | 26 answers |
+
+The supported-claim rate comes from a Gemini checker that was not compared with human labels, so
+treat it as the checker's opinion, not a measured truth.
+
+The 2 gate refusals are explained in [the report](reports/rag_app.md#the-gate-in-the-live-run).
+
+### Where the time goes (30 questions, median / slowest 5%)
+
+| Part | Median | Slowest 5% |
+|---|---|---|
+| Embed the question | 100 ms | 188 ms |
+| Search | 77 ms | 143 ms |
+| Check claims | 1.3 s | 3.7 s |
+| Highlight the cited text | 0.5 s | 0.9 s |
+| Generate the answer (`gemini-4-hydrogen`) | 91 s | 195 s |
+| Whole answer | 90 s | 196 s |
+| Whole answer, repeated from cache | 0.22 ms | 0.41 ms |
+
+Everything but generation runs in about 2 seconds. The generation time is mostly time spent
+waiting on the free tier on the day of the run, which kept answering "overloaded" (503) or timing
+out. It says little about the model itself. Cached times leave out replaying the token stream.
+Sources: the answer run above and `runs/cache/bench.json`.
 
 ## Run it
 
@@ -66,7 +100,7 @@ free [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
 uv sync
-echo "GEMINI_API_KEY=your-key" > .env   # more keys: GEMINI_API_KEY_1, _2, ... are rotated
+echo "GEMINI_API_KEY=your-key" > .env
 
 # download the articles and build the search index (needs the GPU, one time)
 uv run --no-sync python -c "from lastrag.index import open_table; open_table('html', 'section')"
@@ -95,7 +129,7 @@ helps on yours.
 
 ## Next
 
-- Finish the 60-question answer evaluation, and run all 200 when the quota allows.
+- Run the answer evaluation on all 200 questions, and on Simulated, when the quota allows.
 - A second round on reranking: blending scores, or training a small reranker on this kind of data.
 - Sorting questions by type before searching.
 - Checking the claim verifier against human labels.

@@ -27,35 +27,80 @@ Source: `runs/cache/bench.json`. Median times.
 
 | Step | First time | Repeated | Questions |
 |---|---|---|---|
-| Embed the question | 108 ms | 0.04 ms | 400 |
-| Search | 60 ms | 0.06 ms | 400 |
+| Embed the question | 104 ms | 0.04 ms | 400 |
+| Search | 59 ms | 0.06 ms | 400 |
+| Whole answer | 90 s | 0.22 ms | 30 |
 
-The time for a whole answer will be added when the answer run below is finished.
+The first-time whole-answer figure is the answer run's own time, so it includes that day's queue at
+the free tier (see below). The repeated time leaves out replaying the token stream.
 
-## Answers: capped at 60 questions, not finished
+## Answers: 30 questions
 
-**The evaluation covers 60 of the 200 ExpertWritten questions, not all of them.** The free tier allows
-20 `gemini-4-hydrogen` calls a day, so 200 would take ten days. With 60, the intervals will be
-nearly twice as wide as with 200. Simulated is not run, for the same reason.
+Source: `runs/answers/expertwritten/dense__section__html__gemini-4-hydrogen__v2.json`.
 
-The 60 are the seven questions an earlier version had already been asked, plus 53 drawn at random
-with a fixed seed. WixQA is ordered by phrasing, so its first 60 would be a skewed sample.
+**The evaluation covers 30 of the 200 ExpertWritten questions.** The free tier is slow and limited,
+so the cap went from 60 to 30 to finish in a day; the intervals are wide because of it.
+Simulated not run: free-tier quota. The 30 are the seven questions an earlier version had already been asked (the first seven in
+the dataset), plus 23 drawn at random with a fixed seed. WixQA is ordered by phrasing, so its first
+30 would be a skewed sample. Intervals are 95% bootstrap.
 
-There are no results for the current version yet. They will be in `runs/answers/expertwritten/`, in the
-file ending in `v2`.
+| Measure | Result | Count |
+|---|---|---|
+| Refused by the gate | 6.7% [0, 16.7] | 2 of 30 |
+| Declined by the model | 7.1% [0, 17.9] | 2 of 28 past the gate |
+| Answers citing a correct article | 88.5% [73.1, 100] | 23 of 26 answered |
+| Claims the checker found supported, mean per answer | 97.8% [95.2, 100] | 184 of 187 claims |
+| Citations to a source that wasn't given | 0% | 0 of 219 |
+| Claims with no citation | 0% | 0 of 187 |
+| Token F1 against the expert answer | 0.527 [0.471, 0.585] | 26 answers |
+
+The supported-claim rate comes from a `gemini-3.5-flash-lite` checker that was never compared with
+human labels. Treat it as the checker's opinion.
+
+The model declined two questions: the price of upgrading an email plan, and a dark image on a mobile
+site.
+
+### The gate in the live run
+
+The batch check (`runs/gate/threshold.json`) refuses 1 of 200 ExpertWritten questions. The live
+pipeline refused 2 of these 30. Both numbers stand; the difference is at the cut-off of 0.73409:
+
+| Question | Batch score | Live score | Batch | Live |
+|---|---|---|---|---|
+| Site looks wrong on a tablet | 0.7322 | 0.7340 | refused | refused |
+| Track the status of a chargeback | 0.7341 | 0.7316 | answered | refused |
+
+The tablet question is the batch check's one refusal, and the live run refused it too, at 0.73400,
+0.00009 under the line. The chargeback question passed the batch check by 0.00004 and fell under
+the line live. The likely cause: the batch check embeds many questions together and the app
+embeds one at a time, and in bf16 those give slightly different vectors. That only matters this
+close to the line. It was not tested further. The
+chargeback refusal is arguably right: it asks about one customer's case, which the help articles
+can't answer.
+
+### Time
+
+| Part | Median | Slowest 5% |
+|---|---|---|
+| Embed | 100 ms | 188 ms |
+| Search | 77 ms | 143 ms |
+| Check claims | 1.3 s | 3.7 s |
+| Highlight | 0.5 s | 0.9 s |
+| Generate | 91 s | 195 s |
+| Whole answer | 90 s | 196 s |
+
+The app's own stages take about 2 s. Generation was mostly time spent waiting on the free tier that
+day: the log shows many 503 "overloaded" replies and 300-second timeouts before answers came back.
 
 The file ending in `v1` holds seven answers from before the app sent neighbouring sections. Three of
 them were declined although a correct article was among the sources, which is why each source now
 includes the section before and after its best one.
 
-To continue after a daily reset (midnight Pacific, 13:30 in India), run
-`uv run --no-sync python -m lastrag.eval_answers --set expertwritten`. Finished questions are kept.
-Questions asked in the app use the same 20 calls.
-
 ## Limits
 
-- Answers are measured on 60 questions, because of the free tier.
+- Answers are measured on 30 questions, because of the free tier.
 - The claim checker is a model and was not compared with human labels.
+- Generation times reflect the free tier's queue on one day.
 - Rewriting follow-ups was tried by hand, not measured.
 - The 30 off-topic questions were written for this project, and three got through.
 - When the answering model is busy or over quota, the live app answers with `gemini-3.5-flash-lite`.

@@ -185,3 +185,25 @@ didn't, and why. Numbers name the run file they come from.
   about 7 calls gave no answer. Why isn't known: failed attempts were not logged. They are now, with the
   model, the attempt, the time and the error code, so the next batch can show it. The other 47 need three
   more days at 20 answers a day, or four at 13. No quality numbers are quoted until the 60 are done.
+
+## Answer evaluation finished, on 30 questions (2026-12-28)
+
+- **Cap lowered from 60 to 30**, so the run ends in one day. The 18 answers already saved were all
+  inside the new sample (7 asked before plus 23 at random, seed 0), so none were wasted.
+- **Results** (`runs/answers/expertwritten/dense__section__html__gemini-4-hydrogen__v2.json`): gate
+  refused 2 of 30; the model declined 2 of 28; 23 of 26 answers cite a correct article (88.5%
+  [73.1, 100]); 184 of 187 claims supported by the checker (mean per answer 97.8% [95.2, 100],
+  checker not validated against humans); 0 of 219 citations invalid; token F1 0.527 [0.471, 0.585].
+- **Gate, batch vs live:** the batch check refuses 1 of 200, the live run refused 2 of 30. The tablet
+  question is refused both ways (0.7322 batch, 0.7340 live, cut-off 0.73409). The chargeback question
+  passed the batch at 0.7341 and failed live at 0.7316. Likely batch vs one-at-a-time bf16
+  embedding differences; not tested further. That refusal is arguably right (one customer's case).
+- **What didn't work:** the free tier was the bottleneck all day. The log shows many 503 "overloaded"
+  replies and 300-second timeouts; the last question took an extra rerun. Generation median 91 s,
+  p95 195 s; the other stages together about 2 s.
+- **Cache timing** (`runs/cache/bench.json`): a whole answer replayed from cache takes 0.22 ms median
+  (n=30), against 90 s the first time. Embedding 104 ms to 0.04 ms, search 59 ms to 0.06 ms (n=400).
+- **Fixed on the way:** API clients were created by whichever worker thread came first, and another
+  thread could see the list half-built and report every key as spent. They are now created once,
+  under a lock.
+
