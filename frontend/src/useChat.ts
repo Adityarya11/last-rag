@@ -27,12 +27,16 @@ const newTurn = (question: string): Turn => ({
   error: null,
 })
 
-function toHistory(turns: Turn[]): Message[] {
+function toHistory(turns: Turn[], question: string): Message[] {
   const messages: Message[] = []
-  for (const turn of turns.filter((turn) => turn.answer).slice(-HISTORY_TURNS)) {
+  // asking a failed question again is a retry, not a follow-up to it
+  const earlier = turns.filter((turn) => turn.answer || turn.question !== question)
+  for (const turn of earlier.slice(-HISTORY_TURNS)) {
     // the rewritten question says what "it" meant, which helps the next follow-up
     messages.push({ role: 'user', text: turn.rewritten ?? turn.question })
-    messages.push({ role: 'assistant', text: turn.answer!.text })
+    if (turn.answer) {
+      messages.push({ role: 'assistant', text: turn.answer.text })
+    }
   }
   return messages
 }
@@ -59,7 +63,7 @@ export function useChat(config: Config | null) {
       }
 
       try {
-        for await (const event of chat(question, toHistory(turns), config, controller.signal)) {
+        for await (const event of chat(question, toHistory(turns, question), config, controller.signal)) {
           switch (event.name) {
             case 'rewrite':
               update(() => ({ rewritten: event.data.query }))

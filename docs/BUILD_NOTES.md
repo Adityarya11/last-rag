@@ -176,3 +176,8 @@ didn't, and why. Numbers name the run file they come from.
 - **Gate:** the Simulated cut-off stays. The report gives false refusals on ExpertWritten only.
 - **Small fixes:** suggested questions skip ones the app declined; a missing API key is named in the
   chat; the backup claim checker's calls are all counted; the quota stop message prints once.
+- **Follow-up after a failed answer:** checking the missing-key message in the browser showed that a
+  question whose answer failed was left out of the chat history, so "and how long does that take?" was
+  refused as off-topic. The question is now kept; asking the same question again is still a plain
+  retry. Checked in the browser with no key: the follow-up is searched together with the question
+  before it.
